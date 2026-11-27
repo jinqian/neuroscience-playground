@@ -1,0 +1,59 @@
+id: u04-b03
+type: bite
+title: { en: "When the brain guesses", fr: "Quand le cerveau devine", zh: "当大脑在猜" }
+sources: ["Optical Illusions", "Auditory Illusions"]
+cards:
+  - id: c1
+    illustration: illusions
+    body:
+      en: >-
+        The two lines are the same length. The two grey squares are the same grey. No triangle is drawn at all. Yet
+        you see one line longer, one square lighter, and a bright triangle. These [[optical-illusion|illusions]] are not
+        faults: they show the brain using context and experience to make its best guess about the world.
+      fr: "Les deux traits ont la même longueur. Les deux carrés gris sont du même gris. Aucun triangle n'est dessiné. Pourtant, vous voyez un trait plus long, un carré plus clair et un triangle lumineux. Ces [[optical-illusion|illusions]] ne sont pas des défauts : elles montrent le cerveau qui se sert du contexte et de l'expérience pour faire sa meilleure supposition sur le monde."
+      zh: "这两条线一样长。这两个灰色方块是同一种灰。图里根本没有画三角形。可你看到一条线更长、一个方块更浅，还有一个明亮的三角形。这些[[optical-illusion|错觉]]并不是故障：它们说明大脑在利用背景和经验，对世界做出最佳猜测。"
+  - id: c2
+    body:
+      en: >-
+        Sounds play tricks too. A series of tones can seem to rise forever without getting higher, and a blurred word
+        is heard differently depending on what you expect to hear. Hearing is interpretation as well. Most of the
+        time the brain's guesses are right, which is exactly why they are worth making.
+      fr: "Les sons nous jouent des tours aussi. Une suite de notes peut sembler monter sans fin sans jamais devenir plus aiguë, et un mot brouillé s'entend différemment selon ce qu'on s'attend à entendre. L'audition est elle aussi une interprétation. La plupart du temps, les suppositions du cerveau sont justes, et c'est bien pour cela qu'elles valent la peine."
+      zh: "声音也会“骗人”。一串音调可以听起来不停上升，却从未真正变高；一个含糊的词，会因为你预期听到什么而听成不同的样子。听觉同样是解读。大多数时候大脑的猜测是对的，这正是它值得去猜的原因。"
+questions:
+  - id: q1
+    kind: tfwhy
+    statement: { en: "Optical illusions show that the brain is broken.", fr: "Les illusions d'optique montrent que le cerveau est défaillant.", zh: "视错觉说明大脑出了故障。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "They show normal guessing from context, which is usually right.", fr: "Elles montrent une supposition normale à partir du contexte, le plus souvent juste.", zh: "它们展示的是根据背景做出的正常猜测，而这种猜测通常是对的。" } }
+      - { id: r2, text: { en: "Healthy brains never see illusions.", fr: "Un cerveau sain ne voit jamais d'illusions.", zh: "健康的大脑从不会产生错觉。" } }
+    answerReason: r1
+    explain: { en: "Everyone sees them, because everyone's brain interprets.", fr: "Tout le monde les voit, car tous les cerveaux interprètent.", zh: "每个人都会看到错觉，因为每个人的大脑都在解读。" }
+  - id: q2
+    kind: mc
+    prompt: { en: "Why does a grey square look lighter on a dark background?", fr: "Pourquoi un carré gris paraît-il plus clair sur un fond sombre ?", zh: "为什么灰色方块在深色背景上看起来更浅？" }
+    options:
+      - { id: a, text: { en: "The brain judges a shade against its surroundings", fr: "Le cerveau juge une teinte par rapport à ce qui l'entoure", zh: "大脑会根据周围环境来判断明暗" } }
+      - { id: b, text: { en: "The dark background gives off light", fr: "Le fond sombre émet de la lumière", zh: "深色背景会发光" } }
+      - { id: c, text: { en: "The square really is lighter", fr: "Le carré est vraiment plus clair", zh: "那个方块确实更浅" } }
+    answer: a
+    explain: { en: "Contrast with the surroundings matters more than the absolute light.", fr: "Le contraste avec l'entourage compte plus que la lumière absolue.", zh: "与周围的对比比绝对亮度更重要。" }
+  - id: q3
+    kind: mc
+    prompt: { en: "In the three notched discs, why do we see a triangle?", fr: "Avec les trois disques entaillés, pourquoi voit-on un triangle ?", zh: "在三个有缺口的圆盘中，我们为什么会看到一个三角形？" }
+    options:
+      - { id: a, text: { en: "The brain fills in the most likely shape and its edges", fr: "Le cerveau complète la forme la plus probable et ses bords", zh: "大脑补全了最可能的形状及其边缘" } }
+      - { id: b, text: { en: "A faint triangle is printed between them", fr: "Un triangle pâle est imprimé entre eux", zh: "它们之间印着一个淡淡的三角形" } }
+      - { id: c, text: { en: "The eyes move in a triangle", fr: "Les yeux bougent en triangle", zh: "眼睛沿三角形移动" } }
+    answer: a
+    explain: { en: "A triangle in front of three discs is a simpler explanation than three discs with neat cuts.", fr: "Un triangle posé devant trois disques est une explication plus simple que trois disques soigneusement entaillés.", zh: "“三个圆盘前面有一个三角形”比“三个圆盘恰好都有整齐缺口”更简单。" }
+  - id: q4
+    kind: gap
+    prompt: { en: "An illusion shows that perception is an ___ of the stimulus.", fr: "Une illusion montre que la perception est une ___ du stimulus.", zh: "错觉表明，知觉是对刺激的___。" }
+    options:
+      - { id: a, text: { en: "interpretation", fr: "interprétation", zh: "解读" } }
+      - { id: b, text: { en: "exact copy", fr: "copie exacte", zh: "精确复制" } }
+      - { id: c, text: { en: "echo", fr: "écho", zh: "回声" } }
+    answer: a
+    explain: { en: "The brain builds what we see and hear.", fr: "Le cerveau construit ce que nous voyons et entendons.", zh: "我们看到和听到的，是大脑构建出来的。" }

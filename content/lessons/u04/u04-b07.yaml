@@ -1,0 +1,64 @@
+id: u04-b07
+type: bite
+title: { en: "Short sight, long sight", fr: "Myopie et hypermétropie", zh: "近视与远视" }
+sources: ["Emmetropization"]
+cards:
+  - id: c1
+    body:
+      en: >-
+        In [[myopia|short sight]], the eye is a little too long for its focusing power, so far objects come into focus in
+        front of the retina and look blurred; near ones are fine. In [[hyperopia|long sight]], the eye is too short:
+        the focus falls behind the retina, so the lens must work even for far objects, and near ones are hard.
+      fr: "Dans la [[myopia|myopie]], l'œil est un peu trop long pour sa puissance de mise au point : les objets lointains forment leur image devant la rétine et paraissent flous, alors que les objets proches sont nets. Dans l'[[hyperopia|hypermétropie]], l'œil est trop court : le point net tombe derrière la rétine, si bien que le cristallin doit travailler même pour voir loin, et voir de près est difficile."
+      zh: "在[[myopia|近视]]中，眼睛相对它的聚焦能力来说稍微太长，所以远处物体的焦点落在视网膜前方，看起来模糊；近处则没问题。在[[hyperopia|远视]]中，眼睛太短：焦点落在视网膜后方，所以即使看远处晶状体也得用力，看近处就更吃力了。"
+  - id: c2
+    verify: true
+    body:
+      en: >-
+        Babies are usually born slightly long-sighted. As the eye grows, it uses the blur in its images to steer its
+        own length so the focus lands on the retina: [[emmetropization]]. When this tuning overshoots, the eye becomes
+        short-sighted. Time outdoors in daylight seems to protect children's eyes, one reason short sight is rising
+        where children spend more time indoors.
+      fr: "Les bébés naissent en général légèrement hypermétropes. En grandissant, l'œil se sert du flou de ses images pour régler sa propre longueur afin que le point net tombe sur la rétine : c'est l'[[emmetropization|emmétropisation]]. Quand ce réglage va trop loin, l'œil devient myope. Le temps passé dehors à la lumière du jour semble protéger les yeux des enfants, une des raisons pour lesquelles la myopie progresse là où les enfants vivent davantage à l'intérieur."
+      zh: "婴儿出生时通常略有远视。随着眼睛生长，它会利用成像中的模糊来调整自身的长度，让焦点落在视网膜上：这就是[[emmetropization|正视化]]。如果调过了头，眼睛就会变成近视。在户外日光下的时间似乎能保护儿童的眼睛，这也是为什么在儿童更多待在室内的地方，近视越来越多。"
+questions:
+  - id: q1
+    kind: tfwhy
+    statement: { en: "A short-sighted person sees far objects blurred but near ones clearly.", fr: "Une personne myope voit flou de loin mais net de près.", zh: "近视的人看远处模糊，看近处清楚。" }
+    isTrue: true
+    reasons:
+      - { id: r1, text: { en: "The long eye focuses far light in front of the retina, while near light focuses further back, on it.", fr: "L'œil trop long fait converger la lumière lointaine devant la rétine, alors que la lumière proche converge plus loin, sur elle.", zh: "过长的眼睛把远处的光聚焦在视网膜前方，而近处的光聚焦得更靠后，正好落在视网膜上。" } }
+      - { id: r2, text: { en: "Near objects are always brighter.", fr: "Les objets proches sont toujours plus lumineux.", zh: "近处的物体总是更亮。" } }
+    answerReason: r1
+    explain: { en: "That is where the name short sight comes from.", fr: "C'est de là que vient l'expression « avoir la vue courte ».", zh: "“近视”这个名字就是这么来的。" }
+  - id: q2
+    kind: mc
+    prompt: { en: "Which glasses correct short sight?", fr: "Quels verres corrigent la myopie ?", zh: "哪种眼镜能矫正近视？" }
+    options:
+      - { id: a, text: { en: "Spreading (−) lenses", fr: "Des verres divergents (−)", zh: "发散（−）镜片" } }
+      - { id: b, text: { en: "Gathering (+) lenses", fr: "Des verres convergents (+)", zh: "会聚（+）镜片" } }
+      - { id: c, text: { en: "Tinted lenses", fr: "Des verres teintés", zh: "有色镜片" } }
+    answer: a
+    explain: { en: "They spread the light a little so the focus moves back onto the retina.", fr: "Ils écartent un peu la lumière pour que le point net recule jusqu'à la rétine.", zh: "它们让光稍微发散，使焦点后移到视网膜上。" }
+  - id: q3
+    kind: mc
+    prompt: { en: "What is emmetropization?", fr: "Qu'est-ce que l'emmétropisation ?", zh: "什么是正视化？" }
+    options:
+      - { id: a, text: { en: "A growing eye tuning its length so images land in focus", fr: "Un œil en croissance qui règle sa longueur pour que les images soient nettes", zh: "生长中的眼睛调节自身长度，让成像清晰对焦" } }
+      - { id: b, text: { en: "The lens stiffening with age", fr: "Le cristallin qui se rigidifie avec l'âge", zh: "晶状体随年龄变硬" } }
+      - { id: c, text: { en: "The pupils narrowing for near vision", fr: "Les pupilles qui se resserrent pour voir de près", zh: "看近处时瞳孔缩小" } }
+    answer: a
+    explain: { en: "The eye uses blur as a guide while it grows.", fr: "L'œil se sert du flou comme guide pendant sa croissance.", zh: "眼睛在生长过程中把模糊当作指引。" }
+  - id: q4
+    kind: match
+    prompt: { en: "Match each eye to its problem.", fr: "Associez chaque œil à son problème.", zh: "把每种眼睛与它的问题配对。" }
+    pairs:
+      - { id: p1, left: { en: "Eye too long", fr: "Œil trop long", zh: "眼轴过长" }, right: { en: "Short sight", fr: "Myopie", zh: "近视" } }
+      - { id: p2, left: { en: "Eye too short", fr: "Œil trop court", zh: "眼轴过短" }, right: { en: "Long sight", fr: "Hypermétropie", zh: "远视" } }
+      - { id: p3, left: { en: "Stiff lens with age", fr: "Cristallin rigide avec l'âge", zh: "晶状体随年龄变硬" }, right: { en: "Presbyopia", fr: "Presbytie", zh: "老花眼" } }
+    explain: { en: "Two are about eye length, one about the lens.", fr: "Deux tiennent à la longueur de l'œil, une au cristallin.", zh: "两种与眼轴长度有关，一种与晶状体有关。" }
+  - id: q5
+    kind: termmatch
+    terms: [myopia, hyperopia, presbyopia, accommodation-eye]
+    from: en
+    to: fr

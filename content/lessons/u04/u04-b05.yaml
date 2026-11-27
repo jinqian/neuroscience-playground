@@ -1,0 +1,64 @@
+id: u04-b05
+type: bite
+title: { en: "From eye to brain", fr: "De l'œil au cerveau", zh: "从眼睛到大脑" }
+sources: ["The Visual Pathway"]
+cards:
+  - id: c1
+    illustration: eye-anatomy
+    body:
+      en: >-
+        Light enters through the clear [[cornea]], passes the [[pupil]], the opening in the coloured iris, then the
+        [[lens-eye|lens]], and lands on the [[retina]] at the back. The retina is a thin sheet of neurons that turns
+        light into nerve signals. Its sharpest spot, the [[fovea]], lies straight behind the lens. The signals leave
+        through the [[optic-nerve]].
+      fr: "La lumière entre par la [[cornea|cornée]] transparente, passe par la [[pupil|pupille]], l'ouverture de l'iris coloré, puis par le [[lens-eye|cristallin]], et arrive sur la [[retina|rétine]] au fond de l'œil. La rétine est une fine couche de neurones qui transforme la lumière en signaux nerveux. Son point le plus précis, la [[fovea|fovéa]], se trouve juste derrière le cristallin. Les signaux sortent par le [[optic-nerve|nerf optique]]."
+      zh: "光穿过透明的[[cornea|角膜]]，经过[[pupil|瞳孔]]（有颜色的虹膜中间的开口），再穿过[[lens-eye|晶状体]]，落到眼球后部的[[retina|视网膜]]上。视网膜是一层薄薄的神经元，负责把光变成神经信号。它最清晰的地方[[fovea|中央凹]]就在晶状体正后方。信号经由[[optic-nerve|视神经]]离开眼睛。"
+  - id: c2
+    illustration: visual-pathway
+    body:
+      en: >-
+        The two optic nerves meet at the [[optic-chiasm]], where fibres from the inner half of each retina cross over.
+        So everything in the left half of your view ends up in the right hemisphere, and the right half in the left.
+        After a relay in the thalamus, at the [[lateral-geniculate-nucleus]], the signals reach the [[visual-cortex]]
+        at the back of the brain.
+      fr: "Les deux nerfs optiques se rejoignent au [[optic-chiasm|chiasma optique]], où les fibres venues de la moitié interne de chaque rétine se croisent. Ainsi, tout ce qui se trouve dans la moitié gauche de votre champ de vision aboutit dans l'hémisphère droit, et la moitié droite dans le gauche. Après un relais dans le thalamus, au [[lateral-geniculate-nucleus|corps géniculé latéral]], les signaux atteignent le [[visual-cortex|cortex visuel]] à l'arrière du cerveau."
+      zh: "两条视神经在[[optic-chiasm|视交叉]]相遇，来自每只眼视网膜内侧一半的纤维在这里交叉到对侧。于是，你视野左半边的一切都进入右半球，右半边则进入左半球。信号在丘脑的[[lateral-geniculate-nucleus|外侧膝状体]]中继之后，到达大脑后部的[[visual-cortex|视觉皮层]]。"
+questions:
+  - id: q1
+    kind: tap2d
+    prompt: { en: "Tap the [[retina]].", fr: "Touchez la [[retina|rétine]].", zh: "点击[[retina|视网膜]]。" }
+    figure: eye-anatomy
+    answer: retina
+    explain: { en: "The light-sensitive sheet lining the back of the eye.", fr: "La couche sensible à la lumière qui tapisse le fond de l'œil.", zh: "衬在眼球后部、对光敏感的那层组织。" }
+  - id: q2
+    kind: tap2d
+    prompt: { en: "Tap the place where fibres from the two eyes cross.", fr: "Touchez l'endroit où se croisent des fibres des deux yeux.", zh: "点击两只眼睛的纤维交叉的地方。" }
+    figure: visual-pathway
+    answer: optic-chiasm
+    explain: { en: "The [[optic-chiasm]], just above the pituitary gland.", fr: "Le [[optic-chiasm|chiasma optique]], juste au-dessus de l'hypophyse.", zh: "[[optic-chiasm|视交叉]]，就在垂体正上方。" }
+  - id: q3
+    kind: order
+    prompt: { en: "Follow light from outside to the brain.", fr: "Suivez la lumière de l'extérieur jusqu'au cerveau.", zh: "追踪光从外界到大脑的路线。" }
+    steps:
+      - { id: s1, text: { en: "Cornea", fr: "Cornée", zh: "角膜" } }
+      - { id: s2, text: { en: "Lens", fr: "Cristallin", zh: "晶状体" } }
+      - { id: s3, text: { en: "Retina", fr: "Rétine", zh: "视网膜" } }
+      - { id: s4, text: { en: "Optic chiasm", fr: "Chiasma optique", zh: "视交叉" } }
+      - { id: s5, text: { en: "Thalamus (LGN)", fr: "Thalamus (CGL)", zh: "丘脑（外侧膝状体）" } }
+      - { id: s6, text: { en: "Visual cortex", fr: "Cortex visuel", zh: "视觉皮层" } }
+    explain: { en: "Bend, focus, sense, cross, relay, see.", fr: "Courber, focaliser, capter, croiser, relayer, voir.", zh: "折射、聚焦、感光、交叉、中继、看见。" }
+  - id: q4
+    kind: mc
+    prompt: { en: "Which hemisphere receives the left half of your view?", fr: "Quel hémisphère reçoit la moitié gauche de votre champ de vision ?", zh: "你视野的左半边由哪个半球接收？" }
+    options:
+      - { id: a, text: { en: "The right hemisphere", fr: "L'hémisphère droit", zh: "右半球" } }
+      - { id: b, text: { en: "The left hemisphere", fr: "L'hémisphère gauche", zh: "左半球" } }
+      - { id: c, text: { en: "Both equally", fr: "Les deux à parts égales", zh: "两个半球平分" } }
+    answer: a
+    explain: { en: "Like touch and movement, vision is wired to the opposite side.", fr: "Comme le toucher et le mouvement, la vision est câblée vers le côté opposé.", zh: "和触觉、运动一样，视觉也连接到对侧。" }
+  - id: q5
+    kind: tap2d
+    prompt: { en: "Tap the relay in the thalamus.", fr: "Touchez le relais dans le thalamus.", zh: "点击丘脑中的中继站。" }
+    figure: visual-pathway
+    answer: lgn
+    explain: { en: "The [[lateral-geniculate-nucleus]] passes the signals on to the visual cortex.", fr: "Le [[lateral-geniculate-nucleus|corps géniculé latéral]] transmet les signaux au cortex visuel.", zh: "[[lateral-geniculate-nucleus|外侧膝状体]]把信号继续传给视觉皮层。" }

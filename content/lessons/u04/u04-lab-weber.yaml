@@ -1,0 +1,40 @@
+id: u04-lab-weber
+type: lab
+title: { en: "Measure your Weber fraction", fr: "Mesurez votre fraction de Weber", zh: "测一测你的韦伯比例" }
+sources: ["Weber's Law"]
+intro:
+  - id: c1
+    body:
+      en: >-
+        In this Lab you measure your own [[just-noticeable-difference]]. Two boxes of dots appear: tap the one with
+        more. When you're right, the difference shrinks; when you're wrong, it grows. After three rounds, at 10, 40
+        and 160 dots, you'll see whether your results follow [[webers-law|Weber's law]]. Don't count: just look and choose.
+      fr: "Dans ce Lab, vous mesurez votre propre [[just-noticeable-difference|seuil différentiel]]. Deux boîtes de points apparaissent : touchez celle qui en a le plus. Quand vous avez raison, la différence diminue ; quand vous vous trompez, elle augmente. Après trois manches, à 10, 40 et 160 points, vous verrez si vos résultats suivent la [[webers-law|loi de Weber]]. Ne comptez pas : regardez et choisissez."
+      zh: "在这个实验里，你将测量自己的[[just-noticeable-difference|最小可觉差]]。屏幕上会出现两个装着点的框：点击点更多的那个。答对时差别会变小，答错时差别会变大。在10、40和160个点的三轮之后，你会看到自己的结果是否符合[[webers-law|韦伯定律]]。别数，只要看一眼就选。"
+sim: weber
+goal: { en: "Finish all three rounds.", fr: "Terminez les trois manches.", zh: "完成全部三轮。" }
+simplified:
+  en: >-
+    A real experiment uses many more trials and careful timing, and lucky guesses add noise to a short run like this.
+    Very small and very large amounts also bend the rule.
+  fr: "Une vraie expérience utilise beaucoup plus d'essais et un minutage précis, et les réponses au hasard ajoutent du bruit à une courte série comme celle-ci. Les très petites et très grandes quantités font aussi plier la règle."
+  zh: "真正的实验要做多得多的试次，并严格控制时间；像这样的短实验，碰运气猜对也会带来误差。数量非常小或非常大时，这条规律也会偏离。"
+reflection:
+  - id: q1
+    kind: mc
+    prompt: { en: "You can just tell 40 dots from 44. About how many more would you need at 160?", fr: "Vous distinguez tout juste 40 points de 44. De combien en plus auriez-vous besoin à peu près à 160 ?", zh: "你刚好能分辨40个点和44个点。在160个点时，大约要多几个？" }
+    options:
+      - { id: a, text: { en: "About 16", fr: "Environ 16", zh: "约16个" } }
+      - { id: b, text: { en: "About 4", fr: "Environ 4", zh: "约4个" } }
+      - { id: c, text: { en: "About 1", fr: "Environ 1", zh: "约1个" } }
+    answer: a
+    explain: { en: "4 of 40 is 10%; 10% of 160 is 16.", fr: "4 sur 40, c'est 10 % ; 10 % de 160, c'est 16.", zh: "40中的4是10%；160的10%是16。" }
+  - id: q2
+    kind: tfwhy
+    statement: { en: "Weber's law says you need the same number of extra dots at every amount.", fr: "La loi de Weber dit qu'il faut le même nombre de points en plus quelle que soit la quantité.", zh: "韦伯定律说，无论起始数量多少，需要多出的点数都一样。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "It's the ratio that stays the same, so the number of extra dots grows.", fr: "C'est le rapport qui reste le même : le nombre de points en plus augmente donc.", zh: "保持不变的是比例，所以需要多出的点数会增加。" } }
+      - { id: r2, text: { en: "The law only applies to weights.", fr: "La loi ne s'applique qu'aux poids.", zh: "这条定律只适用于重量。" } }
+    answerReason: r1
+    explain: { en: "Your chart's line should rise as the starting amount grows.", fr: "La courbe de votre graphique devrait monter avec la quantité de départ.", zh: "随着起始数量增加，你图表上的线应该上升。" }

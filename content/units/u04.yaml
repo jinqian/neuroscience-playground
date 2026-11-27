@@ -10,4 +10,4 @@ nickname:
   zh: "看见"
 color: "#1CB0F6"
 module: "Perception and Vision"
-lessons: [u04-lab-focus]
+lessons: [u04-b01, u04-b02, u04-b03, u04-b04, u04-lab-weber, u04-b05, u04-b06, u04-b07, u04-lab-focus]

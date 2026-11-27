@@ -1,0 +1,56 @@
+id: u04-b02
+type: bite
+title: { en: "More than five senses", fr: "Plus de cinq sens", zh: "不止五种感觉" }
+sources: ["Name the Senses"]
+cards:
+  - id: c1
+    body:
+      en: >-
+        Sight, hearing, touch, taste and smell are the classic five, but the body has more. [[proprioception|Proprioception]]
+        tells you where your limbs are with your eyes closed. Balance organs in the inner ear sense tilt and turning.
+        The skin has separate receptors for warmth, cold and harm, a sense called [[nociception]]. Receptors inside
+        the body track things like blood pressure and a full bladder.
+      fr: "La vue, l'ouïe, le toucher, le goût et l'odorat sont les cinq sens classiques, mais le corps en a d'autres. La [[proprioception]] vous dit où sont vos membres les yeux fermés. Les organes de l'équilibre, dans l'oreille interne, sentent l'inclinaison et la rotation. La peau a des récepteurs distincts pour le chaud, le froid et ce qui l'abîme, un sens appelé [[nociception]]. Des récepteurs à l'intérieur du corps suivent par exemple la pression artérielle ou une vessie pleine."
+      zh: "视觉、听觉、触觉、味觉和嗅觉是经典的五种感觉，但身体拥有的不止这些。[[proprioception|本体感觉]]让你闭着眼也知道四肢在哪里。内耳的平衡器官感知倾斜和转动。皮肤有分别感受温暖、寒冷和损伤的感受器，后者叫做[[nociception|伤害感受]]。身体内部的感受器则监测血压、膀胱是否充盈等情况。"
+  - id: c2
+    verify: true
+    body:
+      en: >-
+        Even touch is several senses: light touch, pressure, vibration and stretch each have their own receptors.
+        How many senses we have depends on how you count, but most lists come to well over a dozen. Each one
+        follows the same road: a [[sense]] organ, a receptor, nerve signals, and the brain's interpretation.
+      fr: "Même le toucher regroupe plusieurs sens : le toucher léger, la pression, la vibration et l'étirement ont chacun leurs récepteurs. Le nombre de nos sens dépend de la façon de compter, mais la plupart des listes en comptent bien plus d'une douzaine. Chacun suit le même chemin : un organe des [[sense|sens]], un récepteur, des signaux nerveux et l'interprétation du cerveau."
+      zh: "就连触觉也包含好几种感觉：轻触、压力、振动和牵拉各有自己的感受器。我们到底有多少种感觉，取决于怎么数，但大多数清单都远超十几种。每一种都走同样的路：[[sense|感觉]]器官、感受器、神经信号，以及大脑的解读。"
+questions:
+  - id: q1
+    kind: match
+    prompt: { en: "Match each sense to what it detects.", fr: "Associez chaque sens à ce qu'il détecte.", zh: "把每种感觉与它探测的对象配对。" }
+    pairs:
+      - { id: p1, left: { en: "Proprioception", fr: "Proprioception", zh: "本体感觉" }, right: { en: "Where your limbs are", fr: "La position de vos membres", zh: "四肢的位置" } }
+      - { id: p2, left: { en: "Balance", fr: "Équilibre", zh: "平衡觉" }, right: { en: "Head tilt and turning", fr: "L'inclinaison et la rotation de la tête", zh: "头部的倾斜和转动" } }
+      - { id: p3, left: { en: "Nociception", fr: "Nociception", zh: "伤害感受" }, right: { en: "Harm to the tissue", fr: "Ce qui abîme les tissus", zh: "组织受到的损伤" } }
+      - { id: p4, left: { en: "Hearing", fr: "Ouïe", zh: "听觉" }, right: { en: "Vibrations in the air", fr: "Les vibrations de l'air", zh: "空气中的振动" } }
+    explain: { en: "Each sense has receptors tuned to its own kind of stimulus.", fr: "Chaque sens a des récepteurs accordés à son type de stimulus.", zh: "每种感觉都有对应其刺激类型的感受器。" }
+  - id: q2
+    kind: tfwhy
+    statement: { en: "Humans have exactly five senses.", fr: "Les humains ont exactement cinq sens.", zh: "人类恰好有五种感觉。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "Balance, body position, temperature and pain are senses too.", fr: "L'équilibre, la position du corps, la température et la douleur sont aussi des sens.", zh: "平衡、身体位置、温度和疼痛也都是感觉。" } }
+      - { id: r2, text: { en: "Taste and smell are the same sense.", fr: "Le goût et l'odorat sont le même sens.", zh: "味觉和嗅觉是同一种感觉。" } }
+    answerReason: r1
+    explain: { en: "Five is a tradition, not a count.", fr: "Cinq est une tradition, pas un décompte.", zh: "“五种”只是传统说法，不是实际数目。" }
+  - id: q3
+    kind: mc
+    prompt: { en: "With your eyes closed, you touch your nose. Which sense guides your finger?", fr: "Les yeux fermés, vous touchez votre nez. Quel sens guide votre doigt ?", zh: "闭上眼睛摸自己的鼻子。是哪种感觉在引导你的手指？" }
+    options:
+      - { id: a, text: { en: "Proprioception", fr: "La proprioception", zh: "本体感觉" } }
+      - { id: b, text: { en: "Sight", fr: "La vue", zh: "视觉" } }
+      - { id: c, text: { en: "Smell", fr: "L'odorat", zh: "嗅觉" } }
+    answer: a
+    explain: { en: "Receptors in muscles and joints report where each part of the body is.", fr: "Des récepteurs dans les muscles et les articulations signalent où se trouve chaque partie du corps.", zh: "肌肉和关节里的感受器会报告身体各部分的位置。" }
+  - id: q4
+    kind: termmatch
+    terms: [perception, proprioception, nociception, sensory-receptor]
+    from: en
+    to: zh

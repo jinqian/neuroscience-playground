@@ -1,0 +1,71 @@
+id: u04-b01
+type: bite
+title: { en: "From stimulus to perception", fr: "Du stimulus à la perception", zh: "从刺激到知觉" }
+sources: ["Intro", "The Road to Perception", "Stimulus Set"]
+cards:
+  - id: c1
+    illustration: perception-road
+    body:
+      en: >-
+        Perception starts with a stimulus: light, sound, pressure, a chemical. A [[sensory-receptor]] turns that
+        energy into nerve signals, a step called [[sensory-transduction|transduction]]. The signals travel to the
+        brain, which interprets them. What you finally experience, "a red apple", is a [[perception]]: the brain's
+        best account of the world, not a copy of it.
+      fr: "La perception commence par un stimulus : de la lumière, un son, une pression, une molécule. Un [[sensory-receptor|récepteur sensoriel]] transforme cette énergie en signaux nerveux : c'est la [[sensory-transduction|transduction]]. Les signaux voyagent jusqu'au cerveau, qui les interprète. Ce que vous vivez au bout du compte, « une pomme rouge », est une [[perception]] : le meilleur récit du monde que le cerveau puisse faire, pas une copie."
+      zh: "知觉始于刺激：光、声音、压力或某种化学物质。[[sensory-receptor|感受器]]把这种能量转换成神经信号，这一步叫做[[sensory-transduction|感觉换能]]。信号传到大脑，由大脑加以解读。你最终体验到的“一个红苹果”，就是[[perception|知觉]]：它是大脑对世界的最佳描述，而不是世界的复制品。"
+  - id: c2
+    verify: true
+    body:
+      en: >-
+        Each sense picks up only a narrow range. Our eyes detect light of about 400 to 700 nanometres in wavelength;
+        bees also see ultraviolet, and some snakes sense infrared. Our ears hear roughly 20 to 20,000 vibrations per
+        second, while dogs and bats hear much higher. The world holds far more than our senses can catch.
+      fr: "Chaque sens ne capte qu'une étroite gamme. Nos yeux détectent une lumière d'environ 400 à 700 nanomètres de longueur d'onde ; les abeilles voient aussi l'ultraviolet, et certains serpents perçoivent l'infrarouge. Nos oreilles entendent à peu près de 20 à 20 000 vibrations par seconde, alors que les chiens et les chauves-souris entendent bien plus aigu. Le monde contient bien plus que ce que nos sens peuvent saisir."
+      zh: "每种感觉只能捕捉很窄的范围。我们的眼睛能探测波长约400到700纳米的光；蜜蜂还能看到紫外线，有些蛇能感知红外线。我们的耳朵大约能听到每秒20到20000次的振动，而狗和蝙蝠能听到高得多的声音。世界所包含的远比我们的感官能捕捉到的多。"
+questions:
+  - id: q1
+    kind: order
+    prompt: { en: "Put the road to perception in order.", fr: "Remettez dans l'ordre le chemin vers la perception.", zh: "把通往知觉的路径按顺序排列。" }
+    steps:
+      - { id: s1, text: { en: "A stimulus reaches the body", fr: "Un stimulus atteint le corps", zh: "刺激到达身体" } }
+      - { id: s2, text: { en: "A receptor responds to it", fr: "Un récepteur y répond", zh: "感受器对它做出反应" } }
+      - { id: s3, text: { en: "The energy becomes nerve signals", fr: "L'énergie devient des signaux nerveux", zh: "能量变成神经信号" } }
+      - { id: s4, text: { en: "The brain interprets the signals", fr: "Le cerveau interprète les signaux", zh: "大脑解读这些信号" } }
+      - { id: s5, text: { en: "You experience a perception", fr: "Vous vivez une perception", zh: "你体验到一个知觉" } }
+    explain: { en: "Stimulus → receptor → transduction → interpretation → perception.", fr: "Stimulus → récepteur → transduction → interprétation → perception.", zh: "刺激 → 感受器 → 换能 → 解读 → 知觉。" }
+  - id: q2
+    kind: mc
+    prompt: { en: "What is sensory transduction?", fr: "Qu'est-ce que la transduction sensorielle ?", zh: "什么是感觉换能？" }
+    options:
+      - { id: a, text: { en: "Turning a stimulus's energy into nerve signals", fr: "Transformer l'énergie d'un stimulus en signaux nerveux", zh: "把刺激的能量转换成神经信号" } }
+      - { id: b, text: { en: "Sending signals from one hemisphere to the other", fr: "Envoyer des signaux d'un hémisphère à l'autre", zh: "把信号从一个半球送到另一个半球" } }
+      - { id: c, text: { en: "Storing a perception as a memory", fr: "Garder une perception en mémoire", zh: "把知觉储存为记忆" } }
+    answer: a
+    explain: { en: "It happens in the receptor, the first step after the stimulus.", fr: "Elle a lieu dans le récepteur, première étape après le stimulus.", zh: "它发生在感受器中，是刺激之后的第一步。" }
+  - id: q3
+    kind: tfwhy
+    statement: { en: "Our eyes detect all the light that exists.", fr: "Nos yeux détectent toute la lumière qui existe.", zh: "我们的眼睛能探测到所有存在的光。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "They only catch a narrow band, about 400 to 700 nm; bees see ultraviolet we miss.", fr: "Ils ne captent qu'une étroite bande, d'environ 400 à 700 nm ; les abeilles voient l'ultraviolet qui nous échappe.", zh: "眼睛只能捕捉约400到700纳米的窄带；蜜蜂能看到我们看不到的紫外线。" } }
+      - { id: r2, text: { en: "Light is too fast for any eye to detect.", fr: "La lumière est trop rapide pour être détectée par un œil.", zh: "光太快了，任何眼睛都探测不到。" } }
+    answerReason: r1
+    explain: { en: "Each sense has its own range of stimuli it can pick up.", fr: "Chaque sens a sa propre gamme de stimuli qu'il peut capter.", zh: "每种感觉都有自己能捕捉的刺激范围。" }
+  - id: q4
+    kind: gap
+    prompt: { en: "Bees can see ___ light, which we can't.", fr: "Les abeilles voient la lumière ___, que nous ne voyons pas.", zh: "蜜蜂能看到我们看不到的___。" }
+    options:
+      - { id: a, text: { en: "ultraviolet", fr: "ultraviolette", zh: "紫外线" } }
+      - { id: b, text: { en: "red", fr: "rouge", zh: "红光" } }
+      - { id: c, text: { en: "green", fr: "verte", zh: "绿光" } }
+    answer: a
+    explain: { en: "Ultraviolet is just beyond violet, outside our range.", fr: "L'ultraviolet est juste au-delà du violet, hors de notre gamme.", zh: "紫外线就在紫光之外，超出了我们的范围。" }
+  - id: q5
+    kind: mc
+    prompt: { en: "Which best describes a perception?", fr: "Qu'est-ce qui décrit le mieux une perception ?", zh: "哪一项最能描述知觉？" }
+    options:
+      - { id: a, text: { en: "The brain's interpretation of nerve signals", fr: "L'interprétation des signaux nerveux par le cerveau", zh: "大脑对神经信号的解读" } }
+      - { id: b, text: { en: "An exact copy of the world inside the head", fr: "Une copie exacte du monde dans la tête", zh: "世界在脑中的精确复制品" } }
+      - { id: c, text: { en: "The stimulus itself", fr: "Le stimulus lui-même", zh: "刺激本身" } }
+    answer: a
+    explain: { en: "Perception is built by the brain, which is why it can be fooled.", fr: "La perception est construite par le cerveau, et c'est pourquoi elle peut être trompée.", zh: "知觉是大脑构建出来的，所以它也会被欺骗。" }

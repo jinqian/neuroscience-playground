@@ -1,0 +1,70 @@
+id: u04-b06
+type: bite
+title: { en: "Focusing far and near", fr: "Voir de loin et de près", zh: "看远与看近" }
+sources: ["Distance Vision", "Near Vision + Near Triad"]
+cards:
+  - id: c1
+    verify: true
+    body:
+      en: >-
+        For a sharp image, light from each point of an object must land on one point of the retina. The [[cornea]] does
+        most of the bending, about two-thirds; the [[lens-eye|lens]] fine-tunes it. For far objects the lens stays flat.
+        For near ones, a ring of muscle around it tightens, letting the elastic lens round up and bend light more:
+        [[accommodation-eye|accommodation]].
+      fr: "Pour une image nette, la lumière venue de chaque point d'un objet doit arriver sur un seul point de la rétine. La [[cornea|cornée]] fait l'essentiel de la courbure, environ deux tiers ; le [[lens-eye|cristallin]] l'ajuste finement. Pour les objets lointains, le cristallin reste plat. Pour les objets proches, un anneau de muscle qui l'entoure se contracte, ce qui laisse le cristallin élastique s'arrondir et courber davantage la lumière : c'est l'[[accommodation-eye|accommodation]]."
+      zh: "要得到清晰的像，物体上每一点发出的光都必须落到视网膜上的同一点。[[cornea|角膜]]承担了大部分折射，约三分之二；[[lens-eye|晶状体]]负责微调。看远处时，晶状体保持扁平。看近处时，环绕晶状体的一圈肌肉收紧，让有弹性的晶状体变圆，把光折射得更多：这就是[[accommodation-eye|调节]]。"
+  - id: c2
+    verify: true
+    body:
+      en: >-
+        Looking at something near sets off three changes together, the [[near-triad]]: the lenses round up, the eyes
+        turn inward so both aim at the object, and the pupils narrow, which sharpens the image. With age the lens
+        stiffens and can't round up enough. This is [[presbyopia]], and it's why many people over about 45 hold
+        books further away.
+      fr: "Regarder quelque chose de proche déclenche trois changements en même temps, la [[near-triad|triade de la vision de près]] : les cristallins s'arrondissent, les yeux se tournent vers l'intérieur pour viser tous deux l'objet, et les pupilles se resserrent, ce qui rend l'image plus nette. Avec l'âge, le cristallin se rigidifie et ne peut plus assez s'arrondir. C'est la [[presbyopia|presbytie]], et c'est pourquoi beaucoup de gens de plus de 45 ans environ tiennent leurs livres plus loin."
+      zh: "看近处的东西会同时引发三种变化，即[[near-triad|近反射三联征]]：晶状体变圆，双眼向内转以同时对准物体，瞳孔缩小让像更清晰。随着年龄增长，晶状体变硬，无法充分变圆。这就是[[presbyopia|老花眼]]，也是为什么很多四十五岁左右以上的人看书要拿远一些。"
+questions:
+  - id: q1
+    kind: match
+    prompt: { en: "Match each part of the near triad to what it does.", fr: "Associez chaque élément de la triade de près à ce qu'il fait.", zh: "把近反射三联征的每个部分与它的作用配对。" }
+    pairs:
+      - { id: p1, left: { en: "Lenses", fr: "Cristallins", zh: "晶状体" }, right: { en: "Round up", fr: "S'arrondissent", zh: "变圆" } }
+      - { id: p2, left: { en: "Eyes", fr: "Yeux", zh: "双眼" }, right: { en: "Turn inward", fr: "Se tournent vers l'intérieur", zh: "向内转" } }
+      - { id: p3, left: { en: "Pupils", fr: "Pupilles", zh: "瞳孔" }, right: { en: "Narrow", fr: "Se resserrent", zh: "缩小" } }
+    explain: { en: "Focus, aim, sharpen: all at once.", fr: "Mise au point, visée, netteté : tout en même temps.", zh: "对焦、瞄准、锐化：同时发生。" }
+  - id: q2
+    kind: mc
+    prompt: { en: "Which part of the eye does most of the bending of light?", fr: "Quelle partie de l'œil courbe le plus la lumière ?", zh: "眼睛的哪个部分承担了大部分光的折射？" }
+    options:
+      - { id: a, text: { en: "The cornea", fr: "La cornée", zh: "角膜" } }
+      - { id: b, text: { en: "The lens", fr: "Le cristallin", zh: "晶状体" } }
+      - { id: c, text: { en: "The retina", fr: "La rétine", zh: "视网膜" } }
+    answer: a
+    explain: { en: "The cornea does most of it; the lens adjusts for distance.", fr: "La cornée en fait l'essentiel ; le cristallin s'ajuste selon la distance.", zh: "角膜承担大部分；晶状体根据距离进行调整。" }
+  - id: q3
+    kind: gap
+    prompt: { en: "For near objects, the lens becomes ___.", fr: "Pour les objets proches, le cristallin devient plus ___.", zh: "看近处时，晶状体会变得更___。" }
+    options:
+      - { id: a, text: { en: "rounder", fr: "rond", zh: "圆" } }
+      - { id: b, text: { en: "flatter", fr: "plat", zh: "扁" } }
+      - { id: c, text: { en: "darker", fr: "sombre", zh: "暗" } }
+    answer: a
+    explain: { en: "Rounder bends light more, which near objects need.", fr: "Plus rond, il courbe davantage la lumière, ce dont les objets proches ont besoin.", zh: "更圆就折射得更多，这正是看近处所需要的。" }
+  - id: q4
+    kind: tfwhy
+    statement: { en: "Presbyopia happens because the eye grows too long with age.", fr: "La presbytie survient parce que l'œil s'allonge trop avec l'âge.", zh: "老花眼是因为眼睛随年龄增长变得太长。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "The lens stiffens and can no longer round up enough for near work.", fr: "Le cristallin se rigidifie et ne peut plus assez s'arrondir pour voir de près.", zh: "晶状体变硬，无法充分变圆来看近处。" } }
+      - { id: r2, text: { en: "The retina stops working at near distances.", fr: "La rétine cesse de fonctionner de près.", zh: "视网膜看近处时停止工作。" } }
+    answerReason: r1
+    explain: { en: "Reading glasses add the bending the stiff lens can't.", fr: "Les lunettes de lecture ajoutent la courbure que le cristallin rigide ne donne plus.", zh: "老花镜补上了变硬的晶状体无法提供的折射。" }
+  - id: q5
+    kind: mc
+    prompt: { en: "Why do the pupils narrow when you look at something near?", fr: "Pourquoi les pupilles se resserrent-elles quand on regarde quelque chose de proche ?", zh: "看近处时，瞳孔为什么会缩小？" }
+    options:
+      - { id: a, text: { en: "A smaller opening makes the image sharper", fr: "Une ouverture plus petite rend l'image plus nette", zh: "开口越小，像越清晰" } }
+      - { id: b, text: { en: "Near objects are always brighter", fr: "Les objets proches sont toujours plus lumineux", zh: "近处的物体总是更亮" } }
+      - { id: c, text: { en: "To rest the eye muscles", fr: "Pour reposer les muscles de l'œil", zh: "为了让眼部肌肉休息" } }
+    answer: a
+    explain: { en: "Like a small camera aperture, it widens the range that looks sharp.", fr: "Comme un petit diaphragme d'appareil photo, cela élargit la zone qui paraît nette.", zh: "就像相机的小光圈，它扩大了看起来清晰的范围。" }

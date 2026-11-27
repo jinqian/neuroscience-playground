@@ -1,0 +1,59 @@
+id: u04-b04
+type: bite
+title: { en: "Weber's law", fr: "La loi de Weber", zh: "韦伯定律" }
+sources: ["Weber's Law"]
+cards:
+  - id: c1
+    body:
+      en: >-
+        Is a 102 g letter heavier than a 100 g one? Hard to tell. A 12 g letter against a 10 g one? Easy. The extra
+        2 g is the same, but what matters is the ratio. [[webers-law|Weber's law]]: the smallest difference you can
+        notice, the [[just-noticeable-difference]], is a fixed fraction of the starting amount.
+      fr: "Une lettre de 102 g est-elle plus lourde qu'une lettre de 100 g ? Difficile à dire. Une lettre de 12 g face à une de 10 g ? Facile. Les 2 g en plus sont les mêmes, mais ce qui compte, c'est le rapport. La [[webers-law|loi de Weber]] : la plus petite différence que l'on remarque, le [[just-noticeable-difference|seuil différentiel]], est une fraction fixe de la quantité de départ."
+      zh: "102克的信比100克的重吗？很难分辨。12克的信和10克的信比呢？很容易。多出的都是2克，关键在于比例。[[webers-law|韦伯定律]]：你能察觉的最小差别，即[[just-noticeable-difference|最小可觉差]]，是起始量的一个固定比例。"
+  - id: c2
+    verify: true
+    body:
+      en: >-
+        The fraction differs between senses: a few percent for lifted weights, more for some others. But within a sense,
+        double the starting amount and you need double the difference to notice it. One candle added to a dark room
+        is obvious; one added to fifty lit candles is not. The rule holds best in the middle range.
+      fr: "La fraction varie d'un sens à l'autre : quelques pour cent pour des poids soulevés, davantage pour d'autres. Mais au sein d'un même sens, doublez la quantité de départ et il vous faut une différence double pour la remarquer. Une bougie ajoutée dans une pièce sombre se voit tout de suite ; ajoutée à cinquante bougies allumées, non. La règle marche le mieux dans la gamme moyenne."
+      zh: "这个比例因感觉而异：提起的重量约为百分之几，有些感觉更大。但在同一种感觉里，起始量翻倍，需要的差别也要翻倍才能察觉。黑屋里多点一支蜡烛一目了然；在五十支点亮的蜡烛中再加一支就不明显了。这条规律在中等范围内最准确。"
+questions:
+  - id: q1
+    kind: mc
+    prompt: { en: "You can just tell 103 g from 100 g. About what difference would you need at 200 g?", fr: "Vous distinguez tout juste 103 g de 100 g. Quelle différence vous faudrait-il à peu près à 200 g ?", zh: "你刚好能分辨103克和100克。在200克时大约需要多大的差别？" }
+    options:
+      - { id: a, text: { en: "About 6 g", fr: "Environ 6 g", zh: "约6克" } }
+      - { id: b, text: { en: "About 3 g", fr: "Environ 3 g", zh: "约3克" } }
+      - { id: c, text: { en: "About 1 g", fr: "Environ 1 g", zh: "约1克" } }
+    answer: a
+    explain: { en: "Same ratio, 3%: double the weight, double the difference.", fr: "Même rapport, 3 % : poids doublé, différence doublée.", zh: "比例不变，都是3%：重量翻倍，差别也翻倍。" }
+  - id: q2
+    kind: gap
+    prompt: { en: "The smallest difference you can notice grows in ___ to the starting amount.", fr: "La plus petite différence remarquable grandit en ___ de la quantité de départ.", zh: "你能察觉的最小差别与起始量成___增长。" }
+    options:
+      - { id: a, text: { en: "proportion", fr: "proportion", zh: "正比" } }
+      - { id: b, text: { en: "opposition", fr: "opposition", zh: "反比" } }
+      - { id: c, text: { en: "no relation", fr: "aucun rapport", zh: "无关" } }
+    answer: a
+    explain: { en: "That is Weber's law in one line.", fr: "C'est la loi de Weber en une ligne.", zh: "这就是一句话版的韦伯定律。" }
+  - id: q3
+    kind: tfwhy
+    statement: { en: "One extra candle is easier to notice in a room lit by one candle than in a room lit by fifty.", fr: "Une bougie de plus se remarque plus facilement dans une pièce éclairée par une bougie que par cinquante.", zh: "在一支蜡烛照亮的房间里多加一支，比在五十支蜡烛照亮的房间里多加一支更容易察觉。" }
+    isTrue: true
+    reasons:
+      - { id: r1, text: { en: "One more is double the light in the first room, but only 2% more in the second.", fr: "Une de plus double la lumière dans la première pièce, mais n'ajoute que 2 % dans la seconde.", zh: "在第一个房间里多一支就是光线加倍，在第二个房间里只多2%。" } }
+      - { id: r2, text: { en: "Candles are dimmer in larger groups.", fr: "Les bougies éclairent moins quand elles sont nombreuses.", zh: "蜡烛多了就会变暗。" } }
+    answerReason: r1
+    explain: { en: "What we notice is the ratio, not the absolute change.", fr: "Ce que nous remarquons, c'est le rapport, pas le changement absolu.", zh: "我们察觉的是比例，而不是绝对变化量。" }
+  - id: q4
+    kind: mc
+    prompt: { en: "Someone's ratio for dots is 10%. At 40 dots, about how many extra dots do they need to notice?", fr: "Le rapport d'une personne pour des points est de 10 %. À 40 points, de combien de points en plus a-t-elle besoin à peu près ?", zh: "某人对点数的比例是10%。在40个点时，大约要多几个点才能察觉？" }
+    options:
+      - { id: a, text: { en: "About 4", fr: "Environ 4", zh: "约4个" } }
+      - { id: b, text: { en: "About 10", fr: "Environ 10", zh: "约10个" } }
+      - { id: c, text: { en: "About 40", fr: "Environ 40", zh: "约40个" } }
+    answer: a
+    explain: { en: "10% of 40 is 4.", fr: "10 % de 40, c'est 4.", zh: "40的10%是4。" }

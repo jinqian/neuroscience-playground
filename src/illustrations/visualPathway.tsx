@@ -15,7 +15,7 @@ export function VisualPathwayArt(art: ArtProps) {
   const hit = (d: string) => <path d={d} fill="none" stroke="transparent" strokeWidth="18" />
   const wire = (d: string, c: string) => <path d={d} fill="none" stroke={c} strokeWidth="4" strokeLinecap="round" />
   return (
-    <ArtSvg viewBox="0 0 520 470" label="The visual pathway seen from above">
+    <ArtSvg viewBox="0 0 540 480" label="The visual pathway seen from above">
       <path d="M228 110C120 108 52 190 56 300C60 390 130 436 228 436ZM232 110C340 108 408 190 404 300C400 390 330 436 232 436Z" fill="#eef0f4" stroke={INK} strokeWidth="2" />
       <g fill="#fff" stroke={INK} strokeWidth="2">
         <circle cx={160} cy={58} r={30} />
@@ -50,22 +50,22 @@ export function VisualPathwayArt(art: ArtProps) {
       </Region>
       {art.labels && (
         <g>
-          <Label x={100} y={40} anchor="end">left eye</Label>
-          <Label x={360} y={40} anchor="start">right eye</Label>
-          <Label x={330} y={118} anchor="start">optic nerve</Label>
-          <Label x={262} y={166} anchor="start">optic chiasm</Label>
-          <Label x={330} y={214} anchor="start">optic tract</Label>
-          <Label x={340} y={262} anchor="start">LGN (thalamus)</Label>
-          <Label x={360} y={316} anchor="start">optic radiation</Label>
-          <Label x={230} y={462}>visual cortex</Label>
-          <Label x={22} y={150} anchor="start">right half of view</Label>
-          <Label x={22} y={172} anchor="start">left half of view</Label>
+          <Label x={124} y={34} anchor="end" size={19}>left eye</Label>
+          <Label x={336} y={34} anchor="start" size={19}>right eye</Label>
+          <Label x={322} y={112} anchor="start" size={19}>optic nerve</Label>
+          <Label x={258} y={168} anchor="start" size={19}>optic chiasm</Label>
+          <Label x={300} y={212} anchor="start" size={19}>optic tract</Label>
+          <Label x={334} y={264} anchor="start" size={19}>LGN (thalamus)</Label>
+          <Label x={346} y={318} anchor="start" size={19}>optic radiation</Label>
+          <Label x={346} y={420} anchor="start" size={19}>visual cortex</Label>
+          <Label x={22} y={456} anchor="start" size={17}>right half of view</Label>
+          <Label x={22} y={476} anchor="start" size={17}>left half of view</Label>
         </g>
       )}
       {art.labels && (
         <g strokeWidth="4">
-          <path d="M4 145H16" stroke={RIGHT_FIELD} />
-          <path d="M4 167H16" stroke={LEFT_FIELD} />
+          <path d="M4 450H16" stroke={RIGHT_FIELD} />
+          <path d="M4 470H16" stroke={LEFT_FIELD} />
         </g>
       )}
     </ArtSvg>
