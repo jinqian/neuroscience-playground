@@ -2,6 +2,10 @@ import type { FC } from 'react'
 import { ActionPotentialArt } from './actionPotential'
 import { ArteriesArt } from './arteries'
 import { BLEED_REGIONS, BleedsArt } from './bleeds'
+import { EYE_REGIONS, EyeAnatomyArt } from './eyeAnatomy'
+import { IllusionsArt } from './illusions'
+import { PerceptionRoadArt } from './perceptionRoad'
+import { PATHWAY_REGIONS, VisualPathwayArt } from './visualPathway'
 import { AUTONOMIC_REGIONS, AutonomicArt } from './autonomic'
 import { CNS_PNS_REGIONS, CnsPnsArt } from './cnsPns'
 import { CortexFoldingArt } from './cortexFolding'
@@ -57,6 +61,10 @@ export const ILLUSTRATIONS: Record<string, FC> = {
   territories: () => <TerritoryViewsArt />,
   'territories-top': () => <TerritoriesTopArt labels />,
   bleeds: () => <BleedsArt labels />,
+  'perception-road': PerceptionRoadArt,
+  illusions: IllusionsArt,
+  'eye-anatomy': () => <EyeAnatomyArt labels />,
+  'visual-pathway': () => <VisualPathwayArt labels />,
 }
 
 /** Tappable figures by id, with the region ids a learner can tap. */
@@ -72,4 +80,6 @@ export const FIGURES: Record<string, { Component: FC<FigureProps>; regions: stri
   'spinal-levels': { Component: (p) => <SpinalLevelsArt onTap={p.onTap} picked={p.picked} />, regions: SPINAL_LEVEL_REGIONS },
   'territories-top': { Component: (p) => <TerritoriesTopArt onTap={p.onTap} picked={p.picked} />, regions: TERRITORY_REGIONS },
   bleeds: { Component: (p) => <BleedsArt onTap={p.onTap} picked={p.picked} />, regions: BLEED_REGIONS },
+  'eye-anatomy': { Component: (p) => <EyeAnatomyArt onTap={p.onTap} picked={p.picked} />, regions: EYE_REGIONS },
+  'visual-pathway': { Component: (p) => <VisualPathwayArt onTap={p.onTap} picked={p.picked} />, regions: PATHWAY_REGIONS },
 }
