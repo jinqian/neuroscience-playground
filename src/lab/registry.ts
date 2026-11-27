@@ -4,6 +4,7 @@ import { ThresholdSim } from '../sims/threshold/ThresholdSim'
 import { FlatMapSim } from '../sims/flatmap/FlatMapSim'
 import { LesionSim } from '../sims/lesion/LesionSim'
 import { ArterySim } from '../sims/artery/ArterySim'
+import { WeberSim } from '../sims/weber/WeberSim'
 import { UnfoldingSim } from '../sims/unfolding/UnfoldingSim'
 import type { SimProps } from './types'
 
@@ -17,4 +18,5 @@ export const SIMS: Record<string, { Component: FC<SimProps> }> = {
   flatmap: { Component: FlatMapSim },
   lesion: { Component: LesionSim },
   artery: { Component: ArterySim },
+  weber: { Component: WeberSim },
 }

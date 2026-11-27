@@ -410,3 +410,13 @@ button { font: inherit; color: inherit; }
 .artery__pickers { display: flex; flex-wrap: wrap; gap: 10px 18px; }
 .artery__chip::before { content: ''; display: inline-block; width: 10px; height: 10px; border-radius: 3px; background: var(--swatch); margin-right: 6px; vertical-align: -1px; }
 .artery__deficit { color: #fff; font-weight: 700; font-size: 15px; line-height: 1.45; }
+
+/* Weber's law */
+.weber__boxes { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.weber__box { background: #fff; border: 3px solid transparent; border-radius: 14px; padding: 8px; cursor: pointer; }
+.weber__box:hover, .weber__box:focus-visible { border-color: #ff5fa8; }
+.weber__box svg { display: block; width: 100%; height: auto; }
+.weber__chart { width: 100%; max-width: 420px; height: auto; background: rgb(255 255 255 / .06); border-radius: 12px; }
+.weber__val { fill: #fff; font-weight: 800; font-size: 13px; }
+.weber__tick, .weber__axis { fill: #a49dc2; font-size: 12px; font-weight: 700; }
+.weber__ratios { color: #fff; font-weight: 700; font-size: 15px; margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 4px; }
