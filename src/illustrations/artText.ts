@@ -240,6 +240,13 @@ export const ART_TEXT: Record<string, { fr: string; zh: string }> = {
   'Right middle cerebral artery territory': { fr: 'Territoire de l’artère cérébrale moyenne droite', zh: '右侧大脑中动脉供血区' },
   'Right anterior cerebral artery territory': { fr: 'Territoire de l’artère cérébrale antérieure droite', zh: '右侧大脑前动脉供血区' },
   'Right posterior cerebral artery territory': { fr: 'Territoire de l’artère cérébrale postérieure droite', zh: '右侧大脑后动脉供血区' },
+  'cornea': { fr: "cornée", zh: '角膜' },
+  'lens': { fr: "cristallin", zh: '晶状体' },
+  'retina': { fr: "rétine", zh: '视网膜' },
+  'far object': { fr: "objet lointain", zh: '远处物体' },
+  'near object': { fr: "objet proche", zh: '近处物体' },
+  'glasses': { fr: "lunettes", zh: '眼镜' },
+  'An eye focusing light from an object': { fr: "Un œil qui fait la mise au point sur un objet", zh: '眼睛对物体发出的光进行聚焦' },
 }
 
 /** An illustration's text in the given language (English if there is no translation). */

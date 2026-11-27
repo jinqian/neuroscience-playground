@@ -420,3 +420,7 @@ button { font: inherit; color: inherit; }
 .weber__val { fill: #fff; font-weight: 800; font-size: 13px; }
 .weber__tick, .weber__axis { fill: #a49dc2; font-size: 12px; font-weight: 700; }
 .weber__ratios { color: #fff; font-weight: 700; font-size: 15px; margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 4px; }
+
+/* Focus the eye */
+.focus__slider { flex-direction: column; gap: 6px; color: #fff; }
+.focus__slider input { width: 100%; }

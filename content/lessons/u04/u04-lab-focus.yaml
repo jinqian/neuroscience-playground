@@ -1,0 +1,49 @@
+id: u04-lab-focus
+type: lab
+title: { en: "Focus the eye", fr: "Faire la mise au point", zh: "给眼睛对焦" }
+sources: ["Distance Vision", "Near Vision + Near Triad", "Emmetropization"]
+intro:
+  - id: c1
+    body:
+      en: >-
+        To see sharply, the eye must bring the light from each point of an object back together on the [[retina]].
+        Here you control the [[lens-eye|lens]]: flatter bends light less, rounder bends it more. Watch where the
+        rays meet. Four eyes are waiting: two normal ones, one a little too long and one a little too short.
+      fr: "Pour voir net, l'œil doit rassembler sur la [[retina|rétine]] la lumière venue de chaque point d'un objet. Ici, vous commandez le [[lens-eye|cristallin]] : plus plat, il courbe moins la lumière ; plus rond, il la courbe davantage. Regardez où les rayons se rejoignent. Quatre yeux attendent : deux normaux, un un peu trop long et un un peu trop court."
+      zh: "要看得清楚，眼睛必须把物体上每一点发出的光重新汇聚到[[retina|视网膜]]上。这里由你控制[[lens-eye|晶状体]]：越扁，折光越少；越圆，折光越多。看看光线在哪里汇聚。有四只眼睛在等你：两只正常，一只稍长，一只稍短。"
+sim: focus
+goal: { en: "Solve all four tasks.", fr: "Résolvez les quatre tâches.", zh: "完成全部四个任务。" }
+simplified:
+  en: >-
+    A real eye bends light at several surfaces, and the [[cornea]] does most of the work. Here the cornea and lens
+    are lumped together, and the eye shapes are exaggerated so the difference is easy to see.
+  fr: "Un vrai œil courbe la lumière à plusieurs surfaces, et la [[cornea|cornée]] fait l'essentiel du travail. Ici, la cornée et le cristallin sont regroupés, et les formes d'œil sont exagérées pour que la différence se voie bien."
+  zh: "真实的眼睛在好几个界面上折射光线，其中[[cornea|角膜]]承担了大部分工作。这里把角膜和晶状体合在一起计算，眼睛的形状也被夸大，好让差别一目了然。"
+reflection:
+  - id: q1
+    kind: mc
+    prompt: { en: "What does the lens do when you look from a far object to a near one?", fr: "Que fait le cristallin quand vous passez d'un objet lointain à un objet proche ?", zh: "当你从看远处转为看近处时，晶状体会怎样？" }
+    options:
+      - { id: a, text: { en: "It rounds up to bend light more", fr: "Il s'arrondit pour courber davantage la lumière", zh: "变圆，把光折射得更多" } }
+      - { id: b, text: { en: "It flattens to bend light less", fr: "Il s'aplatit pour courber moins la lumière", zh: "变扁，把光折射得更少" } }
+      - { id: c, text: { en: "It moves backwards in the eye", fr: "Il recule dans l'œil", zh: "在眼球里向后移动" } }
+    answer: a
+    explain: { en: "Light from near things spreads out, so it needs more bending. This is [[accommodation-eye|accommodation]].", fr: "La lumière des objets proches s'écarte : il faut la courber davantage. C'est l'[[accommodation-eye|accommodation]].", zh: "近处物体的光是发散的，需要更多折射。这就是[[accommodation-eye|调节]]。" }
+  - id: q2
+    kind: tfwhy
+    statement: { en: "A short-sighted eye focuses far objects in front of the retina.", fr: "Un œil myope fait la mise au point des objets lointains devant la rétine.", zh: "近视眼把远处物体的焦点落在视网膜前方。" }
+    isTrue: true
+    reasons:
+      - { id: r1, text: { en: "The eye is too long for its bending power, so the rays meet too early.", fr: "L'œil est trop long pour sa puissance : les rayons se rejoignent trop tôt.", zh: "眼睛相对其屈光力来说太长，所以光线汇聚得太早。" } }
+      - { id: r2, text: { en: "The lens is too flat to see anything.", fr: "Le cristallin est trop plat pour voir quoi que ce soit.", zh: "晶状体太扁，什么都看不见。" } }
+    answerReason: r1
+    explain: { en: "Spreading (−) glasses move the focus back onto the retina. This is [[myopia]].", fr: "Des verres divergents (−) ramènent le point net sur la rétine. C'est la [[myopia|myopie]].", zh: "发散（−）镜片把焦点移回视网膜上。这就是[[myopia|近视]]。" }
+  - id: q3
+    kind: mc
+    prompt: { en: "Which glasses help a long-sighted eye read?", fr: "Quels verres aident un œil hypermétrope à lire ?", zh: "哪种眼镜能帮助远视眼看书？" }
+    options:
+      - { id: a, text: { en: "Gathering (+) glasses", fr: "Des verres convergents (+)", zh: "会聚（+）镜片" } }
+      - { id: b, text: { en: "Spreading (−) glasses", fr: "Des verres divergents (−)", zh: "发散（−）镜片" } }
+      - { id: c, text: { en: "Tinted glasses", fr: "Des verres teintés", zh: "有色镜片" } }
+    answer: a
+    explain: { en: "A short eye needs extra bending, which the lens alone can't give for near things. This is [[hyperopia]].", fr: "Un œil trop court a besoin de courbure en plus, que le cristallin seul ne peut fournir de près. C'est l'[[hyperopia|hypermétropie]].", zh: "眼轴过短的眼睛需要额外的折射，看近处时光靠晶状体做不到。这就是[[hyperopia|远视]]。" }

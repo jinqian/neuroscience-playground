@@ -5,6 +5,7 @@ import { FlatMapSim } from '../sims/flatmap/FlatMapSim'
 import { LesionSim } from '../sims/lesion/LesionSim'
 import { ArterySim } from '../sims/artery/ArterySim'
 import { WeberSim } from '../sims/weber/WeberSim'
+import { FocusSim } from '../sims/focus/FocusSim'
 import { UnfoldingSim } from '../sims/unfolding/UnfoldingSim'
 import type { SimProps } from './types'
 
@@ -19,4 +20,5 @@ export const SIMS: Record<string, { Component: FC<SimProps> }> = {
   lesion: { Component: LesionSim },
   artery: { Component: ArterySim },
   weber: { Component: WeberSim },
+  focus: { Component: FocusSim },
 }
