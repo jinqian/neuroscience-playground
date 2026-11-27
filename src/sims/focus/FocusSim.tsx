@@ -17,7 +17,7 @@ type Feedback = { kind: 'solved'; id: string } | { kind: 'not-yet' } | { kind: '
 export function FocusSim({ onGoalMet, goalMet: reached }: SimProps) {
   const { lang } = useLang()
   const [index, setIndex] = useState(reached ? TASKS.length : 0)
-  const [lens, setLens] = useState(0)
+  const [lens, setLens] = useState(TASKS[0].start)
   const [glasses, setGlasses] = useState<Glasses>('none')
   const [feedback, setFeedback] = useState<Feedback | null>(null)
   const goalSent = useRef(reached)
@@ -36,7 +36,7 @@ export function FocusSim({ onGoalMet, goalMet: reached }: SimProps) {
     if (taskSolvable(task, lens, worn)) {
       setFeedback({ kind: 'solved', id: task.id })
       setIndex((i) => i + 1)
-      setLens(0)
+      setLens(TASKS[index + 1]?.start ?? 0)
       setGlasses('none')
     } else if (task.glasses && worn !== 'none' && worn !== task.fix) {
       setFeedback({ kind: 'wrong-glasses', glasses: worn })
@@ -48,7 +48,7 @@ export function FocusSim({ onGoalMet, goalMet: reached }: SimProps) {
   const message = !feedback ? ''
     : feedback.kind === 'solved' ? t(SOLVED[feedback.id], lang)
     : feedback.kind === 'wrong-glasses' ? t(feedback.glasses === 'minus' ? 'whyMinusWrong' : 'whyPlusWrong', lang)
-    : t('focusNotYet', lang)
+    : `${t('focusNotYet', lang)} ${t(WHERE[where(offset)], lang)}`
 
   return (
     <div className="sim focus">

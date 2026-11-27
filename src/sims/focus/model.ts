@@ -6,7 +6,8 @@
 export type Glasses = 'none' | 'minus' | 'plus'
 /** A long eye is short-sighted; a short eye is long-sighted. */
 export type EyeKind = 'normal' | 'long' | 'short'
-export type FocusTask = { id: 't1' | 't2' | 't3' | 't4'; eye: EyeKind; object: 'far' | 'near'; glasses: boolean; fix: Glasses }
+/** `start`: the lens setting a task opens with (task 1 starts still rounded from close work). */
+export type FocusTask = { id: 't1' | 't2' | 't3' | 't4'; eye: EyeKind; object: 'far' | 'near'; glasses: boolean; fix: Glasses; start: number }
 export type Where = 'front' | 'on' | 'behind'
 
 export const LENS_MIN = 0
@@ -19,10 +20,10 @@ export const EYE_LENGTH: Record<EyeKind, number> = { normal: 1000 / BASE_POWER, 
 const TOLERANCE_MM = 0.15
 
 export const TASKS: FocusTask[] = [
-  { id: 't1', eye: 'normal', object: 'far', glasses: false, fix: 'none' },
-  { id: 't2', eye: 'normal', object: 'near', glasses: false, fix: 'none' },
-  { id: 't3', eye: 'long', object: 'far', glasses: true, fix: 'minus' },
-  { id: 't4', eye: 'short', object: 'near', glasses: true, fix: 'plus' },
+  { id: 't1', eye: 'normal', object: 'far', glasses: false, fix: 'none', start: 6 },
+  { id: 't2', eye: 'normal', object: 'near', glasses: false, fix: 'none', start: 0 },
+  { id: 't3', eye: 'long', object: 'far', glasses: true, fix: 'minus', start: 0 },
+  { id: 't4', eye: 'short', object: 'near', glasses: true, fix: 'plus', start: 0 },
 ]
 
 /** Where the rays meet, relative to the retina: above 0 behind it, below 0 in front of it. */

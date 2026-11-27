@@ -27,11 +27,11 @@ describe('Weber sim', () => {
     tap('weberLeft')
     expect(screen.getByRole('status')).toHaveTextContent(t('weberYes', 'en', { a: 15, b: 10 }))
     tap('weberRight')
-    expect(screen.getByRole('status')).toHaveTextContent(t('weberNo', 'en', { a: 13, b: 10 }).split(':')[0])
+    expect(screen.getByRole('status')).toHaveTextContent(t('weberNo', 'en', { a: 14, b: 10 }))
     expect(screen.getByText(t('weberTrial', 'en', { n: 3, total: TRIALS_PER_ROUND }))).toBeInTheDocument()
   })
 
-  test('21 taps finish the experiment, show the chart and reach the goal once', () => {
+  test('three rounds of taps finish the experiment, show the chart and reach the goal once', () => {
     const { tap, onGoalMet } = setup()
     for (let i = 0; i < TRIALS_PER_ROUND * 3; i++) tap('weberLeft')
     expect(onGoalMet).toHaveBeenCalledTimes(1)

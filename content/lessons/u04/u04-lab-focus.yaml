@@ -8,9 +8,9 @@ intro:
       en: >-
         To see sharply, the eye must bring the light from each point of an object back together on the [[retina]].
         Here you control the [[lens-eye|lens]]: flatter bends light less, rounder bends it more. Watch where the
-        rays meet. Four eyes are waiting: two normal ones, one a little too long and one a little too short.
-      fr: "Pour voir net, l'œil doit rassembler sur la [[retina|rétine]] la lumière venue de chaque point d'un objet. Ici, vous commandez le [[lens-eye|cristallin]] : plus plat, il courbe moins la lumière ; plus rond, il la courbe davantage. Regardez où les rayons se rejoignent. Quatre yeux attendent : deux normaux, un un peu trop long et un un peu trop court."
-      zh: "要看得清楚，眼睛必须把物体上每一点发出的光重新汇聚到[[retina|视网膜]]上。这里由你控制[[lens-eye|晶状体]]：越扁，折光越少；越圆，折光越多。看看光线在哪里汇聚。有四只眼睛在等你：两只正常，一只稍长，一只稍短。"
+        rays meet. Four tasks are waiting: one normal eye looking far and then near, one eye a little too long and one a little too short.
+      fr: "Pour voir net, l'œil doit rassembler sur la [[retina|rétine]] la lumière venue de chaque point d'un objet. Ici, vous commandez le [[lens-eye|cristallin]] : plus plat, il courbe moins la lumière ; plus rond, il la courbe davantage. Regardez où les rayons se rejoignent. Quatre tâches attendent : un œil normal qui regarde loin puis près, un œil un peu trop long et un un peu trop court."
+      zh: "要看得清楚，眼睛必须把物体上每一点发出的光重新汇聚到[[retina|视网膜]]上。这里由你控制[[lens-eye|晶状体]]：越扁，折光越少；越圆，折光越多。看看光线在哪里汇聚。有四个任务在等你：一只正常的眼睛先看远再看近，一只眼睛稍长，一只稍短。"
 sim: focus
 goal: { en: "Solve all four tasks.", fr: "Résolvez les quatre tâches.", zh: "完成全部四个任务。" }
 simplified:

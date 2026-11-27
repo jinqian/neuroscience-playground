@@ -40,6 +40,8 @@ describe('focus model', () => {
   })
 
   test('the four tasks follow the spec, and each is solvable only with its fix', () => {
+    expect(TASKS[0].start).toBeGreaterThan(0)
+    expect(sharp(imageOffsetMm('normal', 'far', TASKS[0].start, 'none'))).toBe(false)
     expect(TASKS.map((t) => [t.id, t.eye, t.object, t.glasses, t.fix])).toEqual([
       ['t1', 'normal', 'far', false, 'none'], ['t2', 'normal', 'near', false, 'none'],
       ['t3', 'long', 'far', true, 'minus'], ['t4', 'short', 'near', true, 'plus'],

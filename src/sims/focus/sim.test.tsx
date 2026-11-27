@@ -13,7 +13,7 @@ const setup = (goalMet = false) => {
   const check = () => fireEvent.click(screen.getByRole('button', { name: t('focusCheck', 'en') }))
   const glasses = (k: 'glassesNone' | 'glassesMinus' | 'glassesPlus') => fireEvent.click(screen.getByRole('button', { name: t(k, 'en') }))
   const solveAll = () => {
-    check(); lens(4); check()
+    lens(0); check(); lens(4); check()
     glasses('glassesMinus'); lens(0.5); check()
     glasses('glassesPlus'); lens(8); check()
   }
@@ -28,11 +28,17 @@ describe('focus sim', () => {
     expect(screen.queryByRole('group', { name: t('glassesPick', 'en') })).toBeNull()
   })
 
-  test('moving the slider changes the live line from sharp to in front', () => {
-    const { lens } = setup()
-    expect(screen.getByText(t('focusOn', 'en'))).toBeInTheDocument()
-    lens(3)
+  test('task 1 opens out of focus, and checking then says which way', () => {
+    const { check } = setup()
     expect(screen.getByText(t('focusFront', 'en'))).toBeInTheDocument()
+    check()
+    expect(status()).toHaveTextContent(`${t('focusNotYet', 'en')} ${t('focusFront', 'en')}`)
+  })
+
+  test('moving the slider changes the live line from in front to sharp', () => {
+    const { lens } = setup()
+    lens(0)
+    expect(screen.getByText(t('focusOn', 'en'))).toBeInTheDocument()
   })
 
   test('checking when blurry says not yet', () => {
@@ -43,8 +49,8 @@ describe('focus sim', () => {
   })
 
   test('task 1 solves at a relaxed lens and moves to task 2', () => {
-    const { check } = setup()
-    check()
+    const { check, lens } = setup()
+    lens(0); check()
     expect(status()).toHaveTextContent(t('focusSolvedT1', 'en'))
     expect(screen.getByText(t('focusT2', 'en'))).toBeInTheDocument()
     expect(screen.getByText(t('focusBehind', 'en'))).toBeInTheDocument()
@@ -52,7 +58,7 @@ describe('focus sim', () => {
 
   test('task 3 offers glasses; the wrong glasses explain themselves', () => {
     const { check, lens, glasses } = setup()
-    check(); lens(4); check()
+    lens(0); check(); lens(4); check()
     expect(screen.getByRole('group', { name: t('glassesPick', 'en') })).toBeInTheDocument()
     glasses('glassesPlus'); check()
     expect(status()).toHaveTextContent(t('whyPlusWrong', 'en'))
