@@ -57,7 +57,7 @@ export function FieldsSim({ onGoalMet, goalMet: reached }: SimProps) {
       )}
       <div className="fields__board">
         <div className="unfold__art fields__pathway">
-          <VisualPathwayArt />
+          <VisualPathwayArt sideLabels />
           {CUTS.map((c) => (
             <button key={c} type="button" className="fields__cut" aria-label={t(NAME[c], lang)} aria-pressed={cut === c}
               title={t(NAME[c], lang)} style={{ left: `${(SPOT[c].x / 540) * 100}%`, top: `${(SPOT[c].y / 480) * 100}%` }} onClick={() => tap(c)}>

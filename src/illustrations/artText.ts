@@ -306,6 +306,7 @@ export const ART_TEXT: Record<string, { fr: string; zh: string }> = {
   "the crossing": { fr: "le croisement", zh: "交叉处" },
   "behind it, right": { fr: "après lui, à droite", zh: "交叉后，右侧" },
   "Three patterns of lost view": { fr: "Trois façons de perdre la vue", zh: "三种视野缺损的样子" },
+  "pigment layer": { fr: "couche pigmentaire", zh: "色素层" },
 }
 
 /** An illustration's text in the given language (English if there is no translation). */

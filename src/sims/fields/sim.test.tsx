@@ -47,8 +47,16 @@ describe('field cutter sim', () => {
   })
 
   test('coming back after the goal shows all solved', () => {
-    setup(true)
+    const { onGoalMet } = setup(true)
     expect(screen.getByText(t('fieldsAllSolved', 'en'))).toBeInTheDocument()
+    expect(onGoalMet).not.toHaveBeenCalled()
+  })
+
+  test('the pathway drawing says which eye is which', () => {
+    setup()
+    const pathway = document.querySelector('.fields__pathway')!
+    expect(pathway.textContent).toContain('left eye')
+    expect(pathway.textContent).toContain('right eye')
   })
 
   test('it works in Chinese', () => {

@@ -11,7 +11,7 @@ const LEFT_FIELD = '#2f80ed'
  * The visual pathway seen from above, front at the top: the person's left is on the left.
  * Fibres from the inner half of each retina cross at the chiasm, so each hemisphere sees the opposite half of the view.
  */
-export function VisualPathwayArt(art: ArtProps) {
+export function VisualPathwayArt({ sideLabels, ...art }: ArtProps & { /** Only the 'left eye' / 'right eye' labels. */ sideLabels?: boolean }) {
   const hit = (d: string) => <path d={d} fill="none" stroke="transparent" strokeWidth="18" />
   const wire = (d: string, c: string) => <path d={d} fill="none" stroke={c} strokeWidth="4" strokeLinecap="round" />
   return (
@@ -48,10 +48,14 @@ export function VisualPathwayArt(art: ArtProps) {
         {wire('M144 270Q118 320 140 366M152 272Q150 330 170 372M160 270Q190 320 200 374', RIGHT_FIELD)}
         {wire('M316 270Q342 320 320 366M308 272Q310 330 290 372M300 270Q270 320 260 374', LEFT_FIELD)}
       </Region>
-      {art.labels && (
+      {(art.labels || sideLabels) && (
         <g>
           <Label x={124} y={34} anchor="end" size={19}>left eye</Label>
           <Label x={336} y={34} anchor="start" size={19}>right eye</Label>
+        </g>
+      )}
+      {art.labels && (
+        <g>
           <Label x={322} y={112} anchor="start" size={19}>optic nerve</Label>
           <Label x={258} y={168} anchor="start" size={19}>optic chiasm</Label>
           <Label x={300} y={212} anchor="start" size={19}>optic tract</Label>

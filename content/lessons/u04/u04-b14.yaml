@@ -8,10 +8,10 @@ cards:
     body:
       en: >-
         Newborns see poorly. The visual system wires itself up with experience during a [[critical-period]] in early
-        childhood. If one eye gets a blurred image, from a cloudy lens or a strong focusing error, or turns inward, the
-        brain favours the other eye. The weak eye can stay weak even once the cause is fixed: [[amblyopia]].
-      fr: "Les nouveau-nés voient mal. Le système visuel se câble avec l'expérience pendant une [[critical-period|période critique]] de la petite enfance. Si un œil reçoit une image floue, à cause d'un cristallin trouble ou d'un fort défaut de mise au point, ou s'il dévie vers l'intérieur, le cerveau favorise l'autre œil. L'œil faible peut le rester même une fois la cause corrigée : c'est l'[[amblyopia|amblyopie]]."
-      zh: "新生儿视力很差。视觉系统要在幼儿期的[[critical-period|关键期]]里，依靠经验把线路接好。如果一只眼睛得到的是模糊的像（比如晶状体混浊或严重的屈光不正），或者眼睛向内偏斜，大脑就会偏向另一只眼睛。即使后来原因被纠正，这只弱眼仍可能一直弱下去：这就是[[amblyopia|弱视]]。"
+        childhood. If one eye gets a blurred image, from a cloudy lens or a strong focusing error, or turns in or out (a
+        squint), the brain favours the other eye. The weak eye can stay weak even once the cause is fixed: [[amblyopia]].
+      fr: "Les nouveau-nés voient mal. Le système visuel se câble avec l'expérience pendant une [[critical-period|période critique]] de la petite enfance. Si un œil reçoit une image floue, à cause d'un cristallin trouble ou d'un fort défaut de mise au point, ou s'il dévie (strabisme), le cerveau favorise l'autre œil. L'œil faible peut le rester même une fois la cause corrigée : c'est l'[[amblyopia|amblyopie]]."
+      zh: "新生儿视力很差。视觉系统要在幼儿期的[[critical-period|关键期]]里，依靠经验把线路接好。如果一只眼睛得到的是模糊的像（比如晶状体混浊或严重的屈光不正），或者眼睛斜视，大脑就会偏向另一只眼睛。即使后来原因被纠正，这只弱眼仍可能一直弱下去：这就是[[amblyopia|弱视]]。"
   - id: c2
     verify: true
     body:

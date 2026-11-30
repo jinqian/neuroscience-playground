@@ -9,9 +9,9 @@ cards:
       en: >-
         Each retina has two kinds of photoreceptor. About 120 million [[rod-cell|rods]] are so sensitive that they work in
         starlight, but they see no colour and little detail; most lie away from the centre. About 6 million
-        [[cone-cell|cones]] need brighter light, but give colour and fine detail; they are packed into the [[fovea]].
-      fr: "Chaque rétine possède deux sortes de photorécepteurs. Environ 120 millions de [[rod-cell|bâtonnets]] sont si sensibles qu'ils fonctionnent à la lumière des étoiles, mais ils ne voient ni couleur ni détail fin ; la plupart se trouvent loin du centre. Environ 6 millions de [[cone-cell|cônes]] ont besoin de plus de lumière, mais donnent la couleur et le détail ; ils sont serrés dans la [[fovea|fovéa]]."
-      zh: "每个视网膜有两种感光细胞。约1.2亿个[[rod-cell|视杆细胞]]极其灵敏，在星光下也能工作，但看不到颜色，细节也少；它们大多分布在远离中央的地方。约600万个[[cone-cell|视锥细胞]]需要更亮的光，却能提供颜色和精细细节；它们密集地挤在[[fovea|中央凹]]里。"
+        [[cone-cell|cones]] need brighter light, but give colour and fine detail; they are most tightly packed in the [[fovea]].
+      fr: "Chaque rétine possède deux sortes de photorécepteurs. Environ 120 millions de [[rod-cell|bâtonnets]] sont si sensibles qu'ils fonctionnent à la lumière des étoiles, mais ils ne voient ni couleur ni détail fin ; la plupart se trouvent loin du centre. Environ 6 millions de [[cone-cell|cônes]] ont besoin de plus de lumière, mais donnent la couleur et le détail ; ils sont particulièrement serrés dans la [[fovea|fovéa]]."
+      zh: "每个视网膜有两种感光细胞。约1.2亿个[[rod-cell|视杆细胞]]极其灵敏，在星光下也能工作，但看不到颜色，细节也少；它们大多分布在远离中央的地方。约600万个[[cone-cell|视锥细胞]]需要更亮的光，却能提供颜色和精细细节；它们在[[fovea|中央凹]]分布最密集。"
   - id: c2
     verify: true
     body:

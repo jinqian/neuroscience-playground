@@ -26,7 +26,7 @@ export function RetinaLayersArt() {
       <Label x={150} y={46} size={15}>ganglion cells</Label>
       <Label x={265} y={228} size={15}>bipolar cells</Label>
       <Label x={396} y={40} size={15}>rods and cones</Label>
-      <Label x={540} y={252} size={15}>back of the eye</Label>
+      <Label x={540} y={252} size={15}>pigment layer</Label>
       <Label x={265} y={266} size={15}>signal</Label>
       <Label x={20} y={14} anchor="start" size={15}>to the optic nerve</Label>
     </ArtSvg>

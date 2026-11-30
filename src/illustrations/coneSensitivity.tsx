@@ -17,8 +17,9 @@ export function ConeSensitivityArt() {
     <ArtSvg viewBox="0 0 620 280" label="How the three cones respond to light of different colours">
       <defs>
         <linearGradient id={grad} x1="0" x2="1">
-          <stop offset="0" stopColor="#7b2cbf" /><stop offset="0.2" stopColor="#3a5bff" /><stop offset="0.4" stopColor="#1fb7a6" />
-          <stop offset="0.55" stopColor="#4cc34c" /><stop offset="0.7" stopColor="#ffd21e" /><stop offset="0.85" stopColor="#ff8a1e" /><stop offset="1" stopColor="#e5262b" />
+          {/* Offsets are (nm − 400) / 300: violet 400, blue 460, cyan 495, green 530, yellow 580, orange 610, red 650+. */}
+          <stop offset="0" stopColor="#7b2cbf" /><stop offset="0.2" stopColor="#3a5bff" /><stop offset="0.32" stopColor="#1fb7c6" />
+          <stop offset="0.43" stopColor="#4cc34c" /><stop offset="0.6" stopColor="#ffd21e" /><stop offset="0.7" stopColor="#ff8a1e" /><stop offset="0.83" stopColor="#e5262b" /><stop offset="1" stopColor="#c81e24" />
         </linearGradient>
       </defs>
       <path d={`M${X0} 36V${Y0}H${X1}`} fill="none" stroke={INK} strokeWidth="1.5" />

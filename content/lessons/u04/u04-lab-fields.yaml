@@ -28,7 +28,7 @@ reflection:
       - { id: b, text: { en: "The left half, in both eyes", fr: "La moitié gauche, pour les deux yeux", zh: "双眼的左半边" } }
       - { id: c, text: { en: "Everything seen by the left eye", fr: "Tout ce que voit l'œil gauche", zh: "左眼看到的全部" } }
     answer: a
-    explain: { en: "Behind the crossing, the left side carries the right half of the view: [[hemianopia]].", fr: "Après le croisement, le côté gauche transporte la moitié droite de la vue : c'est une [[hemianopia|hémianopsie]].", zh: "交叉之后，左侧承载右半边视野：这就是[[hemianopia|偏盲]]。" }
+    explain: { en: "Behind the crossing, the left side carries the right half of the view: [[hemianopia|homonymous hemianopia]].", fr: "Après le croisement, le côté gauche transporte la moitié droite de la vue : c'est une [[hemianopia|hémianopsie latérale homonyme]].", zh: "交叉之后，左侧承载右半边视野：这就是[[hemianopia|同侧偏盲]]。" }
   - id: q2
     kind: tfwhy
     statement: { en: "Damage in front of the chiasm can affect only one eye.", fr: "Une lésion en avant du chiasma peut ne toucher qu'un seul œil.", zh: "视交叉之前的损伤可以只影响一只眼睛。" }

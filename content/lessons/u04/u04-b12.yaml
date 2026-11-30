@@ -9,9 +9,9 @@ cards:
       en: >-
         Your [[visual-field]] is everything you see while looking straight ahead. Damage along the pathway leaves a
         pattern. Before the crossing, one eye goes dark. At the [[optic-chiasm]], each eye loses its outer half:
-        [[bitemporal-hemianopia]]. Behind it, the same half of the view goes dark in both eyes: [[hemianopia]].
-      fr: "Votre [[visual-field|champ visuel]] est tout ce que vous voyez en regardant droit devant. Une lésion le long de la voie laisse un motif. Avant le croisement, un œil s'éteint. Au [[optic-chiasm|chiasma optique]], chaque œil perd sa moitié externe : c'est l'[[bitemporal-hemianopia|hémianopsie bitemporale]]. Après, la même moitié de la vue s'éteint pour les deux yeux : c'est une [[hemianopia|hémianopsie]]."
-      zh: "你的[[visual-field|视野]]是你直视前方时看到的一切。通路上的损伤会留下特定的图案。在交叉之前，一只眼睛会变黑。在[[optic-chiasm|视交叉]]处，每只眼睛都失去外侧一半：这叫[[bitemporal-hemianopia|双颞侧偏盲]]。交叉之后，双眼的同一半视野都会变黑：这叫[[hemianopia|偏盲]]。"
+        [[bitemporal-hemianopia]]. Behind it, the same half of the view goes dark in both eyes: [[hemianopia|homonymous hemianopia]].
+      fr: "Votre [[visual-field|champ visuel]] est tout ce que vous voyez en regardant droit devant. Une lésion le long de la voie laisse un motif. Avant le croisement, un œil s'éteint. Au [[optic-chiasm|chiasma optique]], chaque œil perd sa moitié externe : c'est l'[[bitemporal-hemianopia|hémianopsie bitemporale]]. Après, la même moitié de la vue s'éteint pour les deux yeux : c'est une [[hemianopia|hémianopsie latérale homonyme]]."
+      zh: "你的[[visual-field|视野]]是你直视前方时看到的一切。通路上的损伤会留下特定的图案。在交叉之前，一只眼睛会变黑。在[[optic-chiasm|视交叉]]处，每只眼睛都失去外侧一半：这叫[[bitemporal-hemianopia|双颞侧偏盲]]。交叉之后，双眼的同一半视野都会变黑：这叫[[hemianopia|同侧偏盲]]。"
   - id: c2
     explore3d: [optic-nerve, optic-chiasm, optic-tract, lgn, pituitary]
     body:
