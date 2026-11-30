@@ -1,0 +1,40 @@
+id: u04-lab-fields
+type: lab
+title: { en: "Cut the pathway", fr: "Couper la voie visuelle", zh: "切断视觉通路" }
+sources: ["Visual Fields"]
+intro:
+  - id: c1
+    body:
+      en: >-
+        Where the visual pathway is damaged decides which part of the view goes dark. Before the [[optic-chiasm]], a nerve
+        carries one eye. At the crossing, the inner fibres swap sides. Behind it, each side carries the opposite half of
+        the view from both eyes. Tap a spot to see what each eye would still see, then find the damage for four patients.
+      fr: "L'endroit où la voie visuelle est lésée décide quelle partie de la vue s'éteint. Avant le [[optic-chiasm|chiasma optique]], un nerf transporte un seul œil. Au croisement, les fibres internes changent de côté. Après, chaque côté transporte la moitié opposée de la vue, venue des deux yeux. Touchez un endroit pour voir ce que chaque œil verrait encore, puis trouvez la lésion de quatre patients."
+      zh: "视觉通路在哪里受损，决定了视野的哪一部分会变黑。在[[optic-chiasm|视交叉]]之前，一条神经只承载一只眼睛。在交叉处，内侧的纤维换到对侧。交叉之后，每一侧都承载来自双眼的对侧半边视野。点击一个位置，看看每只眼睛还能看到什么，然后为四位患者找出损伤位置。"
+sim: fields
+goal: { en: "Find where the pathway is damaged for all four patients.", fr: "Trouvez où la voie est lésée pour les quatre patients.", zh: "为四位患者都找出通路受损的位置。" }
+simplified:
+  en: >-
+    Real damage is often partial: a tumour or stroke may take only a quarter of the view, or spare the very centre.
+    Here every cut is complete, and everything behind the crossing on one side is treated as one spot.
+  fr: "Les vraies lésions sont souvent partielles : une tumeur ou un AVC peut n'enlever qu'un quart de la vue, ou épargner le centre. Ici, chaque coupure est complète, et tout ce qui se trouve après le croisement d'un même côté est traité comme un seul endroit."
+  zh: "真实的损伤常常是部分的：肿瘤或中风可能只带走四分之一的视野，或者保留视野正中央。这里每次切断都是完全的，交叉之后同一侧的所有部位都被当作同一个位置。"
+reflection:
+  - id: q1
+    kind: mc
+    prompt: { en: "After a left-sided stroke at the back of the brain, which part of the view is lost?", fr: "Après un AVC gauche à l'arrière du cerveau, quelle partie de la vue est perdue ?", zh: "大脑后部左侧中风后，会失去哪一部分视野？" }
+    options:
+      - { id: a, text: { en: "The right half, in both eyes", fr: "La moitié droite, pour les deux yeux", zh: "双眼的右半边" } }
+      - { id: b, text: { en: "The left half, in both eyes", fr: "La moitié gauche, pour les deux yeux", zh: "双眼的左半边" } }
+      - { id: c, text: { en: "Everything seen by the left eye", fr: "Tout ce que voit l'œil gauche", zh: "左眼看到的全部" } }
+    answer: a
+    explain: { en: "Behind the crossing, the left side carries the right half of the view: [[hemianopia]].", fr: "Après le croisement, le côté gauche transporte la moitié droite de la vue : c'est une [[hemianopia|hémianopsie]].", zh: "交叉之后，左侧承载右半边视野：这就是[[hemianopia|偏盲]]。" }
+  - id: q2
+    kind: tfwhy
+    statement: { en: "Damage in front of the chiasm can affect only one eye.", fr: "Une lésion en avant du chiasma peut ne toucher qu'un seul œil.", zh: "视交叉之前的损伤可以只影响一只眼睛。" }
+    isTrue: true
+    reasons:
+      - { id: r1, text: { en: "Before the crossing, each nerve still carries just one eye.", fr: "Avant le croisement, chaque nerf ne transporte encore qu'un seul œil.", zh: "在交叉之前，每条神经仍只承载一只眼睛。" } }
+      - { id: r2, text: { en: "Each eye has its own visual cortex.", fr: "Chaque œil a son propre cortex visuel.", zh: "每只眼睛都有自己的视觉皮层。" } }
+    answerReason: r1
+    explain: { en: "Only from the chiasm on do the two eyes' signals mix.", fr: "Ce n'est qu'à partir du chiasma que les signaux des deux yeux se mêlent.", zh: "只有从视交叉开始，双眼的信号才会混合。" }

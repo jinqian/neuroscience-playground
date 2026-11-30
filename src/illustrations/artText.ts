@@ -284,6 +284,7 @@ export const ART_TEXT: Record<string, { fr: string; zh: string }> = {
   "Optic tract": { fr: "Bandelette optique", zh: "视束" },
   "Lateral geniculate nucleus": { fr: "Corps géniculé latéral", zh: "外侧膝状体" },
   "Optic radiation": { fr: "Radiations optiques", zh: "视辐射" },
+  "What each eye still sees": { fr: "Ce que chaque œil voit encore", zh: "每只眼睛还能看到的部分" },
 }
 
 /** An illustration's text in the given language (English if there is no translation). */
