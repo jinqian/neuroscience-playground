@@ -11,7 +11,7 @@ import { biteNumbers, defaultUnitId, unitProgress, windingCells } from './pathLa
 import { LessonNode, UnitBanner } from './pathParts'
 
 /** Width of one lesson cell in the winding grid, in px (kept in step with theme.css). */
-const CELL = 132
+const CELL = 140
 
 /** Number of cells that fit across the grid; 5 when the width can't be measured. */
 function useColumns() {
@@ -89,7 +89,7 @@ export function PathDesktop() {
                   lesson={bundle.lessons[id]}
                   state={states[id]}
                   number={numbers[i]}
-                  link={cells[i].link}
+                  link={cells[i].link === 'down' ? (cells[i].row % 2 === 1 ? 'down-right' : 'down-left') : cells[i].link}
                   style={{ gridRow: cells[i].row, gridColumn: cells[i].col }}
                 />
               ))}

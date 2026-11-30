@@ -138,6 +138,44 @@ button { font: inherit; color: inherit; }
 .node__title { font-weight: 800; font-size: 13px; color: var(--ink-soft); max-width: 150px; text-align: center; line-height: 1.25; }
 .node svg { width: 30px; height: 30px; }
 
+/* ---------- desktop path (≥ 900px) ---------- */
+.main:has(.path--desktop), .app:has(.path--desktop) .header__inner { max-width: 1180px; }
+.path--desktop { display: grid; grid-template-columns: 230px 1fr; gap: 32px; align-items: start; }
+.path-units { position: sticky; top: 84px; display: flex; flex-direction: column; gap: 6px; }
+.path-units__item {
+  display: grid; grid-template-columns: 30px 1fr auto; align-items: center; gap: 10px;
+  width: 100%; padding: 10px 12px; border: 2px solid transparent; border-radius: 14px;
+  background: none; font: inherit; text-align: left; color: var(--ink); cursor: pointer;
+}
+.path-units__item:hover { background: var(--surface-soft); }
+.path-units__item:focus-visible { outline: 3px solid var(--purple); outline-offset: 2px; }
+.path-units__item[aria-current='true'] {
+  background: color-mix(in srgb, var(--unit-color) 12%, white);
+  border-color: color-mix(in srgb, var(--unit-color) 55%, white);
+}
+.path-units__number {
+  width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--unit-color); color: #fff; font-weight: 900; font-size: 15px;
+}
+.path-units__name { font-weight: 800; font-size: 15px; line-height: 1.2; }
+.path-units__progress { font-weight: 800; font-size: 13px; color: var(--ink-soft); white-space: nowrap; }
+.path-units__progress svg { width: 18px; height: 18px; color: var(--gold-press); display: block; }
+.path-unit { align-items: stretch; }
+.unit__grid-wrap { width: 100%; display: flex; justify-content: center; padding: 12px 0 0; }
+.unit__grid { display: grid; grid-template-columns: repeat(var(--cols), 140px); grid-auto-rows: 140px; }
+.unit__grid .node-wrap { position: relative; justify-content: flex-start; }
+.unit__grid .node { position: relative; z-index: 1; flex: none; }
+.unit__grid .node__title { max-width: 112px; position: relative; z-index: 1; }
+.unit__grid .node-wrap[data-link]::before { content: ''; position: absolute; z-index: 0; border-color: var(--line-strong); }
+.unit__grid .node-wrap[data-link='right']::before { left: 50%; top: 30px; width: 140px; border-top: 4px solid var(--line-strong); }
+.unit__grid .node-wrap[data-link='left']::before { right: 50%; top: 30px; width: 140px; border-top: 4px solid var(--line-strong); }
+.unit__grid .node-wrap[data-link='down-right']::before {
+  left: 50%; top: 30px; width: 66px; height: 140px; border: 4px solid var(--line-strong); border-left: 0; border-radius: 0 70px 70px 0;
+}
+.unit__grid .node-wrap[data-link='down-left']::before {
+  right: 50%; top: 30px; width: 66px; height: 140px; border: 4px solid var(--line-strong); border-right: 0; border-radius: 70px 0 0 70px;
+}
+
 /* ---------- mascot ---------- */
 .dendri { display: block; flex: none; }
 

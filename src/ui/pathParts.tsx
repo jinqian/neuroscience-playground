@@ -7,7 +7,6 @@ import { t } from '../i18n/t'
 import type { NodeState } from '../progress/access'
 import { useProgress } from '../progress/store'
 import { CheckIcon, FlaskIcon, MagnifierIcon } from './icons'
-import type { Link as PathLink } from './pathLayout'
 
 function NodeIcon({ lesson, number, done }: { lesson: Lesson; number: number; done: boolean }) {
   if (done) return <CheckIcon />
@@ -35,7 +34,7 @@ export function UnitBanner({ unit }: { unit: Unit }) {
   )
 }
 
-type LessonNodeProps = { id: string; lesson: Lesson; state: NodeState; number: number; style?: CSSProperties; link?: PathLink }
+type LessonNodeProps = { id: string; lesson: Lesson; state: NodeState; number: number; style?: CSSProperties; link?: string | null }
 
 export function LessonNode({ id, lesson, state, number, style, link }: LessonNodeProps) {
   const { lang } = useLang()
