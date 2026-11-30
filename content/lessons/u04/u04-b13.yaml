@@ -1,0 +1,61 @@
+id: u04-b13
+type: bite
+title: { en: "Edges first", fr: "D'abord les bords", zh: "先看边缘" }
+sources: ["The Importance of Edges", "Visual Perception"]
+cards:
+  - id: c1
+    illustration: edges
+    body:
+      en: >-
+        Each grey step is even, yet each looks lighter at one border and darker at the other. Neighbouring cells in the
+        retina hold each other back, [[lateral-inhibition]], so differences at borders are boosted. Many ganglion cells
+        respond to a spot in the centre of their [[receptive-field]] and are held back by light around it: they report
+        edges, not even light.
+      fr: "Chaque marche grise est uniforme, et pourtant chacune paraît plus claire d'un côté et plus sombre de l'autre. Dans la rétine, les cellules voisines se freinent mutuellement, c'est l'[[lateral-inhibition|inhibition latérale]] : les différences aux bords sont renforcées. Beaucoup de cellules ganglionnaires répondent à un point au centre de leur [[receptive-field|champ récepteur]] et sont freinées par la lumière autour : elles signalent les bords, pas la lumière uniforme."
+      zh: "每一级灰色台阶本身都是均匀的，可看上去每级都是一边更亮、一边更暗。视网膜里相邻的细胞会相互抑制，这叫[[lateral-inhibition|侧抑制]]，于是边界处的差异被放大了。许多神经节细胞对其[[receptive-field|感受野]]中央的光点有反应，却被周围的光抑制：它们报告的是边缘，而不是均匀的光。"
+  - id: c2
+    verify: true
+    body:
+      en: >-
+        In the [[visual-cortex]], many cells respond best to an edge or line at one particular angle. Further along, cells
+        combine those edges into corners, shapes and finally whole objects and faces. Perception is built from the edges
+        up, which is why a simple line drawing is enough to recognise a face.
+      fr: "Dans le [[visual-cortex|cortex visuel]], beaucoup de cellules répondent surtout à un bord ou une ligne d'une inclinaison précise. Plus loin, des cellules combinent ces bords en coins, en formes, puis en objets et visages entiers. La perception se construit à partir des bords : c'est pourquoi un simple dessin au trait suffit à reconnaître un visage."
+      zh: "在[[visual-cortex|视觉皮层]]中，许多细胞对某一特定角度的边缘或线条反应最强。再往后，细胞把这些边缘组合成角、形状，最后组合成完整的物体和面孔。知觉是从边缘开始一层层搭建起来的，所以一幅简单的线描就足以认出一张脸。"
+questions:
+  - id: q1
+    kind: mc
+    prompt: { en: "Why does each even grey step look lighter at one edge?", fr: "Pourquoi chaque marche grise uniforme paraît-elle plus claire sur un bord ?", zh: "为什么每级均匀的灰色台阶看起来在一边更亮？" }
+    options:
+      - { id: a, text: { en: "Neighbouring cells hold each other back, boosting contrast at borders", fr: "Les cellules voisines se freinent, ce qui renforce le contraste aux bords", zh: "相邻细胞相互抑制，放大了边界处的对比" } }
+      - { id: b, text: { en: "The paint is uneven", fr: "La peinture est irrégulière", zh: "涂色不均匀" } }
+      - { id: c, text: { en: "The eye is out of focus", fr: "L'œil n'est pas au point", zh: "眼睛没对好焦" } }
+    answer: a
+    explain: { en: "That's [[lateral-inhibition]] at work.", fr: "C'est l'[[lateral-inhibition|inhibition latérale]] à l'œuvre.", zh: "这就是[[lateral-inhibition|侧抑制]]在起作用。" }
+  - id: q2
+    kind: tfwhy
+    statement: { en: "A centre–surround ganglion cell fires most when its whole field is evenly lit.", fr: "Une cellule ganglionnaire centre-pourtour décharge le plus quand tout son champ est éclairé uniformément.", zh: "中心-周边型神经节细胞在整个感受野被均匀照亮时放电最多。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "Light in the surround holds it back, so it prefers a spot or an edge.", fr: "La lumière du pourtour la freine : elle préfère un point ou un bord.", zh: "周边的光会抑制它，所以它偏爱光点或边缘。" } }
+      - { id: r2, text: { en: "Ganglion cells only respond in the dark.", fr: "Les cellules ganglionnaires ne répondent que dans le noir.", zh: "神经节细胞只在黑暗中反应。" } }
+    answerReason: r1
+    explain: { en: "Even light is boring to it; contrast is news.", fr: "La lumière uniforme ne l'intéresse pas ; le contraste, c'est l'information.", zh: "均匀的光对它来说没什么信息量，对比才是新闻。" }
+  - id: q3
+    kind: order
+    prompt: { en: "Put the building of a percept in order.", fr: "Remettez dans l'ordre la construction d'une perception.", zh: "把一个知觉的搭建过程按顺序排列。" }
+    steps:
+      - { id: s1, text: { en: "Spots and edges in the retina", fr: "Points et bords dans la rétine", zh: "视网膜中的光点和边缘" } }
+      - { id: s2, text: { en: "Lines at an angle in the visual cortex", fr: "Lignes inclinées dans le cortex visuel", zh: "视觉皮层中特定角度的线条" } }
+      - { id: s3, text: { en: "Corners and shapes", fr: "Coins et formes", zh: "角和形状" } }
+      - { id: s4, text: { en: "Whole objects and faces", fr: "Objets et visages entiers", zh: "完整的物体和面孔" } }
+    explain: { en: "From simple pieces to whole things.", fr: "Des pièces simples aux choses entières.", zh: "从简单的零件到完整的事物。" }
+  - id: q4
+    kind: gap
+    prompt: { en: "Many cells in the visual cortex respond best to a line at a particular ___.", fr: "Beaucoup de cellules du cortex visuel répondent surtout à une ligne d'une certaine ___.", zh: "视觉皮层的许多细胞对特定___的线条反应最强。" }
+    options:
+      - { id: a, text: { en: "angle", fr: "inclinaison", zh: "角度" } }
+      - { id: b, text: { en: "smell", fr: "odeur", zh: "气味" } }
+      - { id: c, text: { en: "loudness", fr: "intensité sonore", zh: "响度" } }
+    answer: a
+    explain: { en: "Edges come first, then shapes.", fr: "D'abord les bords, puis les formes.", zh: "先有边缘，再有形状。" }

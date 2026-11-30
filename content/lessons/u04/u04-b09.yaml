@@ -1,0 +1,60 @@
+id: u04-b09
+type: bite
+title: { en: "Rods and cones", fr: "Bâtonnets et cônes", zh: "视杆与视锥" }
+sources: ["Rods and Cones"]
+cards:
+  - id: c1
+    verify: true
+    body:
+      en: >-
+        Each retina has two kinds of photoreceptor. About 120 million [[rod-cell|rods]] are so sensitive that they work in
+        starlight, but they see no colour and little detail; most lie away from the centre. About 6 million
+        [[cone-cell|cones]] need brighter light, but give colour and fine detail; they are packed into the [[fovea]].
+      fr: "Chaque rétine possède deux sortes de photorécepteurs. Environ 120 millions de [[rod-cell|bâtonnets]] sont si sensibles qu'ils fonctionnent à la lumière des étoiles, mais ils ne voient ni couleur ni détail fin ; la plupart se trouvent loin du centre. Environ 6 millions de [[cone-cell|cônes]] ont besoin de plus de lumière, mais donnent la couleur et le détail ; ils sont serrés dans la [[fovea|fovéa]]."
+      zh: "每个视网膜有两种感光细胞。约1.2亿个[[rod-cell|视杆细胞]]极其灵敏，在星光下也能工作，但看不到颜色，细节也少；它们大多分布在远离中央的地方。约600万个[[cone-cell|视锥细胞]]需要更亮的光，却能提供颜色和精细细节；它们密集地挤在[[fovea|中央凹]]里。"
+  - id: c2
+    verify: true
+    body:
+      en: >-
+        Walk from sunlight into a dark room and you're blind at first. Over 20 to 30 minutes the rods recover and you
+        see more and more: [[dark-adaptation]]. At night colours fade, because only rods are working. A faint star is
+        easier to see if you look slightly to one side of it, onto the rods.
+      fr: "Passez du soleil à une pièce sombre et vous êtes d'abord aveugle. En 20 à 30 minutes, les bâtonnets se rétablissent et vous voyez de plus en plus : c'est l'[[dark-adaptation|adaptation à l'obscurité]]. La nuit, les couleurs s'effacent, car seuls les bâtonnets travaillent. Une étoile pâle se voit mieux si l'on regarde un peu à côté, sur les bâtonnets."
+      zh: "从阳光下走进暗室，起初你什么也看不见。在20到30分钟里，视杆细胞逐渐恢复，你能看到的越来越多：这就是[[dark-adaptation|暗适应]]。夜里颜色会变淡，因为只有视杆细胞在工作。看一颗暗淡的星星时，稍微看向它旁边，让光落在视杆上，反而更容易看到。"
+questions:
+  - id: q1
+    kind: match
+    prompt: { en: "Match each word to what it means.", fr: "Associez chaque mot à ce qu'il signifie.", zh: "把每个词与它的意思配对。" }
+    pairs:
+      - { id: p1, left: { en: "Rods", fr: "Bâtonnets", zh: "视杆" }, right: { en: "Work in starlight, see no colour", fr: "Fonctionnent à la lumière des étoiles, sans couleur", zh: "星光下能工作，看不到颜色" } }
+      - { id: p2, left: { en: "Cones", fr: "Cônes", zh: "视锥" }, right: { en: "Need brighter light, give colour", fr: "Ont besoin de plus de lumière, donnent la couleur", zh: "需要较亮的光，提供颜色" } }
+      - { id: p3, left: { en: "Fovea", fr: "Fovéa", zh: "中央凹" }, right: { en: "A central pit packed with cones", fr: "Un creux central rempli de cônes", zh: "挤满视锥的中央小凹" } }
+      - { id: p4, left: { en: "Dark adaptation", fr: "Adaptation à l'obscurité", zh: "暗适应" }, right: { en: "Rods recovering in the dark", fr: "Les bâtonnets qui se rétablissent dans le noir", zh: "视杆在黑暗中逐渐恢复" } }
+    explain: { en: "Rods: sensitive, colourless, peripheral. Cones: colour and detail, central.", fr: "Bâtonnets : sensibles, sans couleur, en périphérie. Cônes : couleur et détail, au centre.", zh: "视杆：灵敏、无色、在周边。视锥：颜色和细节、在中央。" }
+  - id: q2
+    kind: mc
+    prompt: { en: "Why is a faint star easier to see if you look slightly beside it?", fr: "Pourquoi une étoile pâle se voit-elle mieux en regardant un peu à côté ?", zh: "为什么看暗淡的星星时，稍微看向旁边更容易看到？" }
+    options:
+      - { id: a, text: { en: "Its light then falls on rods, which are more sensitive", fr: "Sa lumière tombe alors sur les bâtonnets, plus sensibles", zh: "这样它的光就落在更灵敏的视杆上" } }
+      - { id: b, text: { en: "The fovea is a blind spot", fr: "La fovéa est une tache aveugle", zh: "中央凹是盲点" } }
+      - { id: c, text: { en: "Stars move when you look at them", fr: "Les étoiles bougent quand on les regarde", zh: "你一看星星，它就会动" } }
+    answer: a
+    explain: { en: "The fovea has cones only, which need more light.", fr: "La fovéa n'a que des cônes, qui ont besoin de plus de lumière.", zh: "中央凹只有视锥，它们需要更多的光。" }
+  - id: q3
+    kind: tfwhy
+    statement: { en: "Colours look weaker at night.", fr: "Les couleurs paraissent plus faibles la nuit.", zh: "夜里颜色看起来更淡。" }
+    isTrue: true
+    reasons:
+      - { id: r1, text: { en: "In dim light only rods work, and rods don't see colour.", fr: "En faible lumière, seuls les bâtonnets travaillent, et ils ne voient pas la couleur.", zh: "光线昏暗时只有视杆在工作，而视杆看不到颜色。" } }
+      - { id: r2, text: { en: "Objects lose their colour at night.", fr: "Les objets perdent leur couleur la nuit.", zh: "物体在夜里会失去颜色。" } }
+    answerReason: r1
+    explain: { en: "The colour is still there; the cones just don't have enough light.", fr: "La couleur est toujours là ; les cônes manquent simplement de lumière.", zh: "颜色还在，只是视锥得不到足够的光。" }
+  - id: q4
+    kind: gap
+    prompt: { en: "The fovea is packed with ___.", fr: "La fovéa est remplie de ___.", zh: "中央凹里挤满了___。" }
+    options:
+      - { id: a, text: { en: "cones", fr: "cônes", zh: "视锥" } }
+      - { id: b, text: { en: "rods", fr: "bâtonnets", zh: "视杆" } }
+      - { id: c, text: { en: "ganglion cells", fr: "cellules ganglionnaires", zh: "神经节细胞" } }
+    answer: a
+    explain: { en: "That is why it gives our sharpest, most colourful vision.", fr: "C'est pourquoi elle donne notre vision la plus nette et la plus colorée.", zh: "所以它带给我们最清晰、色彩最丰富的视觉。" }

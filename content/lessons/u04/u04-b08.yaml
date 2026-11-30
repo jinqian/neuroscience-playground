@@ -1,0 +1,57 @@
+id: u04-b08
+type: bite
+title: { en: "Inside the retina", fr: "Dans la rétine", zh: "视网膜内部" }
+sources: ["Light Path"]
+cards:
+  - id: c1
+    illustration: retina-layers
+    body:
+      en: >-
+        The retina is built "inside out". Light first crosses clear layers of [[retinal-ganglion-cell|ganglion cells]]
+        and [[bipolar-cell|bipolar cells]] to reach the [[photoreceptor|photoreceptors]], the rods and cones, at the very
+        back. A dark pigment layer behind them soaks up stray light. The signal then travels the other way: photoreceptor
+        → bipolar cell → ganglion cell.
+      fr: "La rétine est construite « à l'envers ». La lumière traverse d'abord des couches transparentes de [[retinal-ganglion-cell|cellules ganglionnaires]] et de [[bipolar-cell|cellules bipolaires]] pour atteindre les [[photoreceptor|photorécepteurs]], les bâtonnets et les cônes, tout au fond. Une couche de pigment sombre, derrière eux, absorbe la lumière parasite. Le signal repart ensuite dans l'autre sens : photorécepteur → cellule bipolaire → cellule ganglionnaire."
+      zh: "视网膜是“反着”长的。光先要穿过透明的[[retinal-ganglion-cell|神经节细胞]]层和[[bipolar-cell|双极细胞]]层，才能到达最里面的[[photoreceptor|感光细胞]]，也就是视杆和视锥。它们后面有一层深色的色素层，吸收散射的光。然后信号反方向传回：感光细胞 → 双极细胞 → 神经节细胞。"
+  - id: c2
+    body:
+      en: >-
+        The ganglion cells' axons gather at one spot and leave the eye together as the [[optic-nerve]]. That spot has no
+        photoreceptors, so each eye has a [[blind-spot]]. You don't notice it: the other eye covers it, and the brain
+        fills the gap with what surrounds it.
+      fr: "Les axones des cellules ganglionnaires se rassemblent en un point et quittent l'œil ensemble sous forme de [[optic-nerve|nerf optique]]. Ce point n'a pas de photorécepteurs : chaque œil a donc une [[blind-spot|tache aveugle]]. Vous ne la remarquez pas : l'autre œil la couvre, et le cerveau comble le trou avec ce qui l'entoure."
+      zh: "神经节细胞的轴突汇集到一个点，一起作为[[optic-nerve|视神经]]离开眼睛。那个点上没有感光细胞，所以每只眼睛都有一个[[blind-spot|盲点]]。你注意不到它：另一只眼睛会补上，大脑也会用周围的景象把空缺填满。"
+questions:
+  - id: q1
+    kind: order
+    prompt: { en: "Put the signal's path through the retina in order.", fr: "Remettez dans l'ordre le trajet du signal dans la rétine.", zh: "把信号在视网膜中的传递路径按顺序排列。" }
+    steps:
+      - { id: s1, text: { en: "Rods and cones", fr: "Bâtonnets et cônes", zh: "视杆和视锥" } }
+      - { id: s2, text: { en: "Bipolar cells", fr: "Cellules bipolaires", zh: "双极细胞" } }
+      - { id: s3, text: { en: "Ganglion cells", fr: "Cellules ganglionnaires", zh: "神经节细胞" } }
+      - { id: s4, text: { en: "Optic nerve", fr: "Nerf optique", zh: "视神经" } }
+    explain: { en: "Light goes in to the back; the signal comes back out to the front and leaves.", fr: "La lumière va jusqu'au fond ; le signal revient vers l'avant puis s'en va.", zh: "光一直走到最里层；信号再回到前面，然后离开眼睛。" }
+  - id: q2
+    kind: tap2d
+    prompt: { en: "Tap the place where each eye's blind spot comes from.", fr: "Touchez l'endroit d'où vient la tache aveugle de chaque œil.", zh: "点击产生盲点的地方。" }
+    figure: eye-anatomy
+    answer: optic-nerve
+    explain: { en: "Where the [[optic-nerve]] leaves, there's no room for photoreceptors.", fr: "Là où sort le [[optic-nerve|nerf optique]], il n'y a pas de place pour des photorécepteurs.", zh: "在[[optic-nerve|视神经]]离开的地方，没有感光细胞的位置。" }
+  - id: q3
+    kind: tfwhy
+    statement: { en: "We are constantly aware of a hole in our view.", fr: "Nous voyons en permanence un trou dans notre champ de vision.", zh: "我们时刻都能察觉到视野里有个洞。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "The other eye covers it, and the brain fills it in.", fr: "L'autre œil le couvre, et le cerveau le comble.", zh: "另一只眼睛会补上，大脑也会把它填满。" } }
+      - { id: r2, text: { en: "The blind spot moves too fast to see.", fr: "La tache aveugle bouge trop vite pour être vue.", zh: "盲点移动得太快，看不出来。" } }
+    answerReason: r1
+    explain: { en: "Close one eye and hold very still, and a small object can vanish into it.", fr: "Fermez un œil et restez parfaitement immobile : un petit objet peut y disparaître.", zh: "闭上一只眼并保持不动，一个小物体就可能“消失”在盲点里。" }
+  - id: q4
+    kind: mc
+    prompt: { en: "What does the dark pigment layer behind the photoreceptors do?", fr: "À quoi sert la couche de pigment sombre derrière les photorécepteurs ?", zh: "感光细胞后面的深色色素层有什么作用？" }
+    options:
+      - { id: a, text: { en: "It soaks up stray light so the image stays crisp", fr: "Elle absorbe la lumière parasite pour que l'image reste nette", zh: "吸收散射的光，让成像保持清晰" } }
+      - { id: b, text: { en: "It sends the signal to the brain", fr: "Elle envoie le signal au cerveau", zh: "把信号送到大脑" } }
+      - { id: c, text: { en: "It focuses the light", fr: "Elle fait la mise au point", zh: "聚焦光线" } }
+    answer: a
+    explain: { en: "Like the black inside of a camera, it stops light bouncing around.", fr: "Comme l'intérieur noir d'un appareil photo, elle empêche la lumière de rebondir.", zh: "就像相机内部的黑色涂层，它阻止光线四处反射。" }

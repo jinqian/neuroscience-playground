@@ -1,0 +1,57 @@
+id: u04-b11
+type: bite
+title: { en: "Seeing colour", fr: "Voir les couleurs", zh: "看见颜色" }
+sources: ["Color Vision"]
+cards:
+  - id: c1
+    illustration: cone-sensitivity
+    verify: true
+    body:
+      en: >-
+        We have three kinds of cone, tuned to short, medium and long wavelengths, roughly blue, green and red light. Each
+        one alone can't tell colour: a dim light at its best wavelength looks the same to it as a bright one off to the
+        side. Colour comes from comparing the three, which is [[trichromacy]].
+      fr: "Nous avons trois sortes de cônes, accordés aux longueurs d'onde courtes, moyennes et longues, en gros la lumière bleue, verte et rouge. Chacun, seul, ne distingue pas la couleur : une lumière faible à sa longueur d'onde préférée lui fait le même effet qu'une lumière forte un peu à côté. La couleur naît de la comparaison des trois : c'est le [[trichromacy|trichromatisme]]."
+      zh: "我们有三种视锥细胞，分别对短、中、长波长敏感，大致对应蓝光、绿光和红光。单独一种无法分辨颜色：在它最敏感波长上的弱光，和偏离一些的强光，对它来说是一样的。颜色来自三者的比较，这就是[[trichromacy|三色视觉]]。"
+  - id: c2
+    verify: true
+    body:
+      en: >-
+        In [[color-blindness|colour blindness]], one kind of cone is missing or shifted. The commonest form confuses reds
+        and greens. The genes for those two cones sit on the X chromosome, so it affects about 1 man in 12 of
+        European descent, but far fewer women. Colour-blind people still see colour, just fewer distinct ones.
+      fr: "Dans le [[color-blindness|daltonisme]], une sorte de cône manque ou est décalée. La forme la plus courante confond les rouges et les verts. Les gènes de ces deux cônes se trouvent sur le chromosome X : cela touche environ 1 homme sur 12 d'origine européenne, mais bien moins de femmes. Les daltoniens voient quand même les couleurs, simplement moins de nuances distinctes."
+      zh: "在[[color-blindness|色盲]]中，某一种视锥缺失或发生了偏移。最常见的类型分不清红和绿。这两种视锥的基因位于X染色体上，所以在欧洲裔人群中约每12名男性就有1人受影响，女性则少得多。色盲的人仍然能看到颜色，只是能区分的颜色更少。"
+questions:
+  - id: q1
+    kind: mc
+    prompt: { en: "Why can't a single kind of cone tell colours apart?", fr: "Pourquoi une seule sorte de cône ne peut-elle pas distinguer les couleurs ?", zh: "为什么单独一种视锥分辨不了颜色？" }
+    options:
+      - { id: a, text: { en: "It can't tell a change in wavelength from a change in brightness", fr: "Il ne distingue pas un changement de longueur d'onde d'un changement de luminosité", zh: "它分不清波长的变化和亮度的变化" } }
+      - { id: b, text: { en: "It only works in the dark", fr: "Il ne fonctionne que dans le noir", zh: "它只在黑暗中工作" } }
+      - { id: c, text: { en: "It has no connection to the brain", fr: "Il n'est pas relié au cerveau", zh: "它和大脑没有连接" } }
+    answer: a
+    explain: { en: "Comparing several cones separates hue from brightness.", fr: "Comparer plusieurs cônes sépare la teinte de la luminosité.", zh: "比较几种视锥，才能把色调和亮度分开。" }
+  - id: q2
+    kind: tfwhy
+    statement: { en: "Colour-blind people see the world in black and white.", fr: "Les daltoniens voient le monde en noir et blanc.", zh: "色盲的人看到的世界是黑白的。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "Usually one cone type is missing or shifted, so some colours look alike.", fr: "En général, une sorte de cône manque ou est décalée : certaines couleurs se ressemblent.", zh: "通常是某一种视锥缺失或偏移，所以有些颜色看起来一样。" } }
+      - { id: r2, text: { en: "Their eyes have no cones at all.", fr: "Leurs yeux n'ont aucun cône.", zh: "他们的眼睛完全没有视锥。" } }
+    answerReason: r1
+    explain: { en: "Seeing no colour at all is very rare.", fr: "Ne voir aucune couleur est très rare.", zh: "完全看不到颜色的情况非常罕见。" }
+  - id: q3
+    kind: mc
+    prompt: { en: "Why is red–green colour blindness much commoner in men?", fr: "Pourquoi le daltonisme rouge-vert est-il bien plus fréquent chez les hommes ?", zh: "为什么红绿色盲在男性中常见得多？" }
+    options:
+      - { id: a, text: { en: "The genes are on the X chromosome, and men have only one X", fr: "Les gènes sont sur le chromosome X, et les hommes n'ont qu'un X", zh: "相关基因在X染色体上，而男性只有一条X染色体" } }
+      - { id: b, text: { en: "Men have fewer cones", fr: "Les hommes ont moins de cônes", zh: "男性的视锥更少" } }
+      - { id: c, text: { en: "Men look at screens more", fr: "Les hommes regardent davantage les écrans", zh: "男性看屏幕更多" } }
+    answer: a
+    explain: { en: "With a second X, a woman usually has a working copy.", fr: "Avec un second X, une femme a en général une copie qui fonctionne.", zh: "女性有第二条X染色体，通常就有一份正常的基因。" }
+  - id: q4
+    kind: termmatch
+    terms: [trichromacy, color-blindness, cone-cell, rod-cell]
+    from: en
+    to: zh

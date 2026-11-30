@@ -1,0 +1,52 @@
+id: u04-b12
+type: bite
+title: { en: "Where the view goes dark", fr: "Là où la vue s'éteint", zh: "视野在哪里变黑" }
+sources: ["Visual Fields"]
+cards:
+  - id: c1
+    illustration: visual-fields
+    body:
+      en: >-
+        Your [[visual-field]] is everything you see while looking straight ahead. Damage along the pathway leaves a
+        pattern. Before the crossing, one eye goes dark. At the [[optic-chiasm]], each eye loses its outer half:
+        [[bitemporal-hemianopia]]. Behind it, the same half of the view goes dark in both eyes: [[hemianopia]].
+      fr: "Votre [[visual-field|champ visuel]] est tout ce que vous voyez en regardant droit devant. Une lésion le long de la voie laisse un motif. Avant le croisement, un œil s'éteint. Au [[optic-chiasm|chiasma optique]], chaque œil perd sa moitié externe : c'est l'[[bitemporal-hemianopia|hémianopsie bitemporale]]. Après, la même moitié de la vue s'éteint pour les deux yeux : c'est une [[hemianopia|hémianopsie]]."
+      zh: "你的[[visual-field|视野]]是你直视前方时看到的一切。通路上的损伤会留下特定的图案。在交叉之前，一只眼睛会变黑。在[[optic-chiasm|视交叉]]处，每只眼睛都失去外侧一半：这叫[[bitemporal-hemianopia|双颞侧偏盲]]。交叉之后，双眼的同一半视野都会变黑：这叫[[hemianopia|偏盲]]。"
+  - id: c2
+    explore3d: [optic-nerve, optic-chiasm, optic-tract, lgn, pituitary]
+    body:
+      en: >-
+        In 3D, the two optic nerves run back under the brain and meet at the chiasm. The [[pituitary-gland]] hangs just
+        below it, which matters when it grows. From the chiasm, each optic tract curves back to the thalamus's relay,
+        the [[lateral-geniculate-nucleus]].
+      fr: "En 3D, les deux nerfs optiques passent sous le cerveau et se rejoignent au chiasma. L'[[pituitary-gland|hypophyse]] pend juste en dessous, ce qui compte quand elle grossit. Depuis le chiasma, chaque bandelette optique se recourbe vers le relais du thalamus, le [[lateral-geniculate-nucleus|corps géniculé latéral]]."
+      zh: "在3D模型中，两条视神经在大脑下方向后延伸，在视交叉相会。[[pituitary-gland|垂体]]就悬挂在它正下方，当垂体长大时这一点就很关键。从视交叉出发，每条视束向后弯向丘脑的中继站[[lateral-geniculate-nucleus|外侧膝状体]]。"
+questions:
+  - id: q1
+    kind: tap2d
+    prompt: { en: "Tap where damage would take away each eye's outer half of view.", fr: "Touchez l'endroit où une lésion enlèverait à chaque œil sa moitié externe de vue.", zh: "点击会让每只眼睛都失去外侧一半视野的损伤位置。" }
+    figure: visual-pathway
+    answer: optic-chiasm
+    explain: { en: "The crossing fibres come from the inner half of each retina, which sees the outer half of the view.", fr: "Les fibres qui se croisent viennent de la moitié interne de chaque rétine, qui voit la moitié externe du champ.", zh: "交叉的纤维来自每只眼视网膜的内侧一半，而它看的是外侧一半的视野。" }
+  - id: q2
+    kind: mc
+    prompt: { en: "Someone can't see the left half of the world with either eye. Where is the damage?", fr: "Une personne ne voit pas la moitié gauche du monde, quel que soit l'œil. Où est la lésion ?", zh: "某人无论用哪只眼都看不到世界的左半边。损伤在哪里？" }
+    options:
+      - { id: a, text: { en: "Behind the crossing, on the right", fr: "Après le croisement, à droite", zh: "交叉之后的右侧" } }
+      - { id: b, text: { en: "Behind the crossing, on the left", fr: "Après le croisement, à gauche", zh: "交叉之后的左侧" } }
+      - { id: c, text: { en: "The left optic nerve", fr: "Le nerf optique gauche", zh: "左视神经" } }
+    answer: a
+    explain: { en: "The right side carries the left half of the view from both eyes.", fr: "Le côté droit transporte la moitié gauche de la vue, venue des deux yeux.", zh: "右侧通路承载来自双眼的左半边视野。" }
+  - id: q3
+    kind: tap3d
+    prompt: { en: "Find the optic chiasm.", fr: "Trouvez le chiasma optique.", zh: "找到视交叉。" }
+    structure: optic-chiasm
+    explain: { en: "Under the brain, where the two optic nerves meet, just above the pituitary gland.", fr: "Sous le cerveau, là où se rejoignent les deux nerfs optiques, juste au-dessus de l'hypophyse.", zh: "在大脑下方，两条视神经相会处，就在垂体正上方。" }
+  - id: q4
+    kind: match
+    prompt: { en: "Match each place of damage to the view it leaves.", fr: "Associez chaque lieu de lésion à la vue qu'il laisse.", zh: "把每个损伤位置与它造成的视野配对。" }
+    pairs:
+      - { id: p1, left: { en: "One optic nerve", fr: "Un nerf optique", zh: "一条视神经" }, right: { en: "One eye blind", fr: "Un œil aveugle", zh: "一只眼失明" } }
+      - { id: p2, left: { en: "The chiasm", fr: "Le chiasma", zh: "视交叉" }, right: { en: "Both outer halves lost", fr: "Les deux moitiés externes perdues", zh: "双眼外侧一半都丧失" } }
+      - { id: p3, left: { en: "Behind the crossing", fr: "Après le croisement", zh: "交叉之后" }, right: { en: "Same half lost in both eyes", fr: "La même moitié perdue pour les deux yeux", zh: "双眼同一半丧失" } }
+    explain: { en: "The pattern tells you the place.", fr: "Le motif indique l'endroit.", zh: "图案会告诉你位置。" }

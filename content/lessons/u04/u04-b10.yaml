@@ -1,0 +1,59 @@
+id: u04-b10
+type: bite
+title: { en: "Sharp in the middle", fr: "Net au centre", zh: "中央最清晰" }
+sources: ["Central Vision"]
+cards:
+  - id: c1
+    body:
+      en: >-
+        In the [[fovea]], each cone has nearly its own line to the brain, through one bipolar cell and one ganglion cell.
+        That keeps detail sharp. Further out, many rods feed into the same ganglion cell. Their signals add up, so the
+        edge of your view is sensitive to faint light and movement, but blurry.
+      fr: "Dans la [[fovea|fovéa]], chaque cône a presque sa propre ligne vers le cerveau, par une cellule bipolaire et une cellule ganglionnaire. Cela garde les détails nets. Plus loin, de nombreux bâtonnets alimentent la même cellule ganglionnaire. Leurs signaux s'additionnent : le bord de votre champ de vision est sensible à la faible lumière et au mouvement, mais flou."
+      zh: "在[[fovea|中央凹]]里，每个视锥几乎都有一条通往大脑的专线，经过一个双极细胞和一个神经节细胞。这让细节保持清晰。往外，许多视杆汇集到同一个神经节细胞上。它们的信号叠加起来，所以视野边缘对弱光和运动很敏感，但很模糊。"
+  - id: c2
+    verify: true
+    body:
+      en: >-
+        That's why your eyes keep moving: to put whatever matters onto the fovea. Reading and recognising faces depend on
+        it. In [[macular-degeneration]], common in older age, the central retina is damaged: the middle of the view blurs
+        or goes missing, while the edges still work.
+      fr: "C'est pourquoi vos yeux bougent sans cesse : pour placer ce qui compte sur la fovéa. Lire et reconnaître les visages en dépendent. Dans la [[macular-degeneration|dégénérescence maculaire]], fréquente avec l'âge, la rétine centrale est abîmée : le centre de la vue devient flou ou disparaît, tandis que les bords fonctionnent encore."
+      zh: "这就是你的眼睛不停转动的原因：要把重要的东西对准中央凹。阅读和认脸都依赖它。在老年人中常见的[[macular-degeneration|黄斑变性]]里，视网膜中央受损：视野中间变模糊甚至缺失，而边缘仍然正常。"
+questions:
+  - id: q1
+    kind: mc
+    prompt: { en: "Why is vision sharpest at the fovea?", fr: "Pourquoi la vision est-elle la plus nette au niveau de la fovéa ?", zh: "为什么中央凹的视觉最清晰？" }
+    options:
+      - { id: a, text: { en: "Each cone has nearly its own line to the brain", fr: "Chaque cône a presque sa propre ligne vers le cerveau", zh: "每个视锥几乎都有通往大脑的专线" } }
+      - { id: b, text: { en: "It has the most rods", fr: "Elle a le plus de bâtonnets", zh: "那里的视杆最多" } }
+      - { id: c, text: { en: "The optic nerve starts there", fr: "Le nerf optique y commence", zh: "视神经从那里开始" } }
+    answer: a
+    explain: { en: "Separate lines keep neighbouring points apart.", fr: "Des lignes séparées gardent distincts les points voisins.", zh: "各自独立的线路让相邻的点彼此分开。" }
+  - id: q2
+    kind: tfwhy
+    statement: { en: "The edge of your view is good at noticing movement in dim light.", fr: "Le bord de votre champ de vision est doué pour repérer un mouvement en faible lumière.", zh: "视野边缘擅长在昏暗中察觉运动。" }
+    isTrue: true
+    reasons:
+      - { id: r1, text: { en: "Many rods add their signals into one ganglion cell.", fr: "De nombreux bâtonnets additionnent leurs signaux dans une cellule ganglionnaire.", zh: "许多视杆把信号叠加到一个神经节细胞上。" } }
+      - { id: r2, text: { en: "The edge of the retina has the most cones.", fr: "Le bord de la rétine a le plus de cônes.", zh: "视网膜边缘的视锥最多。" } }
+    answerReason: r1
+    explain: { en: "Pooling buys sensitivity at the cost of detail.", fr: "Mettre les signaux en commun gagne en sensibilité au prix du détail.", zh: "汇聚信号换来了灵敏度，代价是细节。" }
+  - id: q3
+    kind: mc
+    prompt: { en: "Someone with macular degeneration most likely says…", fr: "Une personne atteinte de dégénérescence maculaire dira plutôt…", zh: "黄斑变性患者最可能说……" }
+    options:
+      - { id: a, text: { en: "\"I can't read, but I can walk around the room.\"", fr: "« Je ne peux pas lire, mais je peux me déplacer dans la pièce. »", zh: "“我没法看书，但能在房间里走动。”" } }
+      - { id: b, text: { en: "\"I see the middle well but bump into things at the sides.\"", fr: "« Je vois bien le centre mais je me cogne sur les côtés. »", zh: "“我中间看得清，但两边总撞到东西。”" } }
+      - { id: c, text: { en: "\"Everything is fine, just a little darker.\"", fr: "« Tout va bien, juste un peu plus sombre. »", zh: "“一切正常，只是暗了一点。”" } }
+    answer: a
+    explain: { en: "The centre is lost; the edges still guide movement.", fr: "Le centre est perdu ; les bords guident encore les mouvements.", zh: "中央丧失了，边缘仍能引导行动。" }
+  - id: q4
+    kind: gap
+    prompt: { en: "Our eyes keep moving to bring what matters onto the ___.", fr: "Nos yeux bougent sans cesse pour amener ce qui compte sur la ___.", zh: "我们的眼睛不停转动，把重要的东西对准___。" }
+    options:
+      - { id: a, text: { en: "fovea", fr: "fovéa", zh: "中央凹" } }
+      - { id: b, text: { en: "blind spot", fr: "tache aveugle", zh: "盲点" } }
+      - { id: c, text: { en: "lens", fr: "cristallin", zh: "晶状体" } }
+    answer: a
+    explain: { en: "Only a small patch of the view is sharp at any moment.", fr: "À chaque instant, seule une petite zone de la vue est nette.", zh: "任何时刻，视野中只有一小块是清晰的。" }
