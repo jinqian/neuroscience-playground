@@ -9,7 +9,7 @@ Citation: Mitsuhashi N, et al. *BodyParts3D: 3D structure database for anatomica
 
 ## Nodes in brain.glb
 
-All come from `BodyParts3D_3.0_obj_99`, one body, so no alignment was needed. Total after simplification: about 235k triangles, 0.85 MB.
+All come from `BodyParts3D_3.0_obj_99`, one body, so no alignment was needed. Total after simplification: about 246k triangles, 0.9 MB.
 
 | Node | BodyParts3D parts |
 |------|-------------------|
@@ -28,6 +28,13 @@ All come from `BodyParts3D_3.0_obj_99`, one body, so no alignment was needed. To
 | sensory-strip_L / _R | left / right postcentral gyrus (FMA72666 / FMA72665) |
 | insula_L / _R | left / right insula (FMA72978 / FMA72977) |
 | wernicke-area_L | posterior part of the left superior temporal gyrus (FMA72805), standing in for Wernicke's area |
+| optic-nerve_L / _R | left / right optic nerve (FMA50878 / FMA50875) |
+| optic-chiasm | optic chiasm (FMA62045) |
+| optic-tract_L / _R | left / right optic tract (FMA67936 / FMA62382) |
+| lgn_L / _R | left / right lateral geniculate body (FMA73304 / FMA73303) |
+| pituitary | pituitary gland (FMA13889) |
+
+The visual-pathway nodes and the pituitary are built with `bounds: false`: they're left out of the centring and scaling, so adding them didn't move or resize any other node (checked node by node to 1e-4).
 
 ## Known gaps
 

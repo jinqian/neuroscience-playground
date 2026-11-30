@@ -64,9 +64,10 @@ const geoms = parts.map(({ name, spec, meshes }) => {
   return { name, spec, pos }
 })
 
-// Centre and scale on the union bounding box.
+// Centre and scale on the union bounding box. Nodes marked `bounds: false` (parts reaching out of the brain, like
+// the optic nerves) are left out, so adding them never moves or resizes the rest of the model.
 const min = [Infinity, Infinity, Infinity], max = [-Infinity, -Infinity, -Infinity]
-for (const g of geoms) for (let i = 0; i < g.pos.length; i += 3) for (let k = 0; k < 3; k++) {
+for (const g of geoms.filter((x) => x.spec.bounds !== false)) for (let i = 0; i < g.pos.length; i += 3) for (let k = 0; k < 3; k++) {
   min[k] = Math.min(min[k], g.pos[i + k]); max[k] = Math.max(max[k], g.pos[i + k])
 }
 const centre = min.map((m, k) => (m + max[k]) / 2)

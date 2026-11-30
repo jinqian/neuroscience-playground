@@ -45,6 +45,11 @@ export const STRUCTURE_COLORS: Record<string, string> = {
   'sensory-strip': '#00a8a8',
   insula: '#b5c400',
   'wernicke-area': '#8b3fd9',
+  'optic-nerve': '#f5d77a',
+  'optic-chiasm': '#ff9f1c',
+  'optic-tract': '#ffb347',
+  lgn: '#e6a100',
+  pituitary: '#ff6fb5',
 }
 
 const FALLBACK = '#9b82ff'

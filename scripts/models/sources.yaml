@@ -1,6 +1,7 @@
 # Which BodyParts3D 3.0 meshes (99% reduced OBJ, CC BY-SA 2.1 JP) build each node of public/models/brain.glb.
 # Files live in scripts/models/raw/obj/BodyParts3D_3.0_obj_99/ (git-ignored; see scripts/models/README.md).
 # split: keep only triangles on this side of the midline (for meshes that cover both hemispheres).
+# bounds: false: leave the node out of the centring and scaling (it may reach outside the brain).
 dataset: BodyParts3D_3.0_obj_99
 simplify: { ratio: 0.6, error: 0.001 }
 nodes:
@@ -28,3 +29,11 @@ nodes:
   insula_L: { files: [FMA72978] }
   insula_R: { files: [FMA72977] }
   wernicke-area_L: { files: [FMA72805] }
+  optic-nerve_L: { files: [FMA50878], bounds: false }
+  optic-nerve_R: { files: [FMA50875], bounds: false }
+  optic-chiasm: { files: [FMA62045], bounds: false }
+  optic-tract_L: { files: [FMA67936], bounds: false }
+  optic-tract_R: { files: [FMA62382], bounds: false }
+  lgn_L: { files: [FMA73304], bounds: false }
+  lgn_R: { files: [FMA73303], bounds: false }
+  pituitary: { files: [FMA13889], bounds: false }

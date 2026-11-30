@@ -193,3 +193,59 @@
   units: [u03]
   meshNodes: []
   twoDOnly: true
+- id: optic-nerve
+  name:
+    en: "Optic nerve"
+    fr: "Nerf optique"
+    zh: "视神经"
+  note:
+    en: "One from each eye, carrying the retina's signals back towards the brain. Each nerve holds about a million axons of retinal ganglion cells."
+    fr: "Un par œil, il transporte les signaux de la rétine vers le cerveau. Chaque nerf contient environ un million d'axones de cellules ganglionnaires de la rétine."
+    zh: "每只眼睛一条，把视网膜的信号送回大脑。每条视神经大约含有一百万根视网膜神经节细胞的轴突。"
+  units: [u04]
+  meshNodes: [optic-nerve_L, optic-nerve_R]
+- id: optic-chiasm
+  name:
+    en: "Optic chiasm"
+    fr: "Chiasma optique"
+    zh: "视交叉"
+  note:
+    en: "The X where the two optic nerves meet, under the brain and just above the pituitary gland. Fibres from the inner half of each retina cross here."
+    fr: "Le X où se rejoignent les deux nerfs optiques, sous le cerveau et juste au-dessus de l'hypophyse. Les fibres de la moitié interne de chaque rétine s'y croisent."
+    zh: "两条视神经相会处形成的X形结构，位于大脑下方、垂体正上方。来自每只眼视网膜内侧一半的纤维在这里交叉。"
+  units: [u04]
+  meshNodes: [optic-chiasm]
+- id: optic-tract
+  name:
+    en: "Optic tract"
+    fr: "Bandelette optique"
+    zh: "视束"
+  note:
+    en: "Behind the chiasm, each tract carries the opposite half of the view, from both eyes, to the thalamus."
+    fr: "Après le chiasma, chaque bandelette transporte la moitié opposée du champ de vision, venue des deux yeux, jusqu'au thalamus."
+    zh: "视交叉之后，每条视束把来自双眼的对侧半边视野送到丘脑。"
+  units: [u04]
+  meshNodes: [optic-tract_L, optic-tract_R]
+- id: lgn
+  name:
+    en: "Lateral geniculate nucleus"
+    fr: "Corps géniculé latéral"
+    zh: "外侧膝状体"
+  note:
+    en: "The thalamus's relay for vision, one on each side. It passes the signals on to the visual cortex at the back of the brain."
+    fr: "Le relais visuel du thalamus, un de chaque côté. Il transmet les signaux au cortex visuel, à l'arrière du cerveau."
+    zh: "丘脑中负责视觉的中继站，左右各一。它把信号继续传给大脑后部的视觉皮层。"
+  units: [u04]
+  meshNodes: [lgn_L, lgn_R]
+  partOf: thalamus
+- id: pituitary
+  name:
+    en: "Pituitary gland"
+    fr: "Hypophyse"
+    zh: "垂体"
+  note:
+    en: "A pea-sized gland hanging below the hypothalamus that releases many of the body's hormones. It sits right under the optic chiasm."
+    fr: "Une glande de la taille d'un petit pois, suspendue sous l'hypothalamus, qui libère de nombreuses hormones du corps. Elle se trouve juste sous le chiasma optique."
+    zh: "一个豌豆大小的腺体，悬挂在下丘脑下方，分泌身体的许多激素。它就在视交叉的正下方。"
+  units: [u04]
+  meshNodes: [pituitary]
