@@ -5,6 +5,10 @@ import { BLEED_REGIONS, BleedsArt } from './bleeds'
 import { EYE_REGIONS, EyeAnatomyArt } from './eyeAnatomy'
 import { IllusionsArt } from './illusions'
 import { PerceptionRoadArt } from './perceptionRoad'
+import { RetinaLayersArt } from './retinaLayers'
+import { ConeSensitivityArt } from './coneSensitivity'
+import { EdgesArt } from './edges'
+import { FieldPatternsArt } from './visualFields'
 import { PATHWAY_REGIONS, VisualPathwayArt } from './visualPathway'
 import { AUTONOMIC_REGIONS, AutonomicArt } from './autonomic'
 import { CNS_PNS_REGIONS, CnsPnsArt } from './cnsPns'
@@ -65,6 +69,10 @@ export const ILLUSTRATIONS: Record<string, FC> = {
   illusions: IllusionsArt,
   'eye-anatomy': () => <EyeAnatomyArt labels />,
   'visual-pathway': () => <VisualPathwayArt labels />,
+  'retina-layers': RetinaLayersArt,
+  'cone-sensitivity': ConeSensitivityArt,
+  edges: EdgesArt,
+  'visual-fields': FieldPatternsArt,
 }
 
 /** Tappable figures by id, with the region ids a learner can tap. */

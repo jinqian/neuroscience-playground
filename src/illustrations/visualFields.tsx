@@ -9,8 +9,7 @@ function lostName(l: EyeLoss): 'none' | 'left' | 'right' | 'both' {
   return l.left && l.right ? 'both' : l.left ? 'left' : l.right ? 'right' : 'none'
 }
 
-function Eye({ cx, loss, eye }: { cx: number; loss: EyeLoss; eye: 'left' | 'right' }) {
-  const cy = 78
+function Eye({ cx, cy = 78, loss, eye }: { cx: number; cy?: number; loss: EyeLoss; eye: 'left' | 'right' }) {
   return (
     <g data-eye={eye} data-lost={lostName(loss)}>
       <circle cx={cx} cy={cy} r={R} fill="#fff7d6" stroke={INK} strokeWidth="2" />
@@ -34,7 +33,27 @@ export function VisualFieldsArt({ leftEye, rightEye }: { leftEye: EyeLoss; right
   )
 }
 
-/** The pattern a crossing under pressure leaves: each eye loses its outer half. */
-export function ChiasmFieldsArt() {
-  return <VisualFieldsArt leftEye={{ left: true, right: false }} rightEye={{ left: false, right: true }} />
+const A = { left: true, right: true }, N = { left: false, right: false }, L = { left: true, right: false }, Rt = { left: false, right: true }
+const SMALL = 0.62
+
+/** Three patterns of lost view, as the person sees them: one optic nerve, the crossing, and behind the crossing on the right. */
+export function FieldPatternsArt() {
+  const row = (y: number, l: EyeLoss, r: EyeLoss) => (
+    <g transform={`translate(150 ${y}) scale(${SMALL})`}>
+      <Eye cx={90} cy={0} loss={l} eye="left" />
+      <Eye cx={230} cy={0} loss={r} eye="right" />
+    </g>
+  )
+  return (
+    <ArtSvg viewBox="0 0 470 300" label="Three patterns of lost view">
+      <Label x={206} y={20} size={15}>left eye</Label>
+      <Label x={293} y={20} size={15}>right eye</Label>
+      {row(70, N, A)}
+      {row(160, L, Rt)}
+      {row(250, L, L)}
+      <Label x={140} y={75} anchor="end" size={15}>right optic nerve</Label>
+      <Label x={140} y={165} anchor="end" size={15}>the crossing</Label>
+      <Label x={140} y={255} anchor="end" size={15}>behind it, right</Label>
+    </ArtSvg>
+  )
 }
