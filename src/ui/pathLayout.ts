@@ -1,4 +1,4 @@
-import type { Unit } from '../content/schema'
+import type { Lesson, Unit } from '../content/schema'
 
 export type Link = 'right' | 'left' | 'down' | null
 
@@ -30,4 +30,10 @@ export function windingCells(count: number, cols: number): { row: number; col: n
     const link: Link = i === count - 1 ? null : pos === cols - 1 ? 'down' : forward ? 'right' : 'left'
     return { row, col, link }
   })
+}
+
+/** Bite numbers within a unit: Labs and Cases don't count. */
+export function biteNumbers(unit: Unit, lessons: Record<string, Lesson>): number[] {
+  let n = 0
+  return unit.lessons.map((id) => (lessons[id].type === 'bite' ? ++n : n))
 }

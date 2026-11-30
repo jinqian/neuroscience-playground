@@ -2,6 +2,9 @@
 export const uiEn = {
   appName: 'Neuro Playground',
   comingSoon: 'Coming soon',
+  unitsNav: 'Units',
+  unitProgress: '{done}/{total}',
+  unitProgressLabel: '{done} of {total} lessons done',
   xpGained: '+{n} XP',
   language: 'Language',
   unitLabel: 'Unit {n} · {name}',

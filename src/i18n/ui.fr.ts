@@ -4,6 +4,9 @@ import type { uiEn } from './ui.en'
 export const uiFr: Record<keyof typeof uiEn, string> = {
   appName: 'Neuro Playground',
   comingSoon: 'Bientôt disponible',
+  unitsNav: 'Unités',
+  unitProgress: '{done}/{total}',
+  unitProgressLabel: '{done} leçons terminées sur {total}',
   xpGained: '+{n} XP',
   language: 'Langue',
   unitLabel: 'Unité {n} · {name}',

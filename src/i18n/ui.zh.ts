@@ -4,6 +4,9 @@ import type { uiEn } from './ui.en'
 export const uiZh: Record<keyof typeof uiEn, string> = {
   appName: 'Neuro Playground',
   comingSoon: '即将推出',
+  unitsNav: '单元',
+  unitProgress: '{done}/{total}',
+  unitProgressLabel: '已完成 {done}/{total} 课',
   xpGained: '+{n} XP',
   language: '语言',
   unitLabel: '第{n}单元 · {name}',
