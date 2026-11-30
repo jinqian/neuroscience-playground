@@ -1,5 +1,5 @@
 import { act, fireEvent, render, screen, within } from '@testing-library/react'
-import { MemoryRouter, Route, Routes } from 'react-router-dom'
+import { MemoryRouter, Route, Routes, useLocation } from 'react-router-dom'
 import { beforeAll, beforeEach, describe, expect, test, vi } from 'vitest'
 import { ContentProvider } from '../content/ContentProvider'
 import type { Bite, ContentBundle } from '../content/schema'
@@ -158,4 +158,26 @@ test('a term opens a popover with all three languages, missing ones coming soon'
 
 test('seeded shuffle is stable per question id', () => {
   expect(seededShuffle(['a', 'b', 'c', 'd'], 'q3')).toEqual(seededShuffle(['a', 'b', 'c', 'd'], 'q3'))
+})
+
+function PathProbe() {
+  const loc = useLocation()
+  return <p>PATH {loc.search}</p>
+}
+
+test('quitting a lesson returns to the path on that lesson\'s unit (review I2)', () => {
+  render(
+    <LanguageProvider enabled={['en']}>
+      <ContentProvider bundle={bundle()}>
+        <MemoryRouter initialEntries={[`/lesson/${bite.id}`]}>
+          <Routes>
+            <Route path="/lesson/:lessonId" element={<LessonScreen />} />
+            <Route path="/" element={<PathProbe />} />
+          </Routes>
+        </MemoryRouter>
+      </ContentProvider>
+    </LanguageProvider>,
+  )
+  click('Quit lesson')
+  expect(screen.getByText('PATH ?unit=u01')).toBeInTheDocument()
 })

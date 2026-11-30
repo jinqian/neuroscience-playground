@@ -140,7 +140,7 @@ button { font: inherit; color: inherit; }
 
 /* ---------- desktop path (≥ 900px) ---------- */
 .main:has(.path--desktop), .app:has(.path--desktop) .header__inner { max-width: 1180px; }
-.path--desktop { display: grid; grid-template-columns: 230px 1fr; gap: 32px; align-items: start; }
+.path--desktop { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 32px; align-items: start; }
 .path-units { position: sticky; top: 84px; display: flex; flex-direction: column; gap: 6px; }
 .path-units__item {
   display: grid; grid-template-columns: 30px 1fr auto; align-items: center; gap: 10px;

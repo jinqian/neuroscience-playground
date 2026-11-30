@@ -37,3 +37,9 @@ export function biteNumbers(unit: Unit, lessons: Record<string, Lesson>): number
   let n = 0
   return unit.lessons.map((id) => (lessons[id].type === 'bite' ? ++n : n))
 }
+
+/** Where leaving a lesson goes: the path, opened on the unit that holds the lesson. */
+export function pathHome(units: Unit[], lessonId: string | undefined): string {
+  const unit = lessonId ? units.find((u) => u.lessons.includes(lessonId)) : undefined
+  return unit ? `/?unit=${unit.id}` : '/'
+}

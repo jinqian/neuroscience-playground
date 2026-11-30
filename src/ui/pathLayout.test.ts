@@ -1,6 +1,6 @@
 import { expect, test } from 'vitest'
 import type { Unit } from '../content/schema'
-import { defaultUnitId, unitProgress, windingCells } from './pathLayout'
+import { defaultUnitId, pathHome, unitProgress, windingCells } from './pathLayout'
 
 const t = (s: string) => ({ en: s, fr: s, zh: s })
 const unit = (id: string, number: number, lessons: string[]): Unit => ({ id, number, title: t(id), nickname: t(id), color: '#000', module: id, lessons })
@@ -28,4 +28,10 @@ test('defaultUnitId honours a real requested unit, else the first unfinished uni
 
 test('unitProgress counts completed lessons of the unit only', () => {
   expect(unitProgress(u02, new Set(['a', 'b']))).toEqual({ done: 1, total: 2 })
+})
+
+test('pathHome points at the unit holding a lesson, else the plain path', () => {
+  expect(pathHome(units, 'c')).toBe('/?unit=u02')
+  expect(pathHome(units, 'missing')).toBe('/')
+  expect(pathHome(units, undefined)).toBe('/')
 })
