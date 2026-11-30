@@ -1,0 +1,80 @@
+id: u04-case-chiasm
+type: case
+title: { en: "The door frames", fr: "Les encadrements de porte", zh: "门框" }
+sources: ["Visual Fields", "The Visual Pathway"]
+story:
+  en: >-
+    Nadia, 45, keeps clipping door frames with her shoulders, first on one side, then the other. Last week she
+    stepped off the pavement and didn't see a cyclist coming from the side. Reading is fine. Her headaches have
+    been growing for months.
+  fr: "Nadia, 45 ans, heurte sans cesse les encadrements de porte avec ses épaules, tantôt d'un côté, tantôt de l'autre. La semaine dernière, elle est descendue du trottoir sans voir un cycliste arriver sur le côté. Lire ne lui pose aucun problème. Ses maux de tête augmentent depuis des mois."
+  zh: "45岁的纳迪娅总是用肩膀撞到门框，一会儿撞这边，一会儿撞那边。上周她走下人行道时，没看到一个从侧面骑来的自行车。看书没有问题。她的头痛几个月来越来越重。"
+clues:
+  - id: k1
+    text: { en: "Tested one eye at a time, each eye has lost its outer half of view.", fr: "Testé œil par œil, chaque œil a perdu sa moitié externe du champ visuel.", zh: "一只眼一只眼地检查，每只眼都失去了外侧一半的视野。" }
+    unlock:
+      id: q1
+      kind: mc
+      prompt: { en: "Which retina fibres cross over at the chiasm?", fr: "Quelles fibres de la rétine se croisent au chiasma ?", zh: "视网膜的哪些纤维在视交叉处交叉？" }
+      options:
+        - { id: a, text: { en: "Those from the inner half, which sees the outer half of the view", fr: "Celles de la moitié interne, qui voit la moitié externe du champ", zh: "来自内侧一半的纤维，它看的是外侧一半的视野" } }
+        - { id: b, text: { en: "Those from the outer half, which sees the inner half of the view", fr: "Celles de la moitié externe, qui voit la moitié interne du champ", zh: "来自外侧一半的纤维，它看的是内侧一半的视野" } }
+        - { id: c, text: { en: "All of them", fr: "Toutes", zh: "全部" } }
+      answer: a
+      explain: { en: "So losing the crossing fibres takes each eye's outer half.", fr: "Perdre les fibres qui se croisent enlève donc à chaque œil sa moitié externe.", zh: "所以失去交叉纤维，每只眼就会失去外侧一半。" }
+  - id: k2
+    text: { en: "The loss crept in over months, along with the headaches.", fr: "La perte s'est installée sur des mois, en même temps que les maux de tête.", zh: "视野缺损是几个月里慢慢出现的，与头痛同时发生。" }
+    unlock:
+      id: q2
+      kind: tfwhy
+      statement: { en: "A problem that builds over months is more likely something growing than a stroke.", fr: "Un trouble qui s'installe sur des mois est plus probablement quelque chose qui grandit qu'un AVC.", zh: "几个月里逐渐加重的问题，更可能是某种东西在生长，而不是中风。" }
+      isTrue: true
+      reasons:
+        - { id: r1, text: { en: "Strokes come on suddenly; growths press harder bit by bit.", fr: "Les AVC surviennent brusquement ; une masse appuie de plus en plus, peu à peu.", zh: "中风是突然发生的；肿块则是一点点越压越重。" } }
+        - { id: r2, text: { en: "Strokes never affect vision.", fr: "Les AVC ne touchent jamais la vision.", zh: "中风从不影响视力。" } }
+      answerReason: r1
+      explain: { en: "You met this in Unit 3: sudden suggests a blood supply problem, slow suggests a growth.", fr: "Vu dans l'unité 3 : soudain évoque un problème d'irrigation, lent évoque une masse qui grandit.", zh: "第3单元学过：突然发生提示供血问题，缓慢加重提示有东西在长。" }
+  - id: k3
+    verify: true
+    text: { en: "Blood tests show that several of her hormone levels are off.", fr: "Des analyses de sang montrent que plusieurs de ses taux d'hormones sont anormaux.", zh: "血液检查显示她的几项激素水平异常。" }
+    unlock:
+      id: q3
+      kind: mc
+      prompt: { en: "Which gland, sitting just below the chiasm, makes many of the body's hormones?", fr: "Quelle glande, située juste sous le chiasma, fabrique de nombreuses hormones du corps ?", zh: "哪个就位于视交叉正下方的腺体，分泌着身体的许多激素？" }
+      options:
+        - { id: a, text: { en: "The pituitary gland", fr: "L'hypophyse", zh: "垂体" } }
+        - { id: b, text: { en: "The thyroid", fr: "La thyroïde", zh: "甲状腺" } }
+        - { id: c, text: { en: "The lens", fr: "Le cristallin", zh: "晶状体" } }
+      answer: a
+      explain: { en: "The [[pituitary-gland]] hangs right under the crossing.", fr: "L'[[pituitary-gland|hypophyse]] pend juste sous le croisement.", zh: "[[pituitary-gland|垂体]]正好悬挂在交叉处的下方。" }
+  - id: k4
+    text: { en: "A scan shows a mass growing upwards from below the chiasm.", fr: "Une imagerie montre une masse qui pousse vers le haut, depuis le dessous du chiasma.", zh: "扫描显示有一个肿块从视交叉下方向上生长。" }
+    unlock:
+      id: q4
+      kind: mc
+      prompt: { en: "A mass pressing up on the middle of the chiasm hits which fibres first?", fr: "Une masse qui appuie sur le milieu du chiasma touche d'abord quelles fibres ?", zh: "从下方顶压视交叉中部的肿块，首先压到哪些纤维？" }
+      options:
+        - { id: a, text: { en: "The crossing fibres, which run through the middle", fr: "Les fibres qui se croisent, qui passent par le milieu", zh: "从中间穿过的交叉纤维" } }
+        - { id: b, text: { en: "The fibres to the left eye only", fr: "Seulement les fibres vers l'œil gauche", zh: "只有通往左眼的纤维" } }
+        - { id: c, text: { en: "The fibres in the visual cortex", fr: "Les fibres du cortex visuel", zh: "视觉皮层里的纤维" } }
+      answer: a
+      explain: { en: "The non-crossing fibres run along the sides and are spared at first.", fr: "Les fibres qui ne se croisent pas longent les côtés et sont épargnées au début.", zh: "不交叉的纤维沿两侧走行，起初不受影响。" }
+final:
+  prompt: { en: "Where along the pathway is the damage? Tap it.", fr: "Où se trouve la lésion le long de la voie ? Touchez-la.", zh: "损伤位于通路的哪里？点击它。" }
+  kind: tap2d
+  figure: visual-pathway
+  answer: optic-chiasm
+  explanations:
+    optic-chiasm: { en: "Yes. A growth pushing up from below presses on the middle of the chiasm, where the crossing fibres run. They carry each eye's outer half of view.", fr: "Oui. Une masse qui pousse par en dessous appuie sur le milieu du chiasma, là où passent les fibres qui se croisent. Elles portent la moitié externe de la vue de chaque œil.", zh: "对。从下方向上顶的肿块压迫视交叉中部，那里正是交叉纤维经过的地方。它们承载每只眼外侧一半的视野。" }
+    optic-nerve: { en: "Damage to one optic nerve would blind one eye. Nadia has lost the outer half of both.", fr: "Une lésion d'un nerf optique rendrait un œil aveugle. Nadia a perdu la moitié externe des deux.", zh: "一条视神经受损会让一只眼失明。纳迪娅却是双眼都失去了外侧一半。" }
+    optic-tract: { en: "An optic tract carries the same half of the view from both eyes. Damage would take, say, the left half of both, not both outer halves.", fr: "Une bandelette optique transporte la même moitié de la vue pour les deux yeux. Une lésion enlèverait par exemple la moitié gauche des deux, pas les deux moitiés externes.", zh: "一条视束承载双眼的同一半视野。它受损会让双眼都失去比如左半边，而不是双眼的外侧一半。" }
+    lgn: { en: "The thalamus's relay on one side, like the tract, carries one half of the view from both eyes.", fr: "Le relais du thalamus d'un côté, comme la bandelette, transporte une moitié de la vue pour les deux yeux.", zh: "一侧丘脑的中继站和视束一样，承载双眼的同一半视野。" }
+    optic-radiation: { en: "Damage here would take the same half of the view in both eyes, not each eye's outer half.", fr: "Une lésion ici enlèverait la même moitié de la vue pour les deux yeux, pas la moitié externe de chacun.", zh: "这里受损会让双眼失去同一半视野，而不是各自的外侧一半。" }
+    visual-cortex: { en: "Damage at the back of the brain on one side takes the same half of the view in both eyes, and wouldn't change hormone levels.", fr: "Une lésion à l'arrière du cerveau d'un côté enlève la même moitié de la vue pour les deux yeux, et ne changerait pas les taux d'hormones.", zh: "大脑后部一侧受损会让双眼失去同一半视野，也不会改变激素水平。" }
+solved:
+  en: >-
+    Nadia has a [[pituitary-adenoma]], a usually non-cancerous growth of the [[pituitary-gland]]. Growing upwards, it
+    pressed on the [[optic-chiasm]] and its crossing fibres: [[bitemporal-hemianopia]]. The slow onset and the hormone
+    changes fit. Once the pressure is taken off, some of the lost view often comes back.
+  fr: "Nadia a un [[pituitary-adenoma|adénome hypophysaire]], une masse de l'[[pituitary-gland|hypophyse]] le plus souvent non cancéreuse. En grandissant vers le haut, elle a comprimé le [[optic-chiasm|chiasma optique]] et ses fibres qui se croisent : c'est une [[bitemporal-hemianopia|hémianopsie bitemporale]]. Le début lent et les changements hormonaux concordent. Une fois la pression levée, une partie de la vue perdue revient souvent."
+  zh: "纳迪娅患的是[[pituitary-adenoma|垂体瘤]]，一种通常非癌性的[[pituitary-gland|垂体]]肿块。它向上生长，压迫了[[optic-chiasm|视交叉]]及其交叉纤维：这就是[[bitemporal-hemianopia|双颞侧偏盲]]。缓慢起病和激素变化都与之相符。压迫解除后，丢失的视野常常能恢复一部分。"
