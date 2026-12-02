@@ -7,14 +7,9 @@ export const EAR_PATHWAY_REGIONS = ['ear-canal', 'middle-ear', 'cochlea', 'audit
  * is on our left. The parts of their right ear can be tapped; both ears reach both sides of the brain.
  */
 export function EarPathwayArt(art: ArtProps & { sideLabels?: boolean }) {
-  const ear = (flip: boolean) => {
-    const s = flip ? -1 : 1
-    const X = (x: number) => (flip ? 600 - x : x)
-    return { s, X }
-  }
-  const right = ear(false)
-  const left = ear(true)
-  const plainEar = (e: ReturnType<typeof ear>) => (
+  /** The person's left ear: the right ear's shapes mirrored to our right. */
+  const left = { X: (x: number) => 600 - x }
+  const plainEar = (e: typeof left) => (
     <g opacity=".75">
       <path d={`M${e.X(20)} 292 L${e.X(76)} 294 L${e.X(76)} 310 L${e.X(20)} 314 Z`} fill="#fff3e6" stroke={INK} strokeWidth="1.5" />
       <rect x={Math.min(e.X(80), e.X(112))} y={284} width={32} height={38} rx={8} fill="#e3f2ff" stroke={INK} strokeWidth="1.5" />
