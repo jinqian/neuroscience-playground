@@ -503,3 +503,16 @@ button { font: inherit; color: inherit; }
 .cochlea__pitch input { width: 100%; }
 .cochlea__ask { display: flex; flex-direction: column; gap: 8px; margin-top: 14px; }
 .cochlea__amp { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; font-weight: 800; }
+
+/* Tuning forks */
+.forks__board { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; align-items: start; }
+@media (max-width: 560px) { .forks__board { grid-template-columns: 1fr; } }
+.forks__head { position: relative; }
+.forks__spot {
+  position: absolute; transform: translate(-50%, -50%); width: 44px; height: 44px; border-radius: 50%;
+  border: 3px solid #ff5fa8; background: rgb(255 95 168 / .25); color: #fff; font-size: 20px; font-weight: 900; cursor: pointer;
+}
+.forks__spot:hover:not(:disabled), .forks__spot:focus-visible { background: #ff5fa8; outline: none; }
+.forks__log ul { margin: 8px 0 0; padding-left: 18px; display: flex; flex-direction: column; gap: 8px; }
+.forks__empty { opacity: .7; margin-top: 8px; }
+.forks__answer { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; }

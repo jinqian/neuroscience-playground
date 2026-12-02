@@ -1,0 +1,49 @@
+id: u05-lab-forks
+type: lab
+title: { en: "The tuning-fork tests", fr: "Les tests au diapason", zh: "音叉试验" }
+sources: ["Rinne Test", "Weber and Rinne"]
+intro:
+  - id: c1
+    body:
+      en: >-
+        A tuning fork reaches the inner ear two ways: through the air of the ear canal, or straight through the skull
+        bone. In the Weber test the fork sits on top of the head and the patient says which ear hears it louder. In the
+        Rinne test it sits on the bone behind one ear, then next to that ear: a healthy ear hears it longer through the
+        air.
+      fr: "Un diapason atteint l'oreille interne de deux façons : par l'air du conduit auditif, ou directement par l'os du crâne. Dans le test de Weber, le diapason est posé sur le dessus de la tête et le patient dit quelle oreille l'entend le plus fort. Dans le test de Rinne, il est posé sur l'os derrière une oreille, puis à côté : une oreille saine l'entend plus longtemps par l'air."
+      zh: "音叉的声音可以通过两条途径到达内耳：经由外耳道的空气，或直接经由颅骨。在韦伯试验中，音叉放在头顶，患者说出哪只耳朵听起来更响。在林纳试验中，音叉先放在一只耳朵后面的骨头上，再放到那只耳朵旁边：健康的耳朵通过空气听得更久。"
+  - id: c2
+    body:
+      en: >-
+        If sound can't get in (conductive loss), bone wins in that ear, and Weber is louder on the bad side, since the
+        room's noise is shut out there. If the cochlea or nerve is failing (sensorineural loss), air still beats bone,
+        and Weber is louder on the good side. This Weber is a different person from the Weber of Unit 4's law.
+      fr: "Si le son n'entre pas (perte de transmission), l'os l'emporte de ce côté, et le Weber est plus fort du mauvais côté, car le bruit de la pièce y est coupé. Si la cochlée ou le nerf flanche (perte de perception), l'air bat toujours l'os, et le Weber est plus fort du bon côté. Ce Weber n'est pas celui de la loi de l'unité 4."
+      zh: "如果声音进不去（传导性损失），这只耳朵骨导胜过气导，韦伯试验在患侧更响，因为那一侧屏蔽了房间里的噪声。如果耳蜗或神经出了问题（感音神经性损失），气导仍然胜过骨导，韦伯试验在健侧更响。这里的韦伯和第4单元那条定律的韦伯不是同一个人。"
+sim: forks
+goal: { en: "Find the ear and the kind of loss for all four patients.", fr: "Trouvez l'oreille et le type de perte pour les quatre patients.", zh: "为四位患者都找出是哪只耳朵、哪一类听力损失。" }
+simplified:
+  en: >-
+    Real results depend on how bad the loss is: a mild conductive loss can still let air beat bone, and both ears can
+    be affected. A full hearing test uses an audiogram, which measures each pitch separately.
+  fr: "Les vrais résultats dépendent de l'importance de la perte : une perte de transmission légère peut encore laisser l'air battre l'os, et les deux oreilles peuvent être touchées. Un bilan complet utilise un audiogramme, qui mesure chaque hauteur séparément."
+  zh: "真实的结果取决于损失的程度：轻度传导性损失时，气导仍可能胜过骨导；而且两只耳朵都可能受影响。完整的听力检查要用听力图，分别测量每个音高。"
+reflection:
+  - id: q1
+    kind: mc
+    prompt: { en: "Weber is louder in the right ear and Rinne shows bone beating air on the right. What is it?", fr: "Le Weber est plus fort à droite et le Rinne montre que l'os bat l'air à droite. De quoi s'agit-il ?", zh: "韦伯试验右耳更响，林纳试验显示右耳骨导胜过气导。这是什么情况？" }
+    options:
+      - { id: a, text: { en: "Right conductive loss", fr: "Perte de transmission à droite", zh: "右耳传导性损失" } }
+      - { id: b, text: { en: "Left sensorineural loss", fr: "Perte de perception à gauche", zh: "左耳感音神经性损失" } }
+      - { id: c, text: { en: "Right sensorineural loss", fr: "Perte de perception à droite", zh: "右耳感音神经性损失" } }
+    answer: a
+    explain: { en: "Bone beating air means sound isn't getting through on the right, and Weber goes to that side.", fr: "Quand l'os bat l'air, le son ne passe pas à droite, et le Weber va de ce côté.", zh: "骨导胜过气导，说明右侧的声音传不进去，韦伯试验也偏向这一侧。" }
+  - id: q2
+    kind: tfwhy
+    statement: { en: "Weber alone is enough to tell which ear is affected.", fr: "Le Weber seul suffit pour savoir quelle oreille est touchée.", zh: "仅凭韦伯试验就能知道哪只耳朵有问题。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "Louder on one side fits either a conductive loss on that side or a sensorineural loss on the other.", fr: "Plus fort d'un côté peut venir d'une perte de transmission de ce côté ou d'une perte de perception de l'autre.", zh: "一侧更响，既可能是这一侧的传导性损失，也可能是另一侧的感音神经性损失。" } }
+      - { id: r2, text: { en: "Weber always points to the bad ear.", fr: "Le Weber indique toujours la mauvaise oreille.", zh: "韦伯试验总是指向患耳。" } }
+    answerReason: r1
+    explain: { en: "That is why Weber is paired with Rinne.", fr: "C'est pourquoi on associe le Weber au Rinne.", zh: "所以韦伯试验要和林纳试验一起做。" }

@@ -2,6 +2,10 @@ import type { Lang } from '../i18n/lang'
 
 /** French and Chinese for every piece of text drawn in the illustrations, keyed by the English. */
 export const ART_TEXT: Record<string, { fr: string; zh: string }> = {
+  'their right ear': { fr: 'son oreille droite', zh: '患者的右耳' },
+  'their left ear': { fr: 'son oreille gauche', zh: '患者的左耳' },
+  'The patient faces you.': { fr: 'Le patient vous fait face.', zh: '患者面对着你。' },
+  "A patient's head from the front, facing you": { fr: 'La tête d’un patient vue de face, tournée vers vous', zh: '患者头部的正面，面向你' },
   'Na⁺ in': { fr: 'entrée de Na⁺', zh: 'Na⁺ 内流' },
   'K⁺ out': { fr: 'sortie de K⁺', zh: 'K⁺ 外流' },
   peak: { fr: 'pic', zh: '峰值' },
