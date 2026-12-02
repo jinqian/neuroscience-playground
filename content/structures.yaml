@@ -249,3 +249,27 @@
     zh: "一个豌豆大小的腺体，悬挂在下丘脑下方，分泌身体的许多激素。它就在视交叉的正下方。"
   units: [u04]
   meshNodes: [pituitary]
+- id: inferior-colliculus
+  name:
+    en: "Inferior colliculus"
+    fr: "Colliculus inférieur"
+    zh: "下丘"
+  note:
+    en: "Two small bumps on the back of the midbrain, one on each side. They gather hearing signals from both ears on the way up to the thalamus."
+    fr: "Deux petites bosses à l'arrière du mésencéphale, une de chaque côté. Elles rassemblent les signaux auditifs des deux oreilles avant le thalamus."
+    zh: "中脑背面的两个小隆起，左右各一。它们汇集来自双耳的听觉信号，再上传到丘脑。"
+  units: [u05]
+  meshNodes: [inferior-colliculus_L, inferior-colliculus_R]
+  partOf: brainstem
+- id: mgn
+  name:
+    en: "Medial geniculate nucleus"
+    fr: "Corps géniculé médial"
+    zh: "内侧膝状体"
+  note:
+    en: "The thalamus's relay for hearing, one on each side, just beside the relay for vision. It passes sound signals on to the auditory cortex."
+    fr: "Le relais auditif du thalamus, un de chaque côté, juste à côté du relais visuel. Il transmet les signaux sonores au cortex auditif."
+    zh: "丘脑中负责听觉的中继站，左右各一，紧挨着视觉中继站。它把声音信号继续传给听觉皮层。"
+  units: [u05]
+  meshNodes: [mgn_L, mgn_R]
+  partOf: thalamus

@@ -18,7 +18,7 @@ All come from `BodyParts3D_3.0_obj_99`, one body, so no alignment was needed. To
 | temporal-lobe_L / _R | superior (anterior part; posterior part on the right only), middle, inferior temporal, fusiform and parahippocampal gyri |
 | occipital-lobe_L / _R | left / right occipital lobe (FMA72976 / FMA72975) |
 | cerebellum | cerebellum (FMA67944) |
-| brainstem | midbrain (FMA61993nsn), cerebral peduncle, superior and inferior colliculi, pons (FMA67943), medulla oblongata (FMA62004) |
+| brainstem | midbrain (FMA61993nsn), cerebral peduncle, superior colliculi, pons (FMA67943), medulla oblongata (FMA62004) |
 | hypothalamus | hypothalamus (FMA62008nsn), tuber cinereum (FMA62327) |
 | thalamus_L / _R | left / right thalamus (FMA258716 / FMA258714) |
 | corpus-callosum | corpus callosum (FMA86464) |
@@ -33,8 +33,10 @@ All come from `BodyParts3D_3.0_obj_99`, one body, so no alignment was needed. To
 | optic-tract_L / _R | left / right optic tract (FMA67936 / FMA62382) |
 | lgn_L / _R | left / right lateral geniculate body (FMA73304 / FMA73303) |
 | pituitary | pituitary gland (FMA13889) |
+| inferior-colliculus_L / _R | left / right inferior colliculus (FMA73435 / FMA73434), split out of the brainstem node |
+| mgn_L / _R | left / right medial geniculate body (FMA73310 / FMA73309) |
 
-The visual-pathway nodes and the pituitary are built with `bounds: false`: they're left out of the centring and scaling, so adding them didn't move or resize any other node (checked node by node to 1e-4).
+The visual-pathway nodes and the pituitary are built with `bounds: false`: they're left out of the centring and scaling, so adding them didn't move or resize any other node (checked node by node to 1e-4). The medial geniculate nodes are built the same way. The inferior colliculi were already counted inside `brainstem`; moving them into their own nodes left every node's box, including the brainstem's, unchanged.
 
 ## Known gaps
 

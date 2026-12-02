@@ -49,6 +49,8 @@ export const STRUCTURE_COLORS: Record<string, string> = {
   'optic-chiasm': '#ff9f1c',
   'optic-tract': '#ffb347',
   lgn: '#e6a100',
+  'inferior-colliculus': '#ff6f91',
+  mgn: '#d94f8a',
   pituitary: '#ff6fb5',
 }
 
