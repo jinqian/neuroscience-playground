@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { BRAIN_ENABLED } from '../config'
 import type { Card } from '../content/schema'
 import { ILLUSTRATIONS } from '../illustrations/registry'
+import { SoundButton } from '../sound/SoundButton'
 import { useLang } from '../i18n/LanguageProvider'
 import { t } from '../i18n/t'
 import { BrainModalSlot } from './brainSlot'
@@ -17,6 +18,7 @@ export function CardView({ card }: { card: Card }) {
       {Illustration && <div className="card__art"><Illustration /></div>}
       {card.verify && <VerifyBadge />}
       <p className="card__body"><RichText text={card.body} /></p>
+      {card.sound && <SoundButton id={card.sound} />}
       {BRAIN_ENABLED && card.explore3d?.length ? (
         <button type="button" className="btn btn--secondary card__explore" onClick={() => setExploring(true)}>
           {t('exploreIn3d', lang)}

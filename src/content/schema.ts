@@ -12,6 +12,8 @@ export const CardSchema = z.strictObject({
   body: LTextSchema,
   illustration: z.string().optional(),
   explore3d: z.array(z.string()).optional(),
+  /** A sound from the app's sound list, shown as a play button. */
+  sound: z.string().optional(),
   verify: z.boolean().optional(),
 })
 

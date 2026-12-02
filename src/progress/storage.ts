@@ -18,6 +18,8 @@ export type Progress = {
   badges: string[]
   /** Where the learner is inside unfinished lessons, keyed by lesson id (or `<lesson id>:<part>`). */
   lessonState: Record<string, unknown>
+  /** Whether sounds may play (they still only play on a tap). */
+  sound: boolean
 }
 
 const ProgressSchema = z.object({
@@ -31,6 +33,7 @@ const ProgressSchema = z.object({
   metTerms: z.array(z.string()),
   badges: z.array(z.string()),
   lessonState: z.record(z.string(), z.unknown()).default({}),
+  sound: z.boolean().default(true),
 })
 
 export type ProgressStorage = Pick<Storage, 'getItem' | 'setItem'>
@@ -38,7 +41,7 @@ export type ProgressStorage = Pick<Storage, 'getItem' | 'setItem'>
 export function defaultProgress(): Progress {
   return {
     version: 1, lang: 'en', xp: 0, streak: { current: 0, lastDay: null },
-    completed: {}, review: {}, discovered: [], metTerms: [], badges: [], lessonState: {},
+    completed: {}, review: {}, discovered: [], metTerms: [], badges: [], lessonState: {}, sound: true,
   }
 }
 

@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { LanguageSwitcher } from '../i18n/LanguageSwitcher'
+import { SoundSwitch } from '../sound/SoundSwitch'
 import { useLang } from '../i18n/LanguageProvider'
 import { t } from '../i18n/t'
 import { usePathHome } from '../ui/usePathHome'
@@ -23,6 +24,7 @@ export function LessonFrame({ value, max, children, footer, variant, onBack }: {
         <div className="bar" role="progressbar" aria-label={t('progress', lang)} aria-valuemin={0} aria-valuemax={max} aria-valuenow={value}>
           <i style={{ width: `${pct}%` }} />
         </div>
+        <SoundSwitch />
         <LanguageSwitcher />
       </div>
       <div className="lesson__body">{children}</div>

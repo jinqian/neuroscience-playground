@@ -4,6 +4,10 @@ import type { uiEn } from './ui.en'
 export const uiZh: Record<keyof typeof uiEn, string> = {
   appName: 'Neuro Playground',
   comingSoon: '即将推出',
+  soundLabel: '声音',
+  soundOff: '声音已关闭。可用顶部的扬声器按钮打开。',
+  soundUnavailable: '此浏览器无法播放声音。',
+  soundTip: '请调低音量或戴上耳机。',
   unitsNav: '单元',
   unitProgress: '{done}/{total}',
   unitProgressLabel: '已完成 {done}/{total} 课',

@@ -8,6 +8,8 @@ export type ValidateOptions = {
   figures: Record<string, string[]>
   illustrations: string[]
   sims: string[]
+  /** Ids of the sounds a card may name. */
+  sounds: string[]
   /** Ids of the parts the 3D neuron draws. */
   neuronParts: string[]
 }
@@ -114,6 +116,7 @@ export function validateContent(bundle: ContentBundle, opts: ValidateOptions): C
 
   function checkCard(file: string, c: Card, p: string) {
     if (c.illustration && !opts.illustrations.includes(c.illustration)) err(file, `${p}.illustration`, `unknown illustration "${c.illustration}"`)
+    if (c.sound && !opts.sounds.includes(c.sound)) err(file, `${p}.sound`, `unknown sound "${c.sound}"`)
     c.explore3d?.forEach((s, j) => { if (!structureIds.has(s)) err(file, `${p}.explore3d[${j}]`, `unknown structure "${s}"`) })
     const n = wordCount(c.body.en)
     if (n > MAX_CARD_WORDS) err(file, `${p}.body.en`, `${n} words (max ${MAX_CARD_WORDS})`)

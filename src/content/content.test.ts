@@ -71,6 +71,7 @@ const opts = (enabled: Lang[] = ['en']) => ({
   figures: { neuron: ['soma', 'axon'] },
   illustrations: ['neuron-art'],
   sims: ['threshold'],
+  sounds: ['tone-high'],
   neuronParts: ['soma'],
 })
 
@@ -142,6 +143,8 @@ describe('validator rules (one error each)', () => {
       { file: B, path: 'cards[0].illustration', msg: 'nope' }],
     ['7 unknown figure', (f) => { f[B].questions[2].figure = 'brainz' },
       { file: B, path: 'questions[2].figure', msg: 'brainz' }],
+    ['7 unknown sound', (f) => { f[B].cards[0].sound = 'boom' },
+      { file: B, path: 'cards[0].sound', msg: 'unknown sound "boom"' }],
     ['7 unknown sim', (f) => { f[L].sim = 'warp' },
       { file: L, path: 'sim', msg: 'warp' }],
     ['8 too few bite questions', (f) => { f[B].questions.pop() },

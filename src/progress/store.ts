@@ -10,6 +10,7 @@ import { recordActivity } from './streak'
 
 export type ProgressActions = {
   setLang(l: Lang): void
+  setSound(on: boolean): void
   addXp(n: number): void
   completeLesson(lesson: Lesson, missedQuestionIds: string[], now: Date): void
   recordStructureQuiz(structureId: string, correct: boolean, now: Date): void
@@ -29,6 +30,7 @@ export function createProgressStore(storage: ProgressStorage | null, initialUnit
   const store = createStore<ProgressState>()((set, get) => ({
     ...loadProgress(storage),
     setLang: (lang) => set({ lang }),
+    setSound: (sound) => set({ sound }),
     addXp: (n) => set({ xp: get().xp + n }),
     setUnits: (u) => { units = u },
     reset: () => set(defaultProgress()),
@@ -56,8 +58,8 @@ export function createProgressStore(storage: ProgressStorage | null, initialUnit
     },
   }))
   store.subscribe((state) => {
-    const { version, lang, xp, streak, completed, review, discovered, metTerms, badges, lessonState } = state
-    saveProgress(storage, { version, lang, xp, streak, completed, review, discovered, metTerms, badges, lessonState })
+    const { version, lang, xp, streak, completed, review, discovered, metTerms, badges, lessonState, sound } = state
+    saveProgress(storage, { version, lang, xp, streak, completed, review, discovered, metTerms, badges, lessonState, sound })
   })
   return store
 }

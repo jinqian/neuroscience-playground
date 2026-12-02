@@ -2,6 +2,10 @@
 export const uiEn = {
   appName: 'Neuro Playground',
   comingSoon: 'Coming soon',
+  soundLabel: 'Sound',
+  soundOff: 'Sound is off. Turn it on with the speaker button at the top.',
+  soundUnavailable: "Sound isn't available in this browser.",
+  soundTip: 'Use a low volume or headphones.',
   unitsNav: 'Units',
   unitProgress: '{done}/{total}',
   unitProgressLabel: '{done} of {total} lessons done',

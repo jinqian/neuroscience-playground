@@ -1,5 +1,6 @@
 import { Link, NavLink } from 'react-router-dom'
 import { LanguageSwitcher } from '../i18n/LanguageSwitcher'
+import { SoundSwitch } from '../sound/SoundSwitch'
 import { useLang } from '../i18n/LanguageProvider'
 import { t } from '../i18n/t'
 import { localDay } from '../progress/dates'
@@ -30,6 +31,7 @@ export function Header() {
         <NavLink to="/glossary" className="nav-link">{t('glossary', lang)}</NavLink>
         <NavLink to="/brain" className="nav-link"><BrainIcon /> {t('brain', lang)}</NavLink>
         <NavLink to="/neuron" className="nav-link"><NeuronIcon /> {t('neuron', lang)}</NavLink>
+        <SoundSwitch />
         <LanguageSwitcher />
       </div>
     </header>

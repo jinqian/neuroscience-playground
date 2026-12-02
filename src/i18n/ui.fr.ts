@@ -4,6 +4,10 @@ import type { uiEn } from './ui.en'
 export const uiFr: Record<keyof typeof uiEn, string> = {
   appName: 'Neuro Playground',
   comingSoon: 'Bientôt disponible',
+  soundLabel: 'Son',
+  soundOff: 'Le son est coupé. Activez-le avec le bouton haut-parleur en haut.',
+  soundUnavailable: "Le son n'est pas disponible dans ce navigateur.",
+  soundTip: 'Baissez le volume ou utilisez un casque.',
   unitsNav: 'Unités',
   unitProgress: '{done}/{total}',
   unitProgressLabel: '{done} leçons terminées sur {total}',

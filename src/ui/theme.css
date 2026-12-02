@@ -472,3 +472,14 @@ button { font: inherit; color: inherit; }
 .fields__cut[aria-pressed='true'] { background: #2b2f38; }
 .fields__cut:focus-visible { outline: 3px solid #ffd54a; outline-offset: 2px; }
 .fields__name { color: #2b2f38; font-weight: 800; font-size: 14px; text-align: center; margin: 4px 0 0; }
+
+/* ---------- sound ---------- */
+.sound { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: 12px; }
+.sound__play { display: inline-flex; align-items: center; gap: 8px; }
+.sound__note { font-size: 13px; font-weight: 700; color: var(--ink-soft); }
+.sound-switch {
+  display: inline-grid; place-items: center; width: 36px; height: 32px; border: 2px solid var(--line); border-radius: 12px;
+  background: var(--surface); color: var(--ink-soft); cursor: pointer;
+}
+.sound-switch[aria-pressed='true'] { color: var(--purple-deep); background: var(--purple-soft); }
+.sound-switch:focus-visible { outline: 3px solid var(--purple); outline-offset: 2px; }
