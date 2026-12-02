@@ -1,0 +1,82 @@
+id: u05-case-nerve
+type: case
+title: { en: "Ringing on one side", fr: "Un sifflement d'un seul côté", zh: "一侧的耳鸣" }
+sources: ["Hearing Loss", "Weber and Rinne", "Otoacoustic Emissions"]
+story:
+  en: >-
+    Marc, 52, has switched the phone to his left ear for a year: with the right one, voices sound thin and hard to
+    follow. A steady ringing sits on the right, and lately he feels a little unsteady on stairs. His left ear is fine,
+    and he has never worked anywhere especially noisy.
+  fr: "Marc, 52 ans, tient le téléphone à l'oreille gauche depuis un an : avec la droite, les voix lui semblent ténues et difficiles à suivre. Un sifflement continu s'est installé à droite, et depuis peu il se sent un peu instable dans les escaliers. Son oreille gauche va bien, et il n'a jamais travaillé dans un endroit particulièrement bruyant."
+  zh: "52岁的马克一年来接电话都换到左耳：用右耳听，声音又细又难听清。右边一直有持续的耳鸣，最近他上下楼梯时还觉得有点不稳。他的左耳没问题，也从没在特别吵的地方工作过。"
+clues:
+  - id: k1
+    text: { en: "Tuning forks: Weber is louder in the left ear, and on both sides air beats bone (Rinne).", fr: "Diapasons : le Weber est plus fort à gauche, et des deux côtés l'air bat l'os (Rinne).", zh: "音叉检查：韦伯试验左耳更响，两侧林纳试验都是气导胜过骨导。" }
+    unlock:
+      id: q1
+      kind: mc
+      prompt: { en: "Weber louder on the left, air beating bone on both sides. What does that point to?", fr: "Weber plus fort à gauche, l'air battant l'os des deux côtés. Qu'est-ce que cela indique ?", zh: "韦伯试验左耳更响，两侧都是气导胜过骨导。这提示什么？" }
+      options:
+        - { id: a, text: { en: "Sensorineural loss in the right ear", fr: "Une perte de perception à droite", zh: "右耳感音神经性损失" } }
+        - { id: b, text: { en: "Conductive loss in the left ear", fr: "Une perte de transmission à gauche", zh: "左耳传导性损失" } }
+        - { id: c, text: { en: "Conductive loss in the right ear", fr: "Une perte de transmission à droite", zh: "右耳传导性损失" } }
+      answer: a
+      explain: { en: "A conductive loss would let bone beat air on that side. With both Rinne results normal, Weber's pull to the left means the right inner ear or nerve is failing.", fr: "Une perte de transmission ferait gagner l'os de ce côté. Les deux Rinne étant normaux, un Weber attiré à gauche signifie que l'oreille interne ou le nerf droit flanche.", zh: "如果是传导性损失，那一侧会是骨导胜过气导。两侧林纳试验都正常，韦伯试验偏向左边，说明右侧的内耳或神经出了问题。" }
+  - id: k2
+    verify: true
+    text: { en: "His hearing test shows the right ear losing pitches across the range, and he understands words on that side far worse than the tones would predict.", fr: "Son audiogramme montre que l'oreille droite perd des hauteurs sur toute l'étendue, et il comprend les mots de ce côté bien moins bien que ne le laisseraient prévoir les sons purs.", zh: "听力检查显示他的右耳在各个音高上都有下降，而且这一侧对词语的理解比单纯测音调所预期的差得多。" }
+    unlock:
+      id: q2
+      kind: tfwhy
+      statement: { en: "This looks like ordinary age-related hearing loss.", fr: "Cela ressemble à une perte auditive ordinaire liée à l'âge.", zh: "这看起来像普通的老年性听力损失。" }
+      isTrue: false
+      reasons:
+        - { id: r1, text: { en: "Age-related loss usually affects both ears and starts with high pitches.", fr: "La perte liée à l'âge touche en général les deux oreilles et commence par les aigus.", zh: "老年性听力损失通常影响双耳，并且从高音开始。" } }
+        - { id: r2, text: { en: "Age-related loss only starts after 80.", fr: "La perte liée à l'âge ne commence qu'après 80 ans.", zh: "老年性听力损失要到80岁以后才开始。" } }
+      answerReason: r1
+      explain: { en: "One ear, every pitch, and words worse than tones: that points beyond the cochlea.", fr: "Une seule oreille, toutes les hauteurs, et des mots moins bien compris que les sons : cela oriente au-delà de la cochlée.", zh: "只有一只耳朵、所有音高都受影响、听词语比听音调还差：这提示问题在耳蜗之后。" }
+  - id: k3
+    verify: true
+    text: { en: "Otoacoustic emissions are present in the right ear.", fr: "Les émissions oto-acoustiques sont présentes dans l'oreille droite.", zh: "右耳的耳声发射存在。" }
+    unlock:
+      id: q3
+      kind: mc
+      prompt: { en: "What do emissions in the right ear tell you?", fr: "Que vous apprennent les émissions dans l'oreille droite ?", zh: "右耳存在耳声发射，说明了什么？" }
+      options:
+        - { id: a, text: { en: "Sound gets into the cochlea, and its outer hair cells work", fr: "Le son atteint la cochlée, et ses cellules ciliées externes fonctionnent", zh: "声音能进入耳蜗，外毛细胞也在工作" } }
+        - { id: b, text: { en: "The auditory cortex is damaged", fr: "Le cortex auditif est lésé", zh: "听觉皮层受损了" } }
+        - { id: c, text: { en: "The eardrum is torn", fr: "Le tympan est percé", zh: "鼓膜穿孔了" } }
+      answer: a
+      explain: { en: "So the problem lies after the cochlea's outer hair cells: the nerve is the next suspect.", fr: "Le problème se situe donc après les cellules ciliées externes de la cochlée : le nerf est le suspect suivant.", zh: "所以问题出在耳蜗外毛细胞之后：下一个嫌疑对象是神经。" }
+  - id: k4
+    text: { en: "A scan shows a small growth where the nerve leaves the inner ear for the brainstem.", fr: "Une imagerie montre une petite masse là où le nerf quitte l'oreille interne pour le tronc cérébral.", zh: "扫描显示，在神经离开内耳通往脑干的地方有一个小肿块。" }
+    unlock:
+      id: q4
+      kind: mc
+      prompt: { en: "Why might a growth there also make him unsteady?", fr: "Pourquoi une masse à cet endroit pourrait-elle aussi le rendre instable ?", zh: "为什么那里的肿块还会让他站不稳？" }
+      options:
+        - { id: a, text: { en: "The hearing nerve runs alongside the balance nerve", fr: "Le nerf de l'audition longe le nerf de l'équilibre", zh: "听神经和管平衡的神经并行" } }
+        - { id: b, text: { en: "The cochlea controls the leg muscles", fr: "La cochlée commande les muscles des jambes", zh: "耳蜗控制腿部肌肉" } }
+        - { id: c, text: { en: "Ringing in the ear makes everyone dizzy", fr: "Un sifflement d'oreille donne le vertige à tout le monde", zh: "耳鸣会让所有人头晕" } }
+      answer: a
+      explain: { en: "Hearing and balance travel together in the eighth cranial nerve; balance is Unit 6.", fr: "L'audition et l'équilibre voyagent ensemble dans le huitième nerf crânien ; l'équilibre, c'est l'unité 6.", zh: "听觉和平衡觉一起走在第八对脑神经里；平衡觉是第6单元的内容。" }
+final:
+  prompt: { en: "Where along his right ear's pathway is the problem? Tap it.", fr: "Où se trouve le problème sur la voie de son oreille droite ? Touchez-le.", zh: "问题出在他右耳通路的哪个位置？点击它。" }
+  kind: tap2d
+  figure: ear-pathway
+  answer: auditory-nerve
+  explanations:
+    auditory-nerve: { en: "Yes. Sound reaches a working cochlea, as the emissions show, but the signal fails on the nerve to the brainstem.", fr: "Oui. Le son atteint une cochlée qui fonctionne, comme le montrent les émissions, mais le signal échoue sur le nerf qui mène au tronc cérébral.", zh: "对。耳声发射说明声音到达了正常工作的耳蜗，但信号在通往脑干的神经上出了问题。" }
+    ear-canal: { en: "A blocked canal is a conductive problem: Rinne would show bone beating air on the right.", fr: "Un conduit bouché est un problème de transmission : le Rinne montrerait l'os battant l'air à droite.", zh: "耳道堵塞属于传导性问题：右侧林纳试验会显示骨导胜过气导。" }
+    middle-ear: { en: "A middle-ear problem is conductive: Rinne would be reversed on the right, and Weber would pull to the right, not the left.", fr: "Un problème d'oreille moyenne est de transmission : le Rinne serait inversé à droite, et le Weber irait à droite, pas à gauche.", zh: "中耳问题是传导性的：右侧林纳试验会反转，韦伯试验会偏向右边而不是左边。" }
+    cochlea: { en: "The emissions show the right cochlea's outer hair cells are working.", fr: "Les émissions montrent que les cellules ciliées externes de la cochlée droite fonctionnent.", zh: "耳声发射说明右侧耳蜗的外毛细胞在工作。" }
+    brainstem-nuclei: { en: "Damage inside the brainstem would usually bring other signs, and the scan shows the growth on the nerve before it gets there.", fr: "Une lésion dans le tronc cérébral entraînerait en général d'autres signes, et l'imagerie montre la masse sur le nerf, avant qu'il y arrive.", zh: "脑干内部的损伤通常还会带来其他症状，而且扫描显示肿块在神经上，还没到脑干。" }
+    auditory-cortex: { en: "Each ear reaches both sides of the brain, so damage to one auditory cortex can't take away one ear's hearing.", fr: "Chaque oreille atteint les deux côtés du cerveau : une lésion d'un seul cortex auditif ne peut pas enlever l'audition d'une oreille.", zh: "每只耳朵都连到大脑两侧，所以一侧听觉皮层受损不会让一只耳朵失聪。" }
+solved:
+  en: >-
+    Marc has a [[vestibular-schwannoma]], often called an acoustic neuroma: a slow, non-cancerous growth of the
+    [[schwann-cell|Schwann cells]] wrapping the nerve where it leaves the inner ear. It presses on the
+    [[auditory-nerve]], causing one-sided [[sensorineural-hearing-loss]] and [[tinnitus]], and on the balance nerve
+    beside it. The working cochlea is what pointed past the ear to the nerve.
+  fr: "Marc a un [[vestibular-schwannoma|schwannome vestibulaire]], souvent appelé neurinome de l'acoustique : une masse lente et non cancéreuse des [[schwann-cell|cellules de Schwann]] qui gainent le nerf à sa sortie de l'oreille interne. Elle comprime le [[auditory-nerve|nerf auditif]], d'où une [[sensorineural-hearing-loss|surdité de perception]] d'un seul côté et un [[tinnitus|acouphène]], ainsi que le nerf de l'équilibre voisin. C'est la cochlée qui fonctionnait qui a orienté au-delà de l'oreille, vers le nerf."
+  zh: "马克患的是[[vestibular-schwannoma|前庭神经鞘瘤]]，常被称为听神经瘤：它是包裹神经的[[schwann-cell|施万细胞]]在神经离开内耳处缓慢生长形成的非癌性肿块。它压迫[[auditory-nerve|听神经]]，造成单侧[[sensorineural-hearing-loss|感音神经性听力损失]]和[[tinnitus|耳鸣]]，也压迫旁边管平衡的神经。正是正常工作的耳蜗，让人把目光从耳朵移向了神经。"

@@ -10,4 +10,4 @@ nickname:
   zh: "听觉"
 color: "#FF4B6E"
 module: "Hearing"
-lessons: [u05-b01, u05-b02, u05-b03, u05-b04, u05-b05, u05-lab-cochlea, u05-b06, u05-b07, u05-b08, u05-lab-forks, u05-b09]
+lessons: [u05-b01, u05-b02, u05-b03, u05-b04, u05-b05, u05-lab-cochlea, u05-b06, u05-b07, u05-b08, u05-lab-forks, u05-b09, u05-case-nerve]
