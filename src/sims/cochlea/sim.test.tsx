@@ -78,3 +78,12 @@ describe('cochlea sim', () => {
     expect(onGoalMet).not.toHaveBeenCalled()
   })
 })
+
+test('when the browser can\'t play sound, the Lab says so and shows the mystery pitch as a number (review I1)', () => {
+  __setAudioContextFactory(() => { throw new Error('no audio') })
+  const { setHz, play } = setup()
+  setHz(6000); play()
+  expect(screen.getByText(t('soundUnavailable', 'en'))).toBeInTheDocument()
+  setHz(200); play()
+  expect(screen.getByText(t('cochleaMysteryNumber', 'en', { hz: '1,200' }))).toBeInTheDocument()
+})

@@ -24,6 +24,7 @@ export function ForksSim({ onGoalMet, goalMet: reached }: SimProps) {
   const [ear, setEar] = useState<Side | null>(null)
   const [kind, setKind] = useState<Kind | null>(null)
   const [feedback, setFeedback] = useState<Feedback>(null)
+  const [audioFailed, setAudioFailed] = useState(false)
   const goalSent = useRef(reached)
   const done = index >= FORK_PATIENTS.length
   const patient = FORK_PATIENTS[index]
@@ -40,7 +41,7 @@ export function ForksSim({ onGoalMet, goalMet: reached }: SimProps) {
 
   const strike = (test: TestId) => {
     if (done) return
-    if (soundOn) playTone(440, 2500, { fade: 'fork' })
+    if (soundOn && !playTone(440, 2500, { fade: 'fork' })) setAudioFailed(true)
     setRun((r) => (r.includes(test) ? r : [...r, test]))
   }
 
@@ -111,6 +112,7 @@ export function ForksSim({ onGoalMet, goalMet: reached }: SimProps) {
       <p className={feedback?.ok ? 'lesion__ok' : 'sim__wrong'} role="status">
         {!feedback ? '' : feedback.ok ? t(feedback.key, lang) : feedback.text}
       </p>
+      {soundOn && audioFailed && <p className="sound__note">{t('soundUnavailable', lang)}</p>}
       <p className="sim__readout">{t('forksNotTheLaw', lang)}</p>
     </div>
   )

@@ -15,10 +15,10 @@ cards:
     body:
       en: >-
         That makes it a gentle test. Many newborns are screened this way while asleep, with no answers needed. Emissions
-        present mean the outer hair cells, and the path into the cochlea, work. Emissions absent point to the middle ear
-        or the cochlea. A nerve problem can leave them present while hearing is still poor.
-      fr: "C'est donc un test très doux. Beaucoup de nouveau-nés sont dépistés ainsi pendant leur sommeil, sans avoir à répondre. Des émissions présentes signifient que les cellules ciliées externes, et le chemin jusqu'à la cochlée, fonctionnent. Des émissions absentes orientent vers l'oreille moyenne ou la cochlée. Un problème du nerf peut les laisser présentes alors que l'audition reste mauvaise."
-      zh: "因此这是一种很温和的检查。许多新生儿在睡着时就用这种方法做筛查，不需要他们作出任何回应。有耳声发射，说明外毛细胞以及通往耳蜗的路径都在工作。没有耳声发射，提示问题在中耳或耳蜗。如果是神经出了问题，耳声发射可能仍然存在，而听力却很差。"
+        present mean the outer hair cells, and the path into the cochlea, work. Emissions absent point to something blocking
+        the way in, or to the cochlea. A nerve problem can leave them present while hearing is still poor.
+      fr: "C'est donc un test très doux. Beaucoup de nouveau-nés sont dépistés ainsi pendant leur sommeil, sans avoir à répondre. Des émissions présentes signifient que les cellules ciliées externes, et le chemin jusqu'à la cochlée, fonctionnent. Des émissions absentes orientent vers un obstacle sur le chemin du son, ou vers la cochlée. Un problème du nerf peut les laisser présentes alors que l'audition reste mauvaise."
+      zh: "因此这是一种很温和的检查。许多新生儿在睡着时就用这种方法做筛查，不需要他们作出任何回应。有耳声发射，说明外毛细胞以及通往耳蜗的路径都在工作。没有耳声发射，提示声音的通路被挡住了，或者问题在耳蜗。如果是神经出了问题，耳声发射可能仍然存在，而听力却很差。"
     verify: true
 questions:
   - id: q1

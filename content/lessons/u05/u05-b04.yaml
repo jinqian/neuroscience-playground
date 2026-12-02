@@ -15,11 +15,11 @@ cards:
   - id: c2
     body:
       en: >-
-        The trick is leverage: a large eardrum pushes on a much smaller footplate, concentrating the force. Two tiny
+        The trick is concentration: a large eardrum pushes on a much smaller footplate, and the bones add a little leverage. Two tiny
         muscles stiffen the chain during loud sounds, damping them a little. The [[eustachian-tube]] links the middle ear
         to the throat and evens out the air pressure, which is why your ears pop on a plane.
-      fr: "L'astuce est un effet de levier : un grand tympan pousse sur une plaque bien plus petite, ce qui concentre la force. Deux minuscules muscles raidissent la chaîne pendant les sons forts et les atténuent un peu. La [[eustachian-tube|trompe d'Eustache]] relie l'oreille moyenne à la gorge et équilibre la pression de l'air : c'est pourquoi vos oreilles se débouchent en avion."
-      zh: "关键在于杠杆作用：面积大的鼓膜推动面积小得多的镫骨底板，把力集中起来。两块微小的肌肉在声音很响时会让这条骨链变紧，稍稍减弱声音。[[eustachian-tube|咽鼓管]]连接中耳和咽喉，平衡气压，这就是坐飞机时耳朵会“砰”一下的原因。"
+      fr: "L'astuce est la concentration : un grand tympan pousse sur une plaque bien plus petite, et les osselets ajoutent un petit effet de levier. Deux minuscules muscles raidissent la chaîne pendant les sons forts et les atténuent un peu. La [[eustachian-tube|trompe d'Eustache]] relie l'oreille moyenne à la gorge et équilibre la pression de l'air : c'est pourquoi vos oreilles se débouchent en avion."
+      zh: "关键在于集中：面积大的鼓膜推动面积小得多的镫骨底板，把力集中起来，听小骨再加上一点杠杆作用。两块微小的肌肉在声音很响时会让这条骨链变紧，稍稍减弱声音。[[eustachian-tube|咽鼓管]]连接中耳和咽喉，平衡气压，这就是坐飞机时耳朵会“砰”一下的原因。"
 questions:
   - id: q1
     kind: tap2d

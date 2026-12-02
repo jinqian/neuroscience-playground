@@ -19,9 +19,9 @@ cards:
       en: >-
         This map of pitch onto place is called [[tonotopy]], and the brain keeps it all the way up to the cortex. Hair
         cells sit along the membrane. The [[inner-hair-cell|inner hair cells]] turn the movement into signals for the
-        [[auditory-nerve]]. Play the two tones: the high one moves the base, the low one the apex.
-      fr: "Cette carte des hauteurs sur des endroits s'appelle la [[tonotopy|tonotopie]], et le cerveau la conserve jusqu'au cortex. Des cellules ciliées sont posées le long de la membrane. Les [[inner-hair-cell|cellules ciliées internes]] transforment le mouvement en signaux pour le [[auditory-nerve|nerf auditif]]. Jouez les deux sons : l'aigu fait bouger la base, le grave l'apex."
-      zh: "这种把音高对应到位置的排列叫[[tonotopy|音调拓扑]]，大脑一直把它保留到皮层。毛细胞沿着基底膜排列。[[inner-hair-cell|内毛细胞]]把振动变成信号，交给[[auditory-nerve|听神经]]。播放这两个音：高音让底部振动，低音让顶端振动。"
+        [[auditory-nerve]]. Play this low tone, then go back to the high one on the first card: the high one moves the base, the low one the apex.
+      fr: "Cette carte des hauteurs sur des endroits s'appelle la [[tonotopy|tonotopie]], et le cerveau la conserve jusqu'au cortex. Des cellules ciliées sont posées le long de la membrane. Les [[inner-hair-cell|cellules ciliées internes]] transforment le mouvement en signaux pour le [[auditory-nerve|nerf auditif]]. Jouez ce son grave, puis revenez à l'aigu de la première carte : l'aigu fait bouger la base, le grave l'apex."
+      zh: "这种把音高对应到位置的排列叫[[tonotopy|音调拓扑]]，大脑一直把它保留到皮层。毛细胞沿着基底膜排列。[[inner-hair-cell|内毛细胞]]把振动变成信号，交给[[auditory-nerve|听神经]]。播放这个低音，再回到第一张卡片听那个高音：高音让底部振动，低音让顶端振动。"
 questions:
   - id: q1
     kind: mc

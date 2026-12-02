@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { useLang } from '../../i18n/LanguageProvider'
 import { t, type UiKey } from '../../i18n/t'
 import type { SimProps } from '../../lab/types'
-import { playTone } from '../../sound/engine'
+import { audioAvailable, playTone } from '../../sound/engine'
 import { useSoundOn } from '../../sound/useSound'
 import {
   AMP_ANSWER, AMP_OPTIONS, checkPlay, checkTap, envelope, hzToSlider, MAX_HZ, MIN_HZ, pickMystery, placeOf, sliderToHz,
@@ -53,6 +53,9 @@ export function CochleaSim({ onGoalMet, goalMet: reached, rand }: SimProps & { r
   const [shown, setShown] = useState<{ hz: number; amplifier: boolean } | null>(null)
   const [asking, setAsking] = useState(false)
   const [feedback, setFeedback] = useState<Feedback>(null)
+  /** True once the browser has refused to play sound: the Lab then works from the picture alone. */
+  const [audioFailed, setAudioFailed] = useState(() => !audioAvailable())
+  const hearing = soundOn && !audioFailed
   const goalSent = useRef(reached)
   const done = task >= TASKS.length
   const current = TASKS[task]
@@ -68,7 +71,7 @@ export function CochleaSim({ onGoalMet, goalMet: reached, rand }: SimProps & { r
   }
 
   const play = () => {
-    if (soundOn) playTone(hz, 1200)
+    if (hearing && !playTone(hz, 1200)) setAudioFailed(true)
     setShown({ hz, amplifier })
     if (current === 'high' || current === 'low') {
       if (checkPlay(current, hz)) advance(current === 'high' ? 'cochleaDoneHigh' : 'cochleaDoneLow')
@@ -101,9 +104,9 @@ export function CochleaSim({ onGoalMet, goalMet: reached, rand }: SimProps & { r
         <div className="lesion__case">
           <span className="bench__eyebrow">{t('cochleaTaskCount', lang, { n: task + 1, total: TASKS.length })}</span>
           <p>{t(TASK_TEXT[current], lang)}</p>
-          {current === 'mystery' && (soundOn ? (
+          {current === 'mystery' && (hearing ? (
             <p className="lesion__side">
-              <button type="button" className="btn btn--secondary" onClick={() => playTone(mystery, 1500)}>
+              <button type="button" className="btn btn--secondary" onClick={() => { if (!playTone(mystery, 1500)) setAudioFailed(true) }}>
                 <span aria-hidden="true">▶</span> {t('cochleaPlayMystery', lang)}
               </button>
             </p>
@@ -112,7 +115,8 @@ export function CochleaSim({ onGoalMet, goalMet: reached, rand }: SimProps & { r
           ))}
         </div>
       )}
-      {!soundOn && <p className="sound__note">{t('cochleaSoundOffNote', lang)}</p>}
+      {!soundOn ? <p className="sound__note">{t('cochleaSoundOffNote', lang)}</p>
+        : audioFailed ? <p className="sound__note" role="status">{t('soundUnavailable', lang)}</p> : null}
 
       <div className="cochlea__stage">
         <svg viewBox={`0 0 ${W} 232`} className="cochlea__svg" role="img" aria-label={t('cochleaPicture', lang)}>

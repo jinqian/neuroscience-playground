@@ -75,8 +75,8 @@ final:
 solved:
   en: >-
     Marc has a [[vestibular-schwannoma]], often called an acoustic neuroma: a slow, non-cancerous growth of the
-    [[schwann-cell|Schwann cells]] wrapping the nerve where it leaves the inner ear. It presses on the
-    [[auditory-nerve]], causing one-sided [[sensorineural-hearing-loss]] and [[tinnitus]], and on the balance nerve
-    beside it. The working cochlea is what pointed past the ear to the nerve.
-  fr: "Marc a un [[vestibular-schwannoma|schwannome vestibulaire]], souvent appelé neurinome de l'acoustique : une masse lente et non cancéreuse des [[schwann-cell|cellules de Schwann]] qui gainent le nerf à sa sortie de l'oreille interne. Elle comprime le [[auditory-nerve|nerf auditif]], d'où une [[sensorineural-hearing-loss|surdité de perception]] d'un seul côté et un [[tinnitus|acouphène]], ainsi que le nerf de l'équilibre voisin. C'est la cochlée qui fonctionnait qui a orienté au-delà de l'oreille, vers le nerf."
-  zh: "马克患的是[[vestibular-schwannoma|前庭神经鞘瘤]]，常被称为听神经瘤：它是包裹神经的[[schwann-cell|施万细胞]]在神经离开内耳处缓慢生长形成的非癌性肿块。它压迫[[auditory-nerve|听神经]]，造成单侧[[sensorineural-hearing-loss|感音神经性听力损失]]和[[tinnitus|耳鸣]]，也压迫旁边管平衡的神经。正是正常工作的耳蜗，让人把目光从耳朵移向了神经。"
+    [[schwann-cell|Schwann cells]] wrapping the balance nerve, right beside the hearing nerve, where both leave the
+    inner ear. It presses on the [[auditory-nerve]], causing one-sided [[sensorineural-hearing-loss]] and
+    [[tinnitus]]. The working cochlea is what pointed past the ear to the nerve.
+  fr: "Marc a un [[vestibular-schwannoma|schwannome vestibulaire]], souvent appelé neurinome de l'acoustique : une masse lente et non cancéreuse des [[schwann-cell|cellules de Schwann]] qui gainent le nerf de l'équilibre, juste à côté du nerf de l'audition, là où tous deux quittent l'oreille interne. Elle comprime le [[auditory-nerve|nerf auditif]], d'où une [[sensorineural-hearing-loss|surdité de perception]] d'un seul côté et un [[tinnitus|acouphène]]. C'est la cochlée qui fonctionnait qui a orienté au-delà de l'oreille, vers le nerf."
+  zh: "马克患的是[[vestibular-schwannoma|前庭神经鞘瘤]]，常被称为听神经瘤：它是包裹平衡神经的[[schwann-cell|施万细胞]]缓慢生长形成的非癌性肿块，位于平衡神经和听神经一起离开内耳的地方，紧挨着听神经。它压迫[[auditory-nerve|听神经]]，造成单侧[[sensorineural-hearing-loss|感音神经性听力损失]]和[[tinnitus|耳鸣]]。正是正常工作的耳蜗，让人把目光从耳朵移向了神经。"
