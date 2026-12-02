@@ -3,6 +3,10 @@ import { ActionPotentialArt } from './actionPotential'
 import { ArteriesArt } from './arteries'
 import { BLEED_REGIONS, BleedsArt } from './bleeds'
 import { EYE_REGIONS, EyeAnatomyArt } from './eyeAnatomy'
+import { EAR_REGIONS, EarAnatomyArt } from './ear'
+import { CochleaStripArt } from './cochleaStrip'
+import { EAR_PATHWAY_REGIONS, EarPathwayArt } from './hearingPathway'
+import { HearingLossArt } from './hearingLoss'
 import { IllusionsArt } from './illusions'
 import { PerceptionRoadArt } from './perceptionRoad'
 import { RetinaLayersArt } from './retinaLayers'
@@ -73,6 +77,10 @@ export const ILLUSTRATIONS: Record<string, FC> = {
   'cone-sensitivity': ConeSensitivityArt,
   edges: EdgesArt,
   'visual-fields': FieldPatternsArt,
+  'ear-anatomy': () => <EarAnatomyArt labels />,
+  'cochlea-strip': CochleaStripArt,
+  'ear-pathway': () => <EarPathwayArt labels />,
+  'hearing-loss': HearingLossArt,
 }
 
 /** Tappable figures by id, with the region ids a learner can tap. */
@@ -90,4 +98,6 @@ export const FIGURES: Record<string, { Component: FC<FigureProps>; regions: stri
   bleeds: { Component: (p) => <BleedsArt onTap={p.onTap} picked={p.picked} />, regions: BLEED_REGIONS },
   'eye-anatomy': { Component: (p) => <EyeAnatomyArt onTap={p.onTap} picked={p.picked} />, regions: EYE_REGIONS },
   'visual-pathway': { Component: (p) => <VisualPathwayArt onTap={p.onTap} picked={p.picked} />, regions: PATHWAY_REGIONS },
+  'ear-anatomy': { Component: (p) => <EarAnatomyArt onTap={p.onTap} picked={p.picked} />, regions: EAR_REGIONS },
+  'ear-pathway': { Component: (p) => <EarPathwayArt onTap={p.onTap} picked={p.picked} sideLabels />, regions: EAR_PATHWAY_REGIONS },
 }
