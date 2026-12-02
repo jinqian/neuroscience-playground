@@ -1,0 +1,64 @@
+id: u05-b02
+type: bite
+title: { en: "From ear to cortex", fr: "De l'oreille au cortex", zh: "从耳朵到皮层" }
+sources: ["Hearing Pathways"]
+cards:
+  - id: c1
+    illustration: ear-pathway
+    body:
+      en: >-
+        Sound travels through the outer and middle ear to the [[cochlea]], which turns it into nerve signals. The
+        [[auditory-nerve]] carries them to nuclei in the brainstem. From there they climb through the
+        [[inferior-colliculus]] and the thalamus's relay, the [[medial-geniculate-nucleus]], to the [[auditory-cortex]] in
+        the temporal lobe.
+      fr: "Le son traverse l'oreille externe et l'oreille moyenne jusqu'à la [[cochlea|cochlée]], qui le transforme en signaux nerveux. Le [[auditory-nerve|nerf auditif]] les porte à des noyaux du tronc cérébral. De là, ils montent par le [[inferior-colliculus|colliculus inférieur]] et le relais du thalamus, le [[medial-geniculate-nucleus|corps géniculé médial]], jusqu'au [[auditory-cortex|cortex auditif]] du lobe temporal."
+      zh: "声音经过外耳和中耳到达[[cochlea|耳蜗]]，耳蜗把它变成神经信号。[[auditory-nerve|听神经]]把信号送到脑干里的核团。信号再从那里经过[[inferior-colliculus|下丘]]和丘脑的中继站[[medial-geniculate-nucleus|内侧膝状体]]，一路上传到颞叶的[[auditory-cortex|听觉皮层]]。"
+  - id: c2
+    explore3d: [inferior-colliculus, mgn, thalamus, brainstem]
+    body:
+      en: >-
+        Unlike vision, the two ears' signals mix almost at once: already in the brainstem, each side gets input from
+        both ears. Comparing them tells you where a sound comes from. It also means damage to one side of the brain
+        above the brainstem rarely deafens one ear.
+      fr: "Contrairement à la vision, les signaux des deux oreilles se mélangent presque tout de suite : dès le tronc cérébral, chaque côté reçoit les deux oreilles. Les comparer indique d'où vient un son. Cela signifie aussi qu'une lésion d'un côté du cerveau, au-dessus du tronc cérébral, rend rarement sourd d'une oreille."
+      zh: "和视觉不同，双耳的信号几乎立刻就混合了：在脑干里，每一侧都已经同时收到来自双耳的输入。比较两边的信号，就能知道声音从哪里来。这也意味着，脑干以上一侧大脑的损伤，很少会让一只耳朵听不见。"
+questions:
+  - id: q1
+    kind: order
+    prompt: { en: "Put the stops in order, from the ear to the cortex.", fr: "Remettez les étapes dans l'ordre, de l'oreille au cortex.", zh: "按顺序排列从耳朵到皮层的各站。" }
+    steps:
+      - { id: s1, text: { en: "Cochlea", fr: "Cochlée", zh: "耳蜗" } }
+      - { id: s2, text: { en: "Auditory nerve", fr: "Nerf auditif", zh: "听神经" } }
+      - { id: s3, text: { en: "Brainstem nuclei", fr: "Noyaux du tronc cérébral", zh: "脑干核团" } }
+      - { id: s4, text: { en: "Medial geniculate nucleus (thalamus)", fr: "Corps géniculé médial (thalamus)", zh: "内侧膝状体（丘脑）" } }
+      - { id: s5, text: { en: "Auditory cortex", fr: "Cortex auditif", zh: "听觉皮层" } }
+    explain: { en: "Inner ear, nerve, brainstem, thalamus, cortex.", fr: "Oreille interne, nerf, tronc cérébral, thalamus, cortex.", zh: "内耳、神经、脑干、丘脑、皮层。" }
+  - id: q2
+    kind: tap2d
+    prompt: { en: "Tap where the signals from the two ears first meet.", fr: "Touchez l'endroit où les signaux des deux oreilles se rejoignent pour la première fois.", zh: "点击双耳信号最先汇合的位置。" }
+    figure: ear-pathway
+    answer: brainstem-nuclei
+    explain: { en: "Already in the brainstem, each side receives both ears.", fr: "Dès le tronc cérébral, chaque côté reçoit les deux oreilles.", zh: "在脑干里，每一侧就已经同时收到双耳的信号。" }
+  - id: q3
+    kind: tfwhy
+    statement: { en: "A small stroke in the left auditory cortex usually makes the right ear deaf.", fr: "Un petit AVC dans le cortex auditif gauche rend en général l'oreille droite sourde.", zh: "左侧听觉皮层的小中风通常会让右耳失聪。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "Each side of the brain gets input from both ears, so the other side still hears that ear.", fr: "Chaque côté du cerveau reçoit les deux oreilles : l'autre côté entend donc encore cette oreille.", zh: "大脑每一侧都接收双耳的输入，所以另一侧仍然能听到那只耳朵。" } }
+      - { id: r2, text: { en: "The auditory cortex doesn't take part in hearing.", fr: "Le cortex auditif ne participe pas à l'audition.", zh: "听觉皮层不参与听觉。" } }
+    answerReason: r1
+    explain: { en: "One-sided deafness points to the ear or its nerve, not the cortex.", fr: "Une surdité d'un seul côté oriente vers l'oreille ou son nerf, pas vers le cortex.", zh: "单侧耳聋提示问题在耳朵或其神经，而不是皮层。" }
+  - id: q4
+    kind: tap3d
+    prompt: { en: "Find the inferior colliculus.", fr: "Trouvez le colliculus inférieur.", zh: "找到下丘。" }
+    structure: inferior-colliculus
+    explain: { en: "Two small bumps on the back of the midbrain, part of the brainstem.", fr: "Deux petites bosses à l'arrière du mésencéphale, qui fait partie du tronc cérébral.", zh: "中脑背面的两个小隆起，属于脑干。" }
+  - id: q5
+    kind: mc
+    prompt: { en: "What does comparing the two ears' signals help you do?", fr: "À quoi sert la comparaison des signaux des deux oreilles ?", zh: "比较双耳的信号有什么用？" }
+    options:
+      - { id: a, text: { en: "Tell where a sound comes from", fr: "Savoir d'où vient un son", zh: "判断声音从哪里来" } }
+      - { id: b, text: { en: "Hear higher pitches", fr: "Entendre des sons plus aigus", zh: "听到更高的音" } }
+      - { id: c, text: { en: "Make sounds louder", fr: "Rendre les sons plus forts", zh: "让声音变得更响" } }
+    answer: a
+    explain: { en: "A sound off to one side reaches that ear a little earlier and a little louder.", fr: "Un son venu d'un côté atteint cette oreille un peu plus tôt et un peu plus fort.", zh: "来自一侧的声音会稍早、稍响地到达那只耳朵。" }

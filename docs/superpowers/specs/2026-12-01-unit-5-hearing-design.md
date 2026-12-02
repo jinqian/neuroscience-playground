@@ -117,7 +117,7 @@ This is the first unit where the app **plays sound**. Hearing a pitch while seei
 
 ## Anti-goals
 
-- **Confusing the Weber test with Weber's law.** They are named after different people. The glossary already has `webers-law` (Unit 4). The test gets its own term, `weber-test`, and the Lab says in one line that this is a different Weber.
+- **Confusing the Weber test with Weber's law.** Both are named after the same man, Ernst Heinrich Weber, but they are different ideas. The glossary already has `webers-law` (Unit 4). The test gets its own term, `weber-test`, and the Lab says in one line that it's the same Weber but a different idea. *(Corrected during the build: the first draft wrongly said they were different people.)*
 - Loud or sudden sound. Nothing plays on its own; loudness is capped.
 - Medical advice, including advice about hearing aids, noise or ringing.
 - A Lab that can't be finished with sound off or unavailable.

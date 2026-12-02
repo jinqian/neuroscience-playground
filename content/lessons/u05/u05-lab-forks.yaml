@@ -7,19 +7,19 @@ intro:
     body:
       en: >-
         A tuning fork reaches the inner ear two ways: through the air of the ear canal, or straight through the skull
-        bone. In the Weber test the fork sits on top of the head and the patient says which ear hears it louder. In the
-        Rinne test it sits on the bone behind one ear, then next to that ear: a healthy ear hears it longer through the
+        bone. In the [[weber-test]] the fork sits on top of the head and the patient says which ear hears it louder. In the
+        [[rinne-test]] it sits on the bone behind one ear, then next to that ear: a healthy ear hears it longer through the
         air.
-      fr: "Un diapason atteint l'oreille interne de deux façons : par l'air du conduit auditif, ou directement par l'os du crâne. Dans le test de Weber, le diapason est posé sur le dessus de la tête et le patient dit quelle oreille l'entend le plus fort. Dans le test de Rinne, il est posé sur l'os derrière une oreille, puis à côté : une oreille saine l'entend plus longtemps par l'air."
-      zh: "音叉的声音可以通过两条途径到达内耳：经由外耳道的空气，或直接经由颅骨。在韦伯试验中，音叉放在头顶，患者说出哪只耳朵听起来更响。在林纳试验中，音叉先放在一只耳朵后面的骨头上，再放到那只耳朵旁边：健康的耳朵通过空气听得更久。"
+      fr: "Un diapason atteint l'oreille interne de deux façons : par l'air du conduit auditif, ou directement par l'os du crâne. Dans le [[weber-test|test de Weber]], le diapason est posé sur le dessus de la tête et le patient dit quelle oreille l'entend le plus fort. Dans le [[rinne-test|test de Rinne]], il est posé sur l'os derrière une oreille, puis à côté : une oreille saine l'entend plus longtemps par l'air."
+      zh: "音叉的声音可以通过两条途径到达内耳：经由外耳道的空气，或直接经由颅骨。在[[weber-test|韦伯试验]]中，音叉放在头顶，患者说出哪只耳朵听起来更响。在[[rinne-test|林纳试验]]中，音叉先放在一只耳朵后面的骨头上，再放到那只耳朵旁边：健康的耳朵通过空气听得更久。"
   - id: c2
     body:
       en: >-
         If sound can't get in (conductive loss), bone wins in that ear, and Weber is louder on the bad side, since the
         room's noise is shut out there. If the cochlea or nerve is failing (sensorineural loss), air still beats bone,
-        and Weber is louder on the good side. This Weber is a different person from the Weber of Unit 4's law.
-      fr: "Si le son n'entre pas (perte de transmission), l'os l'emporte de ce côté, et le Weber est plus fort du mauvais côté, car le bruit de la pièce y est coupé. Si la cochlée ou le nerf flanche (perte de perception), l'air bat toujours l'os, et le Weber est plus fort du bon côté. Ce Weber n'est pas celui de la loi de l'unité 4."
-      zh: "如果声音进不去（传导性损失），这只耳朵骨导胜过气导，韦伯试验在患侧更响，因为那一侧屏蔽了房间里的噪声。如果耳蜗或神经出了问题（感音神经性损失），气导仍然胜过骨导，韦伯试验在健侧更响。这里的韦伯和第4单元那条定律的韦伯不是同一个人。"
+        and Weber is louder on the good side. It is the same Weber as Unit 4's law, but a different idea.
+      fr: "Si le son n'entre pas (perte de transmission), l'os l'emporte de ce côté, et le Weber est plus fort du mauvais côté, car le bruit de la pièce y est coupé. Si la cochlée ou le nerf flanche (perte de perception), l'air bat toujours l'os, et le Weber est plus fort du bon côté. C'est le même Weber que la loi de l'unité 4, mais une autre idée."
+      zh: "如果声音进不去（传导性损失），这只耳朵骨导胜过气导，韦伯试验在患侧更响，因为那一侧屏蔽了房间里的噪声。如果耳蜗或神经出了问题（感音神经性损失），气导仍然胜过骨导，韦伯试验在健侧更响。这里的韦伯和第4单元那条定律是同一个人，但讲的是另一回事。"
 sim: forks
 goal: { en: "Find the ear and the kind of loss for all four patients.", fr: "Trouvez l'oreille et le type de perte pour les quatre patients.", zh: "为四位患者都找出是哪只耳朵、哪一类听力损失。" }
 simplified:

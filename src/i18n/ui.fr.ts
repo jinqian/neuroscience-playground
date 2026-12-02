@@ -373,5 +373,5 @@ export const uiFr: Record<keyof typeof uiEn, string> = {
   forksNotRinneAir: "Cela ne colle pas avec le Rinne à {side} : l'air l'a emporté sur l'os. Seule une oreille avec une perte de transmission entend le diapason plus longtemps par l'os.",
   forksNotRinneBone: "Cela ne colle pas avec le Rinne à {side} : l'os l'a emporté sur l'air, ce qui indique une perte de transmission de ce côté.",
   forksAllSolved: "Les quatre patients sont résolus.",
-  forksNotTheLaw: "Ce test de Weber porte le nom d'un autre Weber que la loi de Weber de l'unité 4.",
+  forksNotTheLaw: "Le même Weber que la loi de l'unité 4, mais une autre idée : ce test cherche quelle oreille entend la vibration le plus fort.",
 }

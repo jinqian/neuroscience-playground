@@ -1,0 +1,59 @@
+id: u05-b06
+type: bite
+title: { en: "The dancing amplifier", fr: "L'amplificateur qui danse", zh: "会跳舞的放大器" }
+sources: ["Cochlear Amplifier", "Outer Hair Cell Motility"]
+cards:
+  - id: c1
+    body:
+      en: >-
+        Most hair cells in the cochlea are [[outer-hair-cell|outer hair cells]], and they send very little to the brain.
+        Their job is different: they change length with each vibration, lengthening and shortening thousands of times a
+        second. This pushes the membrane in time with the sound, a built-in [[cochlear-amplifier]].
+      fr: "La plupart des cellules ciliées de la cochlée sont des [[outer-hair-cell|cellules ciliées externes]], et elles envoient très peu au cerveau. Leur rôle est autre : elles changent de longueur à chaque vibration, s'allongeant et se raccourcissant des milliers de fois par seconde. Elles poussent ainsi la membrane en rythme avec le son : un [[cochlear-amplifier|amplificateur cochléaire]] intégré."
+      zh: "耳蜗里的毛细胞大多是[[outer-hair-cell|外毛细胞]]，它们向大脑发送的信号很少。它们的工作不一样：每次振动时它们都会改变长度，每秒伸缩成千上万次。这样就能随着声音的节奏推动基底膜，形成一个内置的[[cochlear-amplifier|耳蜗放大器]]。"
+  - id: c2
+    body:
+      en: >-
+        The amplifier makes quiet sounds audible and sharpens each pitch's peak, so close pitches stay distinct. Outer
+        hair cells are also the most fragile: loud noise, ageing and some medicines can kill them, and they don't grow
+        back. Losing them is why quiet speech, especially in noise, becomes hard to follow.
+      fr: "L'amplificateur rend audibles les sons faibles et affine le pic de chaque hauteur, si bien que des hauteurs proches restent distinctes. Les cellules ciliées externes sont aussi les plus fragiles : le bruit fort, l'âge et certains médicaments peuvent les tuer, et elles ne repoussent pas. Leur perte explique pourquoi la parole douce, surtout dans le bruit, devient difficile à suivre."
+      zh: "这个放大器让轻微的声音能被听到，并让每个音高的波峰更尖，使相近的音高仍能分清。外毛细胞也是最脆弱的：强噪声、衰老和某些药物都可能杀死它们，而且它们不会再生。失去它们，就是轻声说话（尤其在嘈杂环境中）变得难以听清的原因。"
+questions:
+  - id: q1
+    kind: mc
+    prompt: { en: "What do outer hair cells mainly do?", fr: "Que font surtout les cellules ciliées externes ?", zh: "外毛细胞主要做什么？" }
+    options:
+      - { id: a, text: { en: "Change length to boost and sharpen the vibration", fr: "Changer de longueur pour amplifier et affiner la vibration", zh: "改变长度来放大并锐化振动" } }
+      - { id: b, text: { en: "Send most of the signal to the brain", fr: "Envoyer l'essentiel du signal au cerveau", zh: "把大部分信号送往大脑" } }
+      - { id: c, text: { en: "Balance the air pressure", fr: "Équilibrer la pression de l'air", zh: "平衡气压" } }
+    answer: a
+    explain: { en: "They are the amplifier; inner hair cells are the messengers.", fr: "Elles sont l'amplificateur ; les cellules ciliées internes sont les messagères.", zh: "它们是放大器；内毛细胞才是信使。" }
+  - id: q2
+    kind: tfwhy
+    statement: { en: "Lost outer hair cells grow back after a few weeks of rest.", fr: "Les cellules ciliées externes perdues repoussent après quelques semaines de repos.", zh: "失去的外毛细胞休息几周后会长回来。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "In humans, hair cells don't regrow once they die.", fr: "Chez l'humain, les cellules ciliées ne repoussent pas une fois mortes.", zh: "人类的毛细胞一旦死亡就不会再生。" } }
+      - { id: r2, text: { en: "They are replaced by the eardrum.", fr: "Le tympan les remplace.", zh: "鼓膜会替代它们。" } }
+    answerReason: r1
+    explain: { en: "That is why noise damage adds up over a lifetime.", fr: "C'est pourquoi les dégâts du bruit s'additionnent au fil de la vie.", zh: "所以噪声造成的损伤会在一生中不断累积。" }
+    verify: true
+  - id: q3
+    kind: gap
+    prompt: { en: "Without the amplifier, quiet sounds fade and close pitches ___.", fr: "Sans l'amplificateur, les sons faibles s'effacent et les hauteurs proches se ___.", zh: "没有放大器，轻的声音会消失，相近的音高会___。" }
+    options:
+      - { id: a, text: { en: "blur together", fr: "confondent", zh: "混在一起" } }
+      - { id: b, text: { en: "get louder", fr: "renforcent", zh: "变得更响" } }
+      - { id: c, text: { en: "move to the apex", fr: "déplacent vers l'apex", zh: "移到顶端" } }
+    answer: a
+    explain: { en: "The peaks become low and broad, so they overlap.", fr: "Les pics deviennent bas et larges, et se chevauchent.", zh: "波峰变得又低又宽，就会相互重叠。" }
+  - id: q4
+    kind: mc
+    prompt: { en: "Which of these is NOT a common cause of losing outer hair cells?", fr: "Lequel n'est PAS une cause courante de perte des cellules ciliées externes ?", zh: "下面哪一项不是失去外毛细胞的常见原因？" }
+    options:
+      - { id: a, text: { en: "Wearing glasses", fr: "Porter des lunettes", zh: "戴眼镜" } }
+      - { id: b, text: { en: "Loud noise", fr: "Le bruit fort", zh: "强噪声" } }
+      - { id: c, text: { en: "Ageing", fr: "L'âge", zh: "衰老" } }
+    answer: a
+    explain: { en: "Noise, age and some medicines are the usual culprits.", fr: "Le bruit, l'âge et certains médicaments sont les causes habituelles.", zh: "噪声、衰老和某些药物是常见原因。" }

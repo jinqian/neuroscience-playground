@@ -1,0 +1,55 @@
+id: u05-b03
+type: bite
+title: { en: "The outer ear", fr: "L'oreille externe", zh: "外耳" }
+sources: ["External Ear"]
+cards:
+  - id: c1
+    illustration: ear-anatomy
+    body:
+      en: >-
+        The [[pinna]], the part you can see, gathers sound and funnels it into the [[ear-canal]], which ends at the
+        [[eardrum]]. The canal also boosts the pitches of speech a little. The pinna's folds change a sound slightly
+        depending on whether it comes from above or below, which helps you tell up from down.
+      fr: "Le [[pinna|pavillon]], la partie visible, recueille le son et le canalise dans le [[ear-canal|conduit auditif]], qui se termine au [[eardrum|tympan]]. Le conduit renforce aussi un peu les hauteurs de la parole. Les replis du pavillon modifient légèrement un son selon qu'il vient d'en haut ou d'en bas, ce qui aide à distinguer le haut du bas."
+      zh: "看得见的部分是[[pinna|耳廓]]，它收集声音并把声音导入[[ear-canal|外耳道]]，外耳道的尽头是[[eardrum|鼓膜]]。外耳道还会稍稍增强说话声所在的音高。耳廓的褶皱会根据声音来自上方还是下方而略微改变声音，这帮助你分辨上下。"
+  - id: c2
+    body:
+      en: >-
+        The canal makes earwax, which traps dust and keeps the skin healthy. It normally works its way out by itself.
+        Pushed deep, or built up, it can block the canal and dull hearing: sound can no longer get in. That is one kind
+        of hearing loss, which you will meet again.
+      fr: "Le conduit fabrique du cérumen, qui piège la poussière et protège la peau. Normalement, il sort tout seul. Enfoncé ou accumulé, il peut boucher le conduit et assourdir l'audition : le son n'entre plus. C'est un type de perte auditive que vous retrouverez."
+      zh: "外耳道会分泌耳垢，它能粘住灰尘、保护皮肤，通常会自己慢慢排出。如果被推到深处或积得太多，它会堵住耳道，让听力变钝：声音进不去了。这是一种听力损失，后面还会再讲到。"
+questions:
+  - id: q1
+    kind: tap2d
+    prompt: { en: "Tap the eardrum.", fr: "Touchez le tympan.", zh: "点击鼓膜。" }
+    figure: ear-anatomy
+    answer: eardrum
+    explain: { en: "The eardrum closes the end of the ear canal.", fr: "Le tympan ferme le bout du conduit auditif.", zh: "鼓膜封住外耳道的末端。" }
+  - id: q2
+    kind: mc
+    prompt: { en: "What do the pinna's folds help with?", fr: "À quoi servent les replis du pavillon ?", zh: "耳廓的褶皱有什么作用？" }
+    options:
+      - { id: a, text: { en: "Telling whether a sound comes from above or below", fr: "Savoir si un son vient d'en haut ou d'en bas", zh: "判断声音来自上方还是下方" } }
+      - { id: b, text: { en: "Turning sound into nerve signals", fr: "Transformer le son en signaux nerveux", zh: "把声音变成神经信号" } }
+      - { id: c, text: { en: "Protecting against loud noise", fr: "Protéger contre les bruits forts", zh: "防护强噪声" } }
+    answer: a
+    explain: { en: "The folds colour a sound differently depending on its height.", fr: "Les replis colorent un son différemment selon sa hauteur dans l'espace.", zh: "褶皱会根据声音所在的高度，给声音带来不同的音色变化。" }
+  - id: q3
+    kind: tfwhy
+    statement: { en: "Built-up earwax can dull hearing.", fr: "Un bouchon de cérumen peut assourdir l'audition.", zh: "堆积的耳垢会让听力变钝。" }
+    isTrue: true
+    reasons:
+      - { id: r1, text: { en: "It can block the canal, so less sound reaches the eardrum.", fr: "Il peut boucher le conduit, si bien que moins de son atteint le tympan.", zh: "它会堵住耳道，到达鼓膜的声音就少了。" } }
+      - { id: r2, text: { en: "It damages the hair cells of the cochlea.", fr: "Il abîme les cellules ciliées de la cochlée.", zh: "它会损伤耳蜗的毛细胞。" } }
+    answerReason: r1
+    explain: { en: "A blocked canal stops sound getting in; the inner ear is fine.", fr: "Un conduit bouché empêche le son d'entrer ; l'oreille interne va bien.", zh: "耳道堵了，声音进不去；内耳本身没事。" }
+  - id: q4
+    kind: match
+    prompt: { en: "Match each part to its job.", fr: "Associez chaque partie à son rôle.", zh: "把每个部位和它的作用配对。" }
+    pairs:
+      - { id: p1, left: { en: "Pinna", fr: "Pavillon", zh: "耳廓" }, right: { en: "Gathers sound", fr: "Recueille le son", zh: "收集声音" } }
+      - { id: p2, left: { en: "Ear canal", fr: "Conduit auditif", zh: "外耳道" }, right: { en: "Leads sound inwards", fr: "Mène le son vers l'intérieur", zh: "把声音向内传" } }
+      - { id: p3, left: { en: "Eardrum", fr: "Tympan", zh: "鼓膜" }, right: { en: "Vibrates with the sound", fr: "Vibre avec le son", zh: "随声音振动" } }
+    explain: { en: "Gather, lead in, vibrate.", fr: "Recueillir, conduire, vibrer.", zh: "收集、导入、振动。" }

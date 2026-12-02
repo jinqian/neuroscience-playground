@@ -1,0 +1,60 @@
+id: u05-b05
+type: bite
+title: { en: "Pitch has a place", fr: "Chaque hauteur a sa place", zh: "音高有位置" }
+sources: ["Inner Ear"]
+cards:
+  - id: c1
+    illustration: cochlea-strip
+    body:
+      en: >-
+        The [[cochlea]] is a fluid-filled tube coiled like a snail. Along it runs the [[basilar-membrane]]: narrow and
+        stiff at the base, near the middle ear, wide and floppy at the far end, the apex. Each pitch makes it vibrate
+        most at one place: high pitches near the base, low pitches near the apex.
+      fr: "La [[cochlea|cochlée]] est un tube rempli de liquide, enroulé comme un escargot. Tout du long court la [[basilar-membrane|membrane basilaire]] : étroite et rigide à la base, près de l'oreille moyenne, large et souple à l'autre bout, l'apex. Chaque hauteur la fait vibrer surtout à un endroit : les aigus près de la base, les graves près de l'apex."
+      zh: "[[cochlea|耳蜗]]是一根像蜗牛壳一样盘绕、充满液体的管子。沿着它延伸的是[[basilar-membrane|基底膜]]：靠近中耳的底部又窄又硬，远端的顶端又宽又软。每个音高都在某一个位置让它振动得最强：高音在底部附近，低音在顶端附近。"
+    sound: tone-high
+  - id: c2
+    sound: tone-low
+    body:
+      en: >-
+        This map of pitch onto place is called [[tonotopy]], and the brain keeps it all the way up to the cortex. Hair
+        cells sit along the membrane. The [[inner-hair-cell|inner hair cells]] turn the movement into signals for the
+        [[auditory-nerve]]. Play the two tones: the high one moves the base, the low one the apex.
+      fr: "Cette carte des hauteurs sur des endroits s'appelle la [[tonotopy|tonotopie]], et le cerveau la conserve jusqu'au cortex. Des cellules ciliées sont posées le long de la membrane. Les [[inner-hair-cell|cellules ciliées internes]] transforment le mouvement en signaux pour le [[auditory-nerve|nerf auditif]]. Jouez les deux sons : l'aigu fait bouger la base, le grave l'apex."
+      zh: "这种把音高对应到位置的排列叫[[tonotopy|音调拓扑]]，大脑一直把它保留到皮层。毛细胞沿着基底膜排列。[[inner-hair-cell|内毛细胞]]把振动变成信号，交给[[auditory-nerve|听神经]]。播放这两个音：高音让底部振动，低音让顶端振动。"
+questions:
+  - id: q1
+    kind: mc
+    prompt: { en: "Where along the cochlea does a high whistle peak?", fr: "Où, le long de la cochlée, culmine un sifflement aigu ?", zh: "尖锐的口哨声在耳蜗的哪个位置形成波峰？" }
+    options:
+      - { id: a, text: { en: "Near the base, where the membrane is narrow and stiff", fr: "Près de la base, où la membrane est étroite et rigide", zh: "靠近底部，膜又窄又硬的地方" } }
+      - { id: b, text: { en: "Near the apex, where it is wide and floppy", fr: "Près de l'apex, où elle est large et souple", zh: "靠近顶端，膜又宽又软的地方" } }
+      - { id: c, text: { en: "In the middle ear", fr: "Dans l'oreille moyenne", zh: "在中耳" } }
+    answer: a
+    explain: { en: "Stiff and narrow responds to fast vibrations.", fr: "Ce qui est rigide et étroit répond aux vibrations rapides.", zh: "又硬又窄的部分对快速振动有反应。" }
+  - id: q2
+    kind: gap
+    prompt: { en: "The orderly map of pitch onto place is called ___.", fr: "La carte ordonnée des hauteurs sur des endroits s'appelle la ___.", zh: "把音高有序地对应到位置，叫作___。" }
+    options:
+      - { id: a, text: { en: "tonotopy", fr: "tonotopie", zh: "音调拓扑" } }
+      - { id: b, text: { en: "prosody", fr: "prosodie", zh: "韵律" } }
+      - { id: c, text: { en: "tinnitus", fr: "acouphène", zh: "耳鸣" } }
+    answer: a
+    explain: { en: "Tono-, tone; -topy, place.", fr: "Tono-, ton ; -topie, lieu.", zh: "“音调”加“位置”。" }
+  - id: q3
+    kind: tfwhy
+    statement: { en: "The brain keeps the cochlea's pitch map all the way to the auditory cortex.", fr: "Le cerveau conserve la carte des hauteurs de la cochlée jusqu'au cortex auditif.", zh: "大脑把耳蜗的音高图一直保留到听觉皮层。" }
+    isTrue: true
+    reasons:
+      - { id: r1, text: { en: "Neighbouring pitches stay neighbours at each relay, like the body map in the motor strip.", fr: "Les hauteurs voisines restent voisines à chaque relais, comme la carte du corps dans la bande motrice.", zh: "相邻的音高在每个中继站都保持相邻，就像运动区里的身体地图。" } }
+      - { id: r2, text: { en: "The cortex re-sorts pitches alphabetically.", fr: "Le cortex retrie les hauteurs par ordre alphabétique.", zh: "皮层会按字母顺序重新排列音高。" } }
+    answerReason: r1
+    explain: { en: "Maps are a recurring way the brain lays out information.", fr: "Les cartes sont une façon récurrente dont le cerveau range l'information.", zh: "“地图”是大脑反复使用的一种信息排列方式。" }
+  - id: q4
+    kind: match
+    prompt: { en: "Match each part of the cochlea to what it is like or does.", fr: "Associez chaque partie de la cochlée à ce qui la caractérise.", zh: "把耳蜗的每个部分和它的特点或作用配对。" }
+    pairs:
+      - { id: p1, left: { en: "Base", fr: "Base", zh: "底部" }, right: { en: "Narrow, stiff, high pitches", fr: "Étroite, rigide, aigus", zh: "窄、硬、高音" } }
+      - { id: p2, left: { en: "Apex", fr: "Apex", zh: "顶端" }, right: { en: "Wide, floppy, low pitches", fr: "Large, souple, graves", zh: "宽、软、低音" } }
+      - { id: p3, left: { en: "Inner hair cells", fr: "Cellules ciliées internes", zh: "内毛细胞" }, right: { en: "Send the signal to the nerve", fr: "Envoient le signal au nerf", zh: "把信号传给神经" } }
+    explain: { en: "Stiffness sets the place; inner hair cells report it.", fr: "La rigidité fixe l'endroit ; les cellules ciliées internes le transmettent.", zh: "硬度决定位置；内毛细胞负责报告。" }

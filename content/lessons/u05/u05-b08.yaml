@@ -1,0 +1,69 @@
+id: u05-b08
+type: bite
+title: { en: "Two kinds of loss", fr: "Deux types de perte", zh: "两类听力损失" }
+sources: ["Hearing Loss", "Clinical Vignette: One Man's Story of Hearing"]
+cards:
+  - id: c1
+    illustration: hearing-loss
+    body:
+      en: >-
+        In [[conductive-hearing-loss]], sound can't get in: wax, fluid behind the eardrum, a torn eardrum or a stiff
+        stirrup. The inner ear is fine, so sound sent straight through the skull bone is still heard. In
+        [[sensorineural-hearing-loss]], the cochlea or the nerve fails: noise, age, some medicines, or a growth on the
+        nerve.
+      fr: "Dans la [[conductive-hearing-loss|surdité de transmission]], le son n'entre pas : cérumen, liquide derrière le tympan, tympan percé ou étrier rigide. L'oreille interne va bien, donc un son envoyé directement par l'os du crâne est encore entendu. Dans la [[sensorineural-hearing-loss|surdité de perception]], c'est la cochlée ou le nerf qui flanche : bruit, âge, certains médicaments, ou une tumeur sur le nerf."
+      zh: "在[[conductive-hearing-loss|传导性听力损失]]中，声音进不去：耳垢、鼓膜后积液、鼓膜穿孔或镫骨僵硬。内耳本身没问题，所以直接经颅骨传入的声音仍然能被听到。在[[sensorineural-hearing-loss|感音神经性听力损失]]中，出问题的是耳蜗或神经：噪声、衰老、某些药物，或神经上长了肿物。"
+  - id: c2
+    body:
+      en: >-
+        Age-related loss, [[presbycusis]], usually starts with high pitches, since the base of the cochlea takes the most
+        wear. Consonants like s, f and th fade first, so speech sounds mumbled. Hearing aids make sound louder. When the
+        cochlea is badly damaged, a [[cochlear-implant]] can skip it and stimulate the nerve directly.
+      fr: "La perte liée à l'âge, la [[presbycusis|presbyacousie]], commence en général par les aigus, car la base de la cochlée s'use le plus. Les consonnes comme s, f et ch s'effacent d'abord, et la parole semble marmonnée. Les appareils auditifs rendent le son plus fort. Quand la cochlée est très abîmée, un [[cochlear-implant|implant cochléaire]] peut la contourner et stimuler directement le nerf."
+      zh: "与年龄相关的听力损失叫[[presbycusis|老年性听力损失]]，通常从高音开始，因为耳蜗底部磨损得最多。像 s、f、th 这样的辅音最先听不清，所以别人的话听起来含糊不清。助听器能把声音放大。当耳蜗损伤严重时，[[cochlear-implant|人工耳蜗]]可以绕过耳蜗，直接刺激神经。"
+    verify: true
+questions:
+  - id: q1
+    kind: match
+    prompt: { en: "Match each cause to what goes wrong.", fr: "Associez chaque cause à ce qui se dérègle.", zh: "把每个原因和出问题的环节配对。" }
+    pairs:
+      - { id: p1, left: { en: "Earwax blocking the canal", fr: "Bouchon de cérumen", zh: "耳垢堵住耳道" }, right: { en: "Sound can't get in (conductive)", fr: "Le son n'entre pas (transmission)", zh: "声音进不去（传导性）" } }
+      - { id: p2, left: { en: "Years of loud noise", fr: "Des années de bruit fort", zh: "多年的强噪声" }, right: { en: "Hair cells die (sensorineural)", fr: "Les cellules ciliées meurent (perception)", zh: "毛细胞死亡（感音神经性）" } }
+      - { id: p3, left: { en: "A growth on the auditory nerve", fr: "Une tumeur sur le nerf auditif", zh: "听神经上长了肿物" }, right: { en: "Signals can't reach the brain (sensorineural)", fr: "Les signaux n'atteignent plus le cerveau (perception)", zh: "信号到不了大脑（感音神经性）" } }
+    explain: { en: "Blocked path vs damaged cochlea or nerve.", fr: "Chemin bloqué contre cochlée ou nerf abîmé.", zh: "通路被挡住，还是耳蜗或神经受损。" }
+  - id: q2
+    kind: mc
+    prompt: { en: "Why does age-related loss usually hit high pitches first?", fr: "Pourquoi la perte liée à l'âge touche-t-elle d'abord les aigus ?", zh: "为什么与年龄相关的听力损失通常先影响高音？" }
+    options:
+      - { id: a, text: { en: "The base of the cochlea, where high pitches peak, takes the most wear", fr: "La base de la cochlée, où culminent les aigus, s'use le plus", zh: "耳蜗底部（高音形成波峰的地方）磨损最多" } }
+      - { id: b, text: { en: "The eardrum gets thicker", fr: "Le tympan s'épaissit", zh: "鼓膜变厚了" } }
+      - { id: c, text: { en: "The brain stops listening to high pitches", fr: "Le cerveau cesse d'écouter les aigus", zh: "大脑不再接收高音" } }
+    answer: a
+    explain: { en: "Every sound passes the base on its way along the cochlea.", fr: "Chaque son passe par la base en parcourant la cochlée.", zh: "每个声音沿着耳蜗传播时都要经过底部。" }
+  - id: q3
+    kind: tfwhy
+    statement: { en: "In conductive loss, sound sent through the skull bone is still heard well.", fr: "Dans la surdité de transmission, un son envoyé par l'os du crâne est encore bien entendu.", zh: "传导性听力损失时，经颅骨传入的声音仍然能听得很清楚。" }
+    isTrue: true
+    reasons:
+      - { id: r1, text: { en: "The bone route skips the blocked outer and middle ear, and the cochlea works.", fr: "La voie osseuse contourne l'oreille externe et moyenne bloquées, et la cochlée fonctionne.", zh: "骨传导绕过了被挡住的外耳和中耳，而耳蜗是正常的。" } }
+      - { id: r2, text: { en: "Bone makes every sound louder than air does.", fr: "L'os rend chaque son plus fort que l'air.", zh: "骨头总是比空气让声音更响。" } }
+    answerReason: r1
+    explain: { en: "This is the idea behind the tuning-fork tests.", fr: "C'est l'idée derrière les tests au diapason.", zh: "这正是音叉试验背后的原理。" }
+  - id: q4
+    kind: mc
+    prompt: { en: "What does a cochlear implant do?", fr: "Que fait un implant cochléaire ?", zh: "人工耳蜗是做什么的？" }
+    options:
+      - { id: a, text: { en: "Stimulates the auditory nerve directly, skipping damaged hair cells", fr: "Stimule directement le nerf auditif, en contournant les cellules ciliées abîmées", zh: "绕过受损的毛细胞，直接刺激听神经" } }
+      - { id: b, text: { en: "Replaces the eardrum", fr: "Remplace le tympan", zh: "替代鼓膜" } }
+      - { id: c, text: { en: "Makes sounds louder in the ear canal", fr: "Rend les sons plus forts dans le conduit", zh: "在耳道里把声音放大" } }
+    answer: a
+    explain: { en: "Making sound louder is what a hearing aid does.", fr: "Rendre le son plus fort, c'est le rôle d'un appareil auditif.", zh: "把声音放大是助听器的作用。" }
+  - id: q5
+    kind: gap
+    prompt: { en: "Age-related hearing loss is called ___.", fr: "La perte auditive liée à l'âge s'appelle la ___.", zh: "与年龄相关的听力损失叫作___。" }
+    options:
+      - { id: a, text: { en: "presbycusis", fr: "presbyacousie", zh: "老年性听力损失" } }
+      - { id: b, text: { en: "tonotopy", fr: "tonotopie", zh: "音调拓扑" } }
+      - { id: c, text: { en: "prosody", fr: "prosodie", zh: "韵律" } }
+    answer: a
+    explain: { en: "Presby-, old; -cusis, hearing.", fr: "Presby-, vieux ; -acousie, audition.", zh: "“老年”加“听觉”。" }

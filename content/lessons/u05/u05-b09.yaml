@@ -1,0 +1,69 @@
+id: u05-b09
+type: bite
+title: { en: "Hearing with the brain", fr: "Entendre avec le cerveau", zh: "用大脑去听" }
+sources: ["Expectation", "Prosody", "Communication", "Wrap-up"]
+cards:
+  - id: c1
+    sound: rising-illusion
+    body:
+      en: >-
+        The brain doesn't just receive sound; it predicts it. In a noisy café you hear whole sentences even when words
+        are masked, because the brain fills the gaps from context. Expectation can also fool you. Play the tone below: it
+        seems to rise forever, yet it never gets higher. It is a [[shepard-tone]].
+      fr: "Le cerveau ne se contente pas de recevoir le son : il le prédit. Dans un café bruyant, vous entendez des phrases entières même quand des mots sont couverts, car le cerveau comble les trous grâce au contexte. L'attente peut aussi vous tromper. Jouez le son ci-dessous : il semble monter sans fin, et pourtant il ne devient jamais plus aigu. C'est une [[shepard-tone|gamme de Shepard]]."
+      zh: "大脑不只是接收声音，它还会预测声音。在嘈杂的咖啡馆里，即使有些词被盖住，你仍能听到完整的句子，因为大脑会根据上下文补上空缺。预期也会骗你。播放下面这个音：它听起来一直在上升，却从来没有变得更高。这就是[[shepard-tone|谢泼德音调]]。"
+  - id: c2
+    sound: glide-question
+    body:
+      en: >-
+        Speech carries more than words. Its melody, [[prosody]], tells a question from a statement and joy from anger.
+        Hum "you're coming" with a rising pitch and it asks; with a falling pitch it states. Play the hummed question; the statement follows.
+        Damage to the right hemisphere can flatten prosody even when the words are fine.
+      fr: "La parole porte plus que des mots. Sa mélodie, la [[prosody|prosodie]], distingue une question d'une affirmation, la joie de la colère. Fredonnez « tu viens » en montant et c'est une question ; en descendant, c'est une affirmation. Jouez la question fredonnée ; l'affirmation suit. Une lésion de l'hémisphère droit peut aplatir la prosodie même quand les mots sont intacts."
+      zh: "话语承载的不只是词语。它的旋律，即[[prosody|韵律]]，能区分疑问和陈述、喜悦和愤怒。用上扬的语调哼“你来了”，就是在问；用下降的语调，就是在陈述。先播放哼出的疑问，陈述在下一张卡片。右半球受损时，即使词语没问题，韵律也可能变得平淡。"
+    verify: true
+  - id: c3
+    sound: glide-statement
+    body:
+      en: >-
+        This is the statement: the pitch falls at the end. Hearing, like seeing in Unit 4, is the brain's best account of
+        the world, built from an ear that maps pitch to place and a brain that knows what to expect.
+      fr: "Voici l'affirmation : la hauteur descend à la fin. L'audition, comme la vision dans l'unité 4, est le meilleur récit du monde que fait le cerveau, construit à partir d'une oreille qui range les hauteurs par endroit et d'un cerveau qui sait à quoi s'attendre."
+      zh: "这是陈述：句末音调下降。和第4单元讲的视觉一样，听觉也是大脑对世界的最佳解读：它由一只把音高按位置排列的耳朵，和一个知道该期待什么的大脑共同构建。"
+questions:
+  - id: q1
+    kind: mc
+    prompt: { en: "In a noisy café, why can you still follow a friend whose words are partly masked?", fr: "Dans un café bruyant, pourquoi pouvez-vous suivre un ami dont les mots sont en partie couverts ?", zh: "在嘈杂的咖啡馆里，朋友的话有一部分被盖住，你为什么还能听懂？" }
+    options:
+      - { id: a, text: { en: "The brain fills the gaps from context and expectation", fr: "Le cerveau comble les trous grâce au contexte et à l'attente", zh: "大脑根据上下文和预期补上空缺" } }
+      - { id: b, text: { en: "The ear filters out all the noise", fr: "L'oreille filtre tout le bruit", zh: "耳朵滤掉了所有噪声" } }
+      - { id: c, text: { en: "Noise makes speech louder", fr: "Le bruit rend la parole plus forte", zh: "噪声让话语变得更响" } }
+    answer: a
+    explain: { en: "Hearing, like seeing, is partly a prediction.", fr: "L'audition, comme la vision, est en partie une prédiction.", zh: "听觉和视觉一样，部分是一种预测。" }
+  - id: q2
+    kind: gap
+    prompt: { en: "The melody of speech, which tells a question from a statement, is called ___.", fr: "La mélodie de la parole, qui distingue une question d'une affirmation, s'appelle la ___.", zh: "区分疑问和陈述的话语旋律叫作___。" }
+    options:
+      - { id: a, text: { en: "prosody", fr: "prosodie", zh: "韵律" } }
+      - { id: b, text: { en: "tonotopy", fr: "tonotopie", zh: "音调拓扑" } }
+      - { id: c, text: { en: "tinnitus", fr: "acouphène", zh: "耳鸣" } }
+    answer: a
+    explain: { en: "Prosody carries questions and feelings.", fr: "La prosodie porte les questions et les émotions.", zh: "韵律承载着疑问和情感。" }
+  - id: q3
+    kind: tfwhy
+    statement: { en: "The endlessly rising tone really keeps getting higher.", fr: "Le son qui monte sans fin devient vraiment de plus en plus aigu.", zh: "那个无限上升的音真的一直在变高。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "Its top notes fade out as new low ones fade in, so it loops while seeming to climb.", fr: "Ses notes aiguës s'effacent pendant que de nouvelles graves apparaissent : il tourne en boucle tout en semblant monter.", zh: "它的高音逐渐消失，同时新的低音逐渐出现，所以它在循环，却听起来一直在上升。" } }
+      - { id: r2, text: { en: "It rises past the highest pitch we can hear.", fr: "Il monte au-delà du son le plus aigu que nous entendons.", zh: "它升到了我们能听到的最高音之上。" } }
+    answerReason: r1
+    explain: { en: "The brain follows each rising step and expects it to continue.", fr: "Le cerveau suit chaque marche montante et s'attend à ce qu'elle continue.", zh: "大脑跟着每一级上升，并预期它会继续上升。" }
+  - id: q4
+    kind: mc
+    prompt: { en: "Which part of the voice changes when \"you're coming\" turns from a statement into a question?", fr: "Quelle partie de la voix change quand « tu viens » passe d'une affirmation à une question ?", zh: "当“你来了”从陈述变成疑问时，声音的哪一部分改变了？" }
+    options:
+      - { id: a, text: { en: "The pitch at the end rises", fr: "La hauteur monte à la fin", zh: "句末的音调上扬" } }
+      - { id: b, text: { en: "The words change", fr: "Les mots changent", zh: "词语变了" } }
+      - { id: c, text: { en: "It gets quieter", fr: "La voix devient plus douce", zh: "声音变轻了" } }
+    answer: a
+    explain: { en: "Same words, different melody.", fr: "Mêmes mots, autre mélodie.", zh: "同样的词语，不同的旋律。" }

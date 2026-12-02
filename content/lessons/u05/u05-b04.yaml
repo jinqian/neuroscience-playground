@@ -1,0 +1,66 @@
+id: u05-b04
+type: bite
+title: { en: "The middle ear", fr: "L'oreille moyenne", zh: "中耳" }
+sources: ["Middle Ear"]
+cards:
+  - id: c1
+    illustration: ear-anatomy
+    body:
+      en: >-
+        Behind the eardrum is a small air-filled space with three tiny bones, the [[ossicles]]: hammer, anvil and
+        stirrup. They pass the eardrum's vibration to the oval window of the fluid-filled [[cochlea]]. Without them,
+        most sound would bounce off the fluid, as your voice does off the surface of a swimming pool.
+      fr: "Derrière le tympan se trouve une petite cavité remplie d'air, avec trois minuscules os, les [[ossicles|osselets]] : le marteau, l'enclume et l'étrier. Ils transmettent la vibration du tympan à la fenêtre ovale de la [[cochlea|cochlée]], remplie de liquide. Sans eux, la plupart du son rebondirait sur le liquide, comme votre voix sur la surface d'une piscine."
+      zh: "鼓膜后面是一个充满空气的小腔，里面有三块小骨头，即[[ossicles|听小骨]]：锤骨、砧骨和镫骨。它们把鼓膜的振动传到充满液体的[[cochlea|耳蜗]]的卵圆窗。没有它们，大部分声音都会被液体弹回去，就像你在泳池边说话，声音很难传进水里。"
+  - id: c2
+    body:
+      en: >-
+        The trick is leverage: a large eardrum pushes on a much smaller footplate, concentrating the force. Two tiny
+        muscles stiffen the chain during loud sounds, damping them a little. The [[eustachian-tube]] links the middle ear
+        to the throat and evens out the air pressure, which is why your ears pop on a plane.
+      fr: "L'astuce est un effet de levier : un grand tympan pousse sur une plaque bien plus petite, ce qui concentre la force. Deux minuscules muscles raidissent la chaîne pendant les sons forts et les atténuent un peu. La [[eustachian-tube|trompe d'Eustache]] relie l'oreille moyenne à la gorge et équilibre la pression de l'air : c'est pourquoi vos oreilles se débouchent en avion."
+      zh: "关键在于杠杆作用：面积大的鼓膜推动面积小得多的镫骨底板，把力集中起来。两块微小的肌肉在声音很响时会让这条骨链变紧，稍稍减弱声音。[[eustachian-tube|咽鼓管]]连接中耳和咽喉，平衡气压，这就是坐飞机时耳朵会“砰”一下的原因。"
+questions:
+  - id: q1
+    kind: tap2d
+    prompt: { en: "Tap the three little bones.", fr: "Touchez les trois petits os.", zh: "点击那三块小骨头。" }
+    figure: ear-anatomy
+    answer: ossicles
+    explain: { en: "The ossicles bridge the air-filled middle ear from eardrum to cochlea.", fr: "Les osselets franchissent l'oreille moyenne remplie d'air, du tympan à la cochlée.", zh: "听小骨横跨充满空气的中耳，从鼓膜连到耳蜗。" }
+  - id: q2
+    kind: mc
+    prompt: { en: "Why does the ear need the ossicles at all?", fr: "Pourquoi l'oreille a-t-elle besoin des osselets ?", zh: "耳朵为什么需要听小骨？" }
+    options:
+      - { id: a, text: { en: "Without them most sound would bounce off the fluid of the inner ear", fr: "Sans eux, la plupart du son rebondirait sur le liquide de l'oreille interne", zh: "没有它们，大部分声音会被内耳的液体弹回" } }
+      - { id: b, text: { en: "They turn sound into nerve signals", fr: "Ils transforment le son en signaux nerveux", zh: "它们把声音变成神经信号" } }
+      - { id: c, text: { en: "They tell high pitches from low ones", fr: "Ils distinguent les sons aigus des graves", zh: "它们区分高音和低音" } }
+    answer: a
+    explain: { en: "They match the light push of air to the heavier fluid.", fr: "Ils adaptent la faible poussée de l'air au liquide, plus lourd.", zh: "它们把空气的轻推力转换成足以推动较重液体的力。" }
+  - id: q3
+    kind: order
+    prompt: { en: "Order the path of a vibration.", fr: "Ordonnez le trajet d'une vibration.", zh: "排列振动的传递路径。" }
+    steps:
+      - { id: s1, text: { en: "Eardrum", fr: "Tympan", zh: "鼓膜" } }
+      - { id: s2, text: { en: "Hammer", fr: "Marteau", zh: "锤骨" } }
+      - { id: s3, text: { en: "Anvil", fr: "Enclume", zh: "砧骨" } }
+      - { id: s4, text: { en: "Stirrup", fr: "Étrier", zh: "镫骨" } }
+      - { id: s5, text: { en: "Oval window of the cochlea", fr: "Fenêtre ovale de la cochlée", zh: "耳蜗的卵圆窗" } }
+    explain: { en: "Hammer, anvil, stirrup, then into the fluid.", fr: "Marteau, enclume, étrier, puis dans le liquide.", zh: "锤骨、砧骨、镫骨，然后进入液体。" }
+  - id: q4
+    kind: gap
+    prompt: { en: "Your ears pop on a plane because the ___ evens out the air pressure.", fr: "Vos oreilles se débouchent en avion parce que la ___ équilibre la pression de l'air.", zh: "坐飞机时耳朵会“砰”一下，是因为___在平衡气压。" }
+    options:
+      - { id: a, text: { en: "Eustachian tube", fr: "trompe d'Eustache", zh: "咽鼓管" } }
+      - { id: b, text: { en: "ear canal", fr: "conduit auditif", zh: "外耳道" } }
+      - { id: c, text: { en: "cochlea", fr: "cochlée", zh: "耳蜗" } }
+    answer: a
+    explain: { en: "It links the middle ear to the throat.", fr: "Elle relie l'oreille moyenne à la gorge.", zh: "它连接中耳和咽喉。" }
+  - id: q5
+    kind: tfwhy
+    statement: { en: "Fluid trapped behind the eardrum, say after a cold, can dull hearing.", fr: "Du liquide coincé derrière le tympan, après un rhume par exemple, peut assourdir l'audition.", zh: "鼓膜后面积了液体（比如感冒后），会让听力变钝。" }
+    isTrue: true
+    reasons:
+      - { id: r1, text: { en: "The eardrum and ossicles can't move freely, so less sound gets through.", fr: "Le tympan et les osselets ne bougent plus librement, et moins de son passe.", zh: "鼓膜和听小骨无法自由振动，传进去的声音就少了。" } }
+      - { id: r2, text: { en: "The fluid damages the auditory nerve.", fr: "Le liquide abîme le nerf auditif.", zh: "液体会损伤听神经。" } }
+    answerReason: r1
+    explain: { en: "This is a conductive problem: the sound path is blocked.", fr: "C'est un problème de transmission : le chemin du son est bloqué.", zh: "这是传导性的问题：声音的通路被挡住了。" }

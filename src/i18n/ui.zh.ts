@@ -373,5 +373,5 @@ export const uiZh: Record<keyof typeof uiEn, string> = {
   forksNotRinneAir: "这和{side}耳的林纳试验不符：那里气导胜过骨导。只有传导性损失的耳朵才会通过骨头听得更久。",
   forksNotRinneBone: "这和{side}耳的林纳试验不符：那里骨导胜过气导，说明这只耳朵是传导性损失。",
   forksAllSolved: "四位患者都判断出来了。",
-  forksNotTheLaw: "这个韦伯试验的“韦伯”和第4单元韦伯定律的“韦伯”不是同一个人。",
+  forksNotTheLaw: "和第4单元的韦伯定律是同一位韦伯，但讲的是另一回事：这个试验看的是哪只耳朵听到的振动更响。",
 }

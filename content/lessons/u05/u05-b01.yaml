@@ -1,0 +1,58 @@
+id: u05-b01
+type: bite
+title: { en: "Living with less sound", fr: "Vivre avec moins de son", zh: "当声音变少" }
+sources: ["Introduction", "Experiences of Hearing Loss"]
+cards:
+  - id: c1
+    body:
+      en: >-
+        Hearing keeps us in touch with people. It carries speech, the tone of a voice, a warning shout, music. Losing it
+        is common: by older age, many people have some loss. It often creeps in slowly, so people notice it first in noisy
+        rooms, where conversation becomes hard work.
+      fr: "L'audition nous garde en lien avec les autres. Elle porte la parole, le ton d'une voix, un cri d'alerte, la musique. La perdre est fréquent : avec l'âge, beaucoup de gens perdent un peu d'audition. Elle s'installe souvent lentement, si bien qu'on la remarque d'abord dans les endroits bruyants, où suivre une conversation devient un effort."
+      zh: "听觉让我们和他人保持联系。它承载着话语、语气、一声警告的呼喊和音乐。听力下降很常见：上了年纪后，许多人都会有一定程度的听力损失。它常常悄悄发生，所以人们往往先在嘈杂的地方察觉到，在那里跟上谈话变得很费力。"
+  - id: c2
+    body:
+      en: >-
+        People who lose hearing describe more than missing sounds. Following a group chat takes so much effort that they
+        tire, guess, or drift out of the conversation. Some pull back from social life. Others hear a constant ringing,
+        [[tinnitus]]. Understanding how the ear works helps explain what goes wrong.
+      fr: "Les personnes qui perdent l'audition décrivent plus que des sons manquants. Suivre une conversation de groupe demande tant d'effort qu'elles se fatiguent, devinent ou décrochent. Certaines se retirent de la vie sociale. D'autres entendent un sifflement permanent, un [[tinnitus|acouphène]]. Comprendre comment fonctionne l'oreille aide à expliquer ce qui se dérègle."
+      zh: "失去听力的人描述的不只是听不到某些声音。跟上一群人的谈话需要花很大力气，他们会累、会猜，或者干脆跟不上。有些人渐渐远离社交生活。还有些人一直听到嗡嗡声，这就是[[tinnitus|耳鸣]]。了解耳朵如何工作，有助于解释哪里出了问题。"
+questions:
+  - id: q1
+    kind: mc
+    prompt: { en: "Where do people with early hearing loss usually notice it first?", fr: "Où les personnes qui commencent à perdre l'audition le remarquent-elles d'abord ?", zh: "听力刚开始下降的人，通常最先在哪里察觉到？" }
+    options:
+      - { id: a, text: { en: "In noisy rooms with several people talking", fr: "Dans les pièces bruyantes où plusieurs personnes parlent", zh: "在好几个人同时说话的嘈杂房间里" } }
+      - { id: b, text: { en: "In a quiet room, one to one", fr: "Dans une pièce calme, en tête-à-tête", zh: "在安静的房间里一对一交谈时" } }
+      - { id: c, text: { en: "Only when listening to music", fr: "Seulement en écoutant de la musique", zh: "只在听音乐时" } }
+    answer: a
+    explain: { en: "Noise makes the brain work harder to pick out speech, so a small loss shows up there first.", fr: "Le bruit oblige le cerveau à travailler davantage pour extraire la parole : une petite perte s'y voit d'abord.", zh: "噪声让大脑更费力地分辨话语，所以轻微的听力损失最先在那里显现。" }
+  - id: q2
+    kind: tfwhy
+    statement: { en: "Hearing loss can make people tired and withdrawn, not just deaf to some sounds.", fr: "La perte auditive peut rendre fatigué et renfermé, pas seulement sourd à certains sons.", zh: "听力损失不只是让人听不到某些声音，还可能让人疲惫、退缩。" }
+    isTrue: true
+    reasons:
+      - { id: r1, text: { en: "Following speech takes constant effort, and missing parts of conversations is isolating.", fr: "Suivre la parole demande un effort constant, et manquer des bouts de conversation isole.", zh: "跟上话语需要持续用力，而错过谈话内容会让人感到孤立。" } }
+      - { id: r2, text: { en: "The ear uses up the body's energy.", fr: "L'oreille épuise l'énergie du corps.", zh: "耳朵消耗了身体的能量。" } }
+    answerReason: r1
+    explain: { en: "The effort of listening, and the isolation, are part of the loss.", fr: "L'effort d'écoute et l'isolement font partie de la perte.", zh: "费力地听和孤立感，都是听力损失的一部分。" }
+  - id: q3
+    kind: gap
+    prompt: { en: "A constant ringing or hissing that no one else can hear is called ___.", fr: "Un sifflement ou un bourdonnement permanent que personne d'autre n'entend s'appelle un ___.", zh: "只有自己听得到的持续嗡嗡声或嘶嘶声叫作___。" }
+    options:
+      - { id: a, text: { en: "tinnitus", fr: "acouphène", zh: "耳鸣" } }
+      - { id: b, text: { en: "an echo", fr: "écho", zh: "回声" } }
+      - { id: c, text: { en: "prosody", fr: "prosodie", zh: "韵律" } }
+    answer: a
+    explain: { en: "Tinnitus often comes with hearing loss.", fr: "L'acouphène accompagne souvent la perte auditive.", zh: "耳鸣常常伴随听力损失出现。" }
+  - id: q4
+    kind: mc
+    prompt: { en: "Why do many people not notice their hearing loss for a long time?", fr: "Pourquoi beaucoup de gens ne remarquent-ils pas longtemps leur perte auditive ?", zh: "为什么很多人长时间都没发觉自己听力下降？" }
+    options:
+      - { id: a, text: { en: "It often comes on slowly, over years", fr: "Elle s'installe souvent lentement, sur des années", zh: "它常常在多年中慢慢发生" } }
+      - { id: b, text: { en: "It never affects speech", fr: "Elle ne touche jamais la parole", zh: "它从不影响听懂话语" } }
+      - { id: c, text: { en: "It always affects both ears equally", fr: "Elle touche toujours les deux oreilles également", zh: "它总是同样影响双耳" } }
+    answer: a
+    explain: { en: "A slow change is easy to miss; others often notice first.", fr: "Un changement lent passe facilement inaperçu ; l'entourage le remarque souvent en premier.", zh: "缓慢的变化容易被忽略，往往是身边的人先察觉。" }

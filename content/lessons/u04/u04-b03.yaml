@@ -13,6 +13,7 @@ cards:
       fr: "Les deux traits ont la même longueur. Les deux carrés gris sont du même gris. Aucun triangle n'est dessiné. Pourtant, vous voyez un trait plus long, un carré plus clair et un triangle lumineux. Ces [[optical-illusion|illusions]] ne sont pas des défauts : elles montrent le cerveau qui se sert du contexte et de l'expérience pour faire sa meilleure supposition sur le monde."
       zh: "这两条线一样长。这两个灰色方块是同一种灰。图里根本没有画三角形。可你看到一条线更长、一个方块更浅，还有一个明亮的三角形。这些[[optical-illusion|错觉]]并不是故障：它们说明大脑在利用背景和经验，对世界做出最佳猜测。"
   - id: c2
+    sound: rising-illusion
     body:
       en: >-
         Sounds play tricks too. A series of tones can seem to rise forever without getting higher, and a blurred word

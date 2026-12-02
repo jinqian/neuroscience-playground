@@ -191,7 +191,7 @@
   - a fork tone (`playTone(440, 2500, { fade: 'fork' })`) when sound is on;
   - an answer row: ear, kind, Check;
   - feedback from the `Verdict`, then the next patient;
-  - a one-line note that this Weber is not the Weber of Unit 4's law;
+  - a one-line note that this is the same Weber as Unit 4's law, but a different idea;
   - `goalMet` mounts finished.
 
 - [ ] **Step 1: Write the model tests:**
@@ -247,7 +247,7 @@
 - **b08:** illustration `hearing-loss`.
 - **b09:** `sound: glide-question`, `glide-statement` and `rising-illusion`.
 
-**Labs:** each has 1–2 intro cards, its sim, a goal, a `simplified` note per the spec, and 2–3 reflection questions. `u05-lab-forks` says in its intro that this Weber is a different person from the Weber of Unit 4's law.
+**Labs:** each has 1–2 intro cards, its sim, a goal, a `simplified` note per the spec, and 2–3 reflection questions. `u05-lab-forks` says in its intro that it is the same Weber as Unit 4's law, but a different idea.
 
 - [ ] **Step 1:** Look up and add the glossary terms. Run the content test. Expected: pass.
 - [ ] **Step 2:** Write the 11 lesson files and the unit list (without the Case). Run `npm test`. Expected: pass.

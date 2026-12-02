@@ -371,5 +371,5 @@ export const uiEn = {
   forksNotRinneAir: "That doesn't fit Rinne on the {side} ear: air beat bone there. Only an ear with conductive loss hears the fork longer through the bone.",
   forksNotRinneBone: "That doesn't fit Rinne on the {side} ear: bone beat air there, which points to conductive loss in that ear.",
   forksAllSolved: "All four patients solved.",
-  forksNotTheLaw: "This Weber test is named after a different Weber from the Weber's law of Unit 4.",
+  forksNotTheLaw: "Same Weber as the law in Unit 4, different idea: this test is about which ear hears a vibration louder.",
 } as const

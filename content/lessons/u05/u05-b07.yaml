@@ -1,0 +1,59 @@
+id: u05-b07
+type: bite
+title: { en: "The ear that echoes", fr: "L'oreille qui fait écho", zh: "会发出回声的耳朵" }
+sources: ["Otoacoustic Emissions"]
+cards:
+  - id: c1
+    body:
+      en: >-
+        Because outer hair cells move, a healthy cochlea makes faint sounds of its own. Play clicks into the ear and a
+        tiny microphone in the canal picks up an answer a moment later: an [[otoacoustic-emission]]. It is far too quiet
+        to hear yourself, but a machine can record it in a minute.
+      fr: "Parce que les cellules ciliées externes bougent, une cochlée saine produit elle-même de faibles sons. Envoyez des clics dans l'oreille, et un minuscule micro dans le conduit capte une réponse un instant plus tard : une [[otoacoustic-emission|émission oto-acoustique]]. Elle est bien trop faible pour qu'on l'entende soi-même, mais un appareil l'enregistre en une minute."
+      zh: "因为外毛细胞会运动，健康的耳蜗自己会发出微弱的声音。向耳朵里播放咔哒声，放在耳道里的小麦克风会在片刻之后收到一个回应：这就是[[otoacoustic-emission|耳声发射]]。它轻到你自己根本听不见，但仪器一分钟就能记录下来。"
+  - id: c2
+    body:
+      en: >-
+        That makes it a gentle test. Many newborns are screened this way while asleep, with no answers needed. Emissions
+        present mean the outer hair cells, and the path into the cochlea, work. Emissions absent point to the middle ear
+        or the cochlea. A nerve problem can leave them present while hearing is still poor.
+      fr: "C'est donc un test très doux. Beaucoup de nouveau-nés sont dépistés ainsi pendant leur sommeil, sans avoir à répondre. Des émissions présentes signifient que les cellules ciliées externes, et le chemin jusqu'à la cochlée, fonctionnent. Des émissions absentes orientent vers l'oreille moyenne ou la cochlée. Un problème du nerf peut les laisser présentes alors que l'audition reste mauvaise."
+      zh: "因此这是一种很温和的检查。许多新生儿在睡着时就用这种方法做筛查，不需要他们作出任何回应。有耳声发射，说明外毛细胞以及通往耳蜗的路径都在工作。没有耳声发射，提示问题在中耳或耳蜗。如果是神经出了问题，耳声发射可能仍然存在，而听力却很差。"
+    verify: true
+questions:
+  - id: q1
+    kind: mc
+    prompt: { en: "Which cells produce otoacoustic emissions?", fr: "Quelles cellules produisent les émissions oto-acoustiques ?", zh: "耳声发射是由哪种细胞产生的？" }
+    options:
+      - { id: a, text: { en: "Outer hair cells", fr: "Les cellules ciliées externes", zh: "外毛细胞" } }
+      - { id: b, text: { en: "Neurons of the auditory cortex", fr: "Les neurones du cortex auditif", zh: "听觉皮层的神经元" } }
+      - { id: c, text: { en: "The eardrum alone", fr: "Le tympan seul", zh: "仅鼓膜" } }
+    answer: a
+    explain: { en: "Their movement sends a faint sound back out through the middle ear.", fr: "Leur mouvement renvoie un son faible à travers l'oreille moyenne.", zh: "它们的运动把微弱的声音经中耳传回耳道。" }
+  - id: q2
+    kind: tfwhy
+    statement: { en: "Emission testing works on a sleeping baby.", fr: "Le test des émissions fonctionne sur un bébé endormi.", zh: "耳声发射检查可以在婴儿睡着时进行。" }
+    isTrue: true
+    reasons:
+      - { id: r1, text: { en: "It records the ear's own response; no reply from the baby is needed.", fr: "Il enregistre la réponse de l'oreille elle-même ; le bébé n'a pas à répondre.", zh: "它记录的是耳朵自身的反应，不需要婴儿作出回应。" } }
+      - { id: r2, text: { en: "Babies hear better asleep.", fr: "Les bébés entendent mieux en dormant.", zh: "婴儿睡着时听得更清楚。" } }
+    answerReason: r1
+    explain: { en: "That is why it is used to screen newborns.", fr: "C'est pourquoi on l'utilise pour dépister les nouveau-nés.", zh: "所以它被用于新生儿筛查。" }
+  - id: q3
+    kind: mc
+    prompt: { en: "Someone hears poorly with one ear, but its emissions are normal. Where is the problem most likely?", fr: "Une personne entend mal d'une oreille, mais ses émissions sont normales. Où est probablement le problème ?", zh: "某人一只耳朵听不清，但这只耳朵的耳声发射正常。问题最可能在哪里？" }
+    options:
+      - { id: a, text: { en: "Beyond the outer hair cells, for example the auditory nerve", fr: "Au-delà des cellules ciliées externes, par exemple le nerf auditif", zh: "在外毛细胞之后，比如听神经" } }
+      - { id: b, text: { en: "In the middle ear", fr: "Dans l'oreille moyenne", zh: "在中耳" } }
+      - { id: c, text: { en: "In the outer hair cells", fr: "Dans les cellules ciliées externes", zh: "在外毛细胞" } }
+    answer: a
+    explain: { en: "Normal emissions mean the sound got in and the outer hair cells work.", fr: "Des émissions normales signifient que le son est entré et que les cellules ciliées externes fonctionnent.", zh: "耳声发射正常，说明声音进去了，外毛细胞也在工作。" }
+  - id: q4
+    kind: gap
+    prompt: { en: "An otoacoustic emission is a sound made by the ___.", fr: "Une émission oto-acoustique est un son produit par la ___.", zh: "耳声发射是由___发出的声音。" }
+    options:
+      - { id: a, text: { en: "cochlea", fr: "cochlée", zh: "耳蜗" } }
+      - { id: b, text: { en: "auditory cortex", fr: "cortex auditif", zh: "听觉皮层" } }
+      - { id: c, text: { en: "Eustachian tube", fr: "trompe d'Eustache", zh: "咽鼓管" } }
+    answer: a
+    explain: { en: "The ear doesn't only receive sound; it sends a little back.", fr: "L'oreille ne fait pas que recevoir le son ; elle en renvoie un peu.", zh: "耳朵不只是接收声音，它也会送回一点声音。" }
