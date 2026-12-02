@@ -7,6 +7,7 @@ import { ArterySim } from '../sims/artery/ArterySim'
 import { WeberSim } from '../sims/weber/WeberSim'
 import { FocusSim } from '../sims/focus/FocusSim'
 import { FieldsSim } from '../sims/fields/FieldsSim'
+import { CochleaSim } from '../sims/cochlea/CochleaSim'
 import { UnfoldingSim } from '../sims/unfolding/UnfoldingSim'
 import type { SimProps } from './types'
 
@@ -23,4 +24,5 @@ export const SIMS: Record<string, { Component: FC<SimProps> }> = {
   weber: { Component: WeberSim },
   focus: { Component: FocusSim },
   fields: { Component: FieldsSim },
+  cochlea: { Component: CochleaSim },
 }

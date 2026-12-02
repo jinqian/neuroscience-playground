@@ -483,3 +483,23 @@ button { font: inherit; color: inherit; }
 }
 .sound-switch[aria-pressed='true'] { color: var(--purple-deep); background: var(--purple-soft); }
 .sound-switch:focus-visible { outline: 3px solid var(--purple); outline-offset: 2px; }
+
+/* The cochlea's piano */
+.cochlea__stage { position: relative; width: 100%; max-width: 680px; margin: 0 auto; }
+.cochlea__svg { width: 100%; height: auto; display: block; }
+.cochlea__membrane { fill: #f3b6c4; stroke: #c76b83; stroke-width: 2; }
+.cochlea__beyond { fill: rgb(26 22 48 / .65); }
+.cochlea__rest { stroke: currentColor; stroke-opacity: .25; stroke-dasharray: 4 6; }
+.cochlea__wave { fill: none; stroke: var(--blue); stroke-width: 4; stroke-linejoin: round; }
+.cochlea__end { font-size: 17px; font-weight: 800; fill: currentColor; }
+.cochlea__hz { font-size: 17px; font-weight: 800; fill: currentColor; opacity: .8; }
+.cochlea__tick { stroke: currentColor; stroke-width: 2; opacity: .6; }
+.cochlea__spots { position: absolute; inset: 0; }
+.cochlea__spot { position: absolute; top: 0; bottom: 0; border: 0; padding: 0; background: transparent; cursor: pointer; border-left: 1px dashed rgb(255 255 255 / .25); }
+.cochlea__spot:hover, .cochlea__spot:focus-visible { background: rgb(28 176 246 / .2); outline: none; }
+.cochlea__caption { font-size: 13px; font-weight: 700; opacity: .8; text-align: center; margin: 4px 0 12px; }
+.cochlea__controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
+.cochlea__pitch { display: flex; flex-direction: column; gap: 4px; font-weight: 800; flex: 1 1 220px; }
+.cochlea__pitch input { width: 100%; }
+.cochlea__ask { display: flex; flex-direction: column; gap: 8px; margin-top: 14px; }
+.cochlea__amp { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; font-weight: 800; }

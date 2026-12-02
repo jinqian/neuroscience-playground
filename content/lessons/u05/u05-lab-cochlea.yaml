@@ -1,0 +1,50 @@
+id: u05-lab-cochlea
+type: lab
+title: { en: "The cochlea's piano", fr: "Le piano de la cochlée", zh: "耳蜗里的钢琴" }
+sources: ["Inner Ear", "Cochlear Amplifier"]
+intro:
+  - id: c1
+    body:
+      en: >-
+        Unroll the cochlea and you get a long strip, the basilar membrane. Near the middle ear, at the base, it is narrow
+        and stiff. At the far end, the apex, it is wide and floppy. Sound sends a wave along it, and each pitch makes the
+        wave peak at its own place: high pitches near the base, low pitches near the apex. Like the keys of a piano,
+        laid out by place.
+      fr: "Déroulez la cochlée et vous obtenez une longue bande, la membrane basilaire. Près de l'oreille moyenne, à la base, elle est étroite et rigide. À l'autre bout, l'apex, elle est large et souple. Le son y envoie une onde, et chaque hauteur fait culminer l'onde à sa propre place : les sons aigus près de la base, les graves près de l'apex. Comme les touches d'un piano, rangées par endroit."
+      zh: "把耳蜗展开，就得到一条长长的带子：基底膜。靠近中耳的底部又窄又硬；另一端的顶端又宽又软。声音沿着它送出一道波，每个音高都让波在自己的位置形成波峰：高音靠近底部，低音靠近顶端。就像钢琴的琴键，按位置排列。"
+  - id: c2
+    body:
+      en: >-
+        Along the strip sit two kinds of hair cell. The inner ones send the signal to the brain. The outer ones push back
+        in time with the sound, lifting and sharpening the peak: the cochlear amplifier. In the last task you switch them
+        off and see what is lost.
+      fr: "Le long de la bande se trouvent deux sortes de cellules ciliées. Les internes envoient le signal au cerveau. Les externes poussent en rythme avec le son, ce qui élève et affine le pic : c'est l'amplificateur cochléaire. Dans la dernière tâche, vous les désactivez et voyez ce qui se perd."
+      zh: "带子上排列着两种毛细胞。内毛细胞把信号送往大脑。外毛细胞随着声音的节奏来回推动，让波峰更高、更尖：这就是耳蜗放大器。在最后一个任务里，你会关掉它们，看看失去了什么。"
+sim: cochlea
+goal: { en: "Finish all four tasks: the base, the apex, the mystery tone and the amplifier.", fr: "Terminez les quatre tâches : la base, l'apex, le son mystère et l'amplificateur.", zh: "完成四个任务：底部、顶端、神秘的音和放大器。" }
+simplified:
+  en: >-
+    The real wave and the amplifier are far more complex, and the real cochlea is coiled about two and a half turns.
+    This Lab plays 100 to 8,000 Hz, a slice of the human range of about 20 to 20,000 Hz, so the very ends of the strip
+    never light up.
+  fr: "La vraie onde et l'amplificateur sont bien plus complexes, et la vraie cochlée est enroulée sur environ deux tours et demi. Ce Labo joue de 100 à 8 000 Hz, une partie de la gamme humaine d'environ 20 à 20 000 Hz : les extrémités de la bande ne s'allument donc jamais."
+  zh: "真实的波和放大器要复杂得多，真实的耳蜗盘绕约两圈半。本实验只播放 100 到 8000 赫兹，这只是人类约 20 到 20000 赫兹听觉范围的一部分，所以带子的两端永远不会亮起。"
+reflection:
+  - id: q1
+    kind: mc
+    prompt: { en: "Where along the cochlea does a deep drum note peak?", fr: "Où, le long de la cochlée, culmine la note grave d'un tambour ?", zh: "低沉的鼓声在耳蜗的哪个位置形成波峰？" }
+    options:
+      - { id: a, text: { en: "Near the apex, where the membrane is wide and floppy", fr: "Près de l'apex, où la membrane est large et souple", zh: "靠近顶端，膜又宽又软的地方" } }
+      - { id: b, text: { en: "Near the base, where the membrane is narrow and stiff", fr: "Près de la base, où la membrane est étroite et rigide", zh: "靠近底部，膜又窄又硬的地方" } }
+      - { id: c, text: { en: "Everywhere at once", fr: "Partout à la fois", zh: "所有地方同时" } }
+    answer: a
+    explain: { en: "Low pitches travel furthest and peak near the apex.", fr: "Les sons graves vont le plus loin et culminent près de l'apex.", zh: "低音传得最远，在顶端附近形成波峰。" }
+  - id: q2
+    kind: tfwhy
+    statement: { en: "Losing outer hair cells mainly makes quiet sounds harder to hear.", fr: "Perdre des cellules ciliées externes rend surtout les sons faibles plus difficiles à entendre.", zh: "失去外毛细胞，主要让轻的声音更难听到。" }
+    isTrue: true
+    reasons:
+      - { id: r1, text: { en: "They amplify the wave, which matters most when the sound is weak.", fr: "Elles amplifient l'onde, ce qui compte surtout quand le son est faible.", zh: "它们放大波动，这在声音微弱时最重要。" } }
+      - { id: r2, text: { en: "They are the cells that send the signal to the brain.", fr: "Ce sont elles qui envoient le signal au cerveau.", zh: "它们是把信号送往大脑的细胞。" } }
+    answerReason: r1
+    explain: { en: "The inner hair cells send the signal; the outer ones boost and sharpen it.", fr: "Les cellules ciliées internes envoient le signal ; les externes l'amplifient et l'affinent.", zh: "内毛细胞负责发送信号；外毛细胞负责放大并使其更清晰。" }
