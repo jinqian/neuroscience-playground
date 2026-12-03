@@ -39,7 +39,7 @@ questions:
       - { id: r1, text: { en: "Stopping makes the canals report a turn the other way, so it is normal.", fr: "L'arrêt fait signaler aux canaux une rotation dans l'autre sens : c'est normal.", zh: "停下时半规管会报告反方向的转动，所以是正常的。" } }
       - { id: r2, text: { en: "Nystagmus never happens in healthy people.", fr: "Le nystagmus n'arrive jamais chez les personnes en bonne santé.", zh: "健康人从不会出现眼球震颤。" } }
     answerReason: r1
-    explain: { en: "It fades within seconds as the canals settle.", fr: "Il s'estompe en quelques secondes, quand les canaux se calment.", zh: "半规管平静下来后，几秒内就会消失。" }
+    explain: { en: "It fades within half a minute or so as the canals settle.", fr: "Il s'estompe en une demi-minute environ, quand les canaux se calment.", zh: "半规管平静下来后，大约半分钟内就会消失。" }
   - id: q3
     kind: mc
     prompt: { en: "Sitting still, a patient's eyes beat to the right. Which ear is the likely problem?", fr: "Assis immobile, un patient a des yeux qui battent vers la droite. Quelle oreille est probablement en cause ?", zh: "病人静坐时眼睛向右跳。最可能是哪只耳朵出了问题？" }

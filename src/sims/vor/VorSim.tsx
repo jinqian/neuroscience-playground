@@ -4,7 +4,7 @@ import { t, type UiKey } from '../../i18n/t'
 import type { SimProps } from '../../lab/types'
 import { CalmSwitch, TICK_MS, TICK_S, useCalmView, useTicker } from '../calm'
 import {
-  checkTask, eyeAngle, GAIN_MAX, GAIN_MIN, headAngle, neededGain, peakSlip, practise, slip, TOL, VOR_TASKS,
+  checkTask, eyeAngle, isSteady, MAGNIFIED_GAIN, GAIN_MAX, GAIN_MIN, headAngle, neededGain, peakSlip, practise, slip, VOR_TASKS,
 } from './model'
 
 const TASK_TEXT: Record<(typeof VOR_TASKS)[number], UiKey> = {
@@ -69,8 +69,9 @@ export function VorSim({ onGoalMet, goalMet: reached }: SimProps) {
   const { lang } = useLang()
   const [calm, setCalm] = useCalmView()
   const [time, setTime] = useState(0)
-  const [gain, setGain] = useState(START_GAIN)
-  const [glasses, setGlasses] = useState(false)
+  // A finished Lab shows where the learning ended: magnifying glasses on, the gain retuned.
+  const [gain, setGain] = useState(reached ? MAGNIFIED_GAIN : START_GAIN)
+  const [glasses, setGlasses] = useState(reached)
   const [task, setTask] = useState(reached ? VOR_TASKS.length : 0)
   const [sessions, setSessions] = useState(0)
   const [feedback, setFeedback] = useState<Feedback>(null)
@@ -127,7 +128,7 @@ export function VorSim({ onGoalMet, goalMet: reached }: SimProps) {
   const offset = (neededGain(glasses) - gain) * head
   const slipNow = slip(time, gain, glasses)
   const peak = peakSlip(gain, glasses)
-  const state: UiKey = Math.abs(gain - neededGain(glasses)) <= TOL ? 'vorSteadyNow' : peak > 0 ? 'vorSlipNowAgainst' : 'vorSlipNowWith'
+  const state: UiKey = isSteady(gain, glasses) ? 'vorSteadyNow' : peak > 0 ? 'vorSlipNowAgainst' : 'vorSlipNowWith'
 
   return (
     <div className="sim vor">

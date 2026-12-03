@@ -80,6 +80,29 @@ describe('spin the chair', () => {
     expect(vi.getTimerCount()).toBe(0)
   })
 
+  test('a finished Lab keeps running when revisited with calm view off', () => {
+    vi.useFakeTimers()
+    window.matchMedia = ((q: string) => ({ matches: false, media: q, addEventListener() {}, removeEventListener() {} })) as unknown as typeof window.matchMedia
+    const { click } = setup(true)
+    click('chairSpinLeft')
+    expect(screen.getByText(t('chairBrainReads', 'en', { turn: t('chairTurnLeft', 'en') }))).toBeInTheDocument()
+    act(() => { vi.advanceTimersByTime(15000) })
+    expect(screen.getByText(t('chairBrainReads', 'en', { turn: t('chairTurnNone', 'en') }))).toBeInTheDocument()
+  })
+
+  test('the spin buttons are off while the beat question is asked', () => {
+    const { click, seconds } = setup()
+    click('chairSpinLeft')
+    seconds(15)
+    click('chairStop')
+    expect(screen.getByRole('button', { name: t('chairSpinLeft', 'en') })).toBeDisabled()
+    expect(screen.getByRole('button', { name: t('chairSpinRight', 'en') })).toBeDisabled()
+    click('chairBeatRight')
+    click('chairPatient')
+    click('chairHealthy')
+    expect(screen.getByRole('button', { name: t('chairSpinLeft', 'en') })).toBeEnabled()
+  })
+
   test('goalMet mounts finished', () => {
     setup(true)
     expect(screen.getByText(t('chairAllDone', 'en'))).toBeInTheDocument()

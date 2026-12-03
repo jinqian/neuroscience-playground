@@ -55,6 +55,11 @@ export function practise(gain: number, glasses: boolean): number {
 export type VorTask = 'steady' | 'glasses' | 'learn'
 export const VOR_TASKS: VorTask[] = ['steady', 'glasses', 'learn']
 
+/** Whether the gain is close enough to what the eyes need that the image counts as steady. */
+export function isSteady(gain: number, glasses: boolean): boolean {
+  return Math.abs(gain - neededGain(glasses)) <= TOL + 1e-9
+}
+
 export function checkTask(task: VorTask, gain: number, glasses: boolean): boolean {
-  return glasses === (task !== 'steady') && Math.abs(gain - neededGain(glasses)) <= TOL + 1e-9
+  return glasses === (task !== 'steady') && isSteady(gain, glasses)
 }

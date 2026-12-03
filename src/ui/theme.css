@@ -361,7 +361,7 @@ button { font: inherit; color: inherit; }
 .muted-strong { color: var(--ink-soft); font-weight: 700; }
 .explorer__tools { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
 .toggle { display: inline-flex; align-items: center; gap: 8px; font-weight: 800; cursor: pointer; }
-.toggle input { width: 18px; height: 18px; accent-color: #ff5fa8; }
+.toggle input { width: 18px; height: 18px; accent-color: var(--purple-deep); }
 .seg--light { border-color: var(--line); }
 .seg--light button { color: var(--ink-soft); }
 .seg--light button[aria-pressed='true'] { background: var(--purple-soft); color: var(--purple-deep); }

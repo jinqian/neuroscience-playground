@@ -87,7 +87,7 @@ export function ChairSim({ onGoalMet, goalMet: reached }: SimProps) {
     if (done && !goalSent.current) { goalSent.current = true; onGoalMet() }
   }, [done, onGoalMet])
 
-  useTicker(() => setS((x) => step(x, TICK_S)), !calm && !done, TICK_MS)
+  useTicker(() => setS((x) => step(x, TICK_S)), !calm, TICK_MS)
 
   const nextSecond = () => setS((x) => {
     for (let i = 0; i < TICKS_PER_SECOND; i++) x = step(x, TICK_S)
@@ -158,8 +158,8 @@ export function ChairSim({ onGoalMet, goalMet: reached }: SimProps) {
       <p className="sim__readout">{t('chairBrainReads', lang, { turn: t(turn, lang) })}</p>
 
       <div className="chair__controls">
-        <button type="button" className="btn btn--secondary" disabled={s.patient} onClick={() => spin(SPIN)}>{t('chairSpinLeft', lang)}</button>
-        <button type="button" className="btn btn--secondary" disabled={s.patient} onClick={() => spin(-SPIN)}>{t('chairSpinRight', lang)}</button>
+        <button type="button" className="btn btn--secondary" disabled={s.patient || current === 'which-beat'} onClick={() => spin(SPIN)}>{t('chairSpinLeft', lang)}</button>
+        <button type="button" className="btn btn--secondary" disabled={s.patient || current === 'which-beat'} onClick={() => spin(-SPIN)}>{t('chairSpinRight', lang)}</button>
         <button type="button" className="btn btn--primary" disabled={s.patient} onClick={stop}>{t('chairStop', lang)}</button>
         <div className="seg" role="group" aria-label={t('chairWho', lang)}>
           <button type="button" aria-pressed={!s.patient} onClick={() => choosePatient(false)}>{t('chairHealthy', lang)}</button>

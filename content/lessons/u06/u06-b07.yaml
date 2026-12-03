@@ -18,9 +18,10 @@ cards:
       en: >-
         It is fast because the path is short: three neurons. A nerve cell from the canal excites a cell in the
         [[vestibular-nucleus]] in the brainstem. That cell crosses over to the [[abducens-nucleus]], whose motor neurons
-        pull the eye outward. Turn your head left: the left canal speeds up, and both eyes are pulled to the right.
-      fr: "Il est rapide parce que le chemin est court : trois neurones. Une cellule nerveuse du canal excite une cellule du [[vestibular-nucleus|noyau vestibulaire]] dans le tronc cérébral. Celle-ci traverse jusqu'au [[abducens-nucleus|noyau du nerf abducens]], dont les motoneurones tirent l'œil vers l'extérieur. Tournez la tête à gauche : le canal gauche accélère, et les deux yeux sont tirés vers la droite."
-      zh: "它之所以快，是因为通路很短：只有三个神经元。来自半规管的神经细胞兴奋脑干里[[vestibular-nucleus|前庭核]]的一个细胞。这个细胞越过中线，到达[[abducens-nucleus|展神经核]]，那里的运动神经元把眼睛向外拉。把头向左转：左侧半规管加快，双眼都被拉向右边。"
+        pull the right eye outward; a partner pathway pulls the left eye inward. Turn your head left: the left canal
+        speeds up, and both eyes turn to the right.
+      fr: "Il est rapide parce que le chemin est court : trois neurones. Une cellule nerveuse du canal excite une cellule du [[vestibular-nucleus|noyau vestibulaire]] dans le tronc cérébral. Celle-ci traverse jusqu'au [[abducens-nucleus|noyau du nerf abducens]], dont les motoneurones tirent l'œil droit vers l'extérieur ; une voie partenaire tire l'œil gauche vers l'intérieur. Tournez la tête à gauche : le canal gauche accélère, et les deux yeux tournent vers la droite."
+      zh: "它之所以快，是因为通路很短：只有三个神经元。来自半规管的神经细胞兴奋脑干里[[vestibular-nucleus|前庭核]]的一个细胞。这个细胞越过中线，到达[[abducens-nucleus|展神经核]]，那里的运动神经元把右眼向外拉；另一条配合的通路把左眼向内拉。把头向左转：左侧半规管加快，双眼都转向右边。"
 questions:
   - id: q1
     kind: order

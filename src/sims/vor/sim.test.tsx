@@ -69,6 +69,20 @@ describe('reflex tuner', () => {
     expect(screen.getByRole('status')).toHaveTextContent(t('vorSlipWith', 'en'))
   })
 
+  test('a finished tuner mounts steady, with the glasses on', () => {
+    setup(true)
+    expect(screen.getByText(new RegExp(t('vorSteadyNow', 'en')))).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: t('vorGlassesOn', 'en') })).toHaveAttribute('aria-pressed', 'true')
+  })
+
+  test('the readout and Check agree at the edge of the tolerance', () => {
+    const { click, setGain } = setup()
+    setGain(0.95)
+    expect(screen.getByText(new RegExp(t('vorSteadyNow', 'en')))).toBeInTheDocument()
+    click('vorCheck')
+    expect(screen.getByText(t('vorDoneSteady', 'en'))).toBeInTheDocument()
+  })
+
   test('goalMet mounts finished', () => {
     setup(true)
     expect(screen.getByText(t('vorAllDone', 'en'))).toBeInTheDocument()
