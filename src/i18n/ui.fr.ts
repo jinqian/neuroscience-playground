@@ -374,4 +374,7 @@ export const uiFr: Record<keyof typeof uiEn, string> = {
   forksNotRinneBone: "Cela ne colle pas avec le Rinne à {side} : l'os l'a emporté sur l'air, ce qui indique une perte de transmission de ce côté.",
   forksAllSolved: "Les quatre patients sont résolus.",
   forksNotTheLaw: "Le même Weber que la loi de l'unité 4, mais une autre idée : ce test cherche quelle oreille entend la vibration le plus fort.",
+  calmView: "Vue calme",
+  calmNext: "Seconde suivante",
+  calmNote: "Vue calme : rien ne bouge tout seul. Appuyez sur « Seconde suivante » pour avancer le temps.",
 }

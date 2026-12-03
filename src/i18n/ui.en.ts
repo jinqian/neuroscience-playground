@@ -372,4 +372,7 @@ export const uiEn = {
   forksNotRinneBone: "That doesn't fit Rinne on the {side} ear: bone beat air there, which points to conductive loss in that ear.",
   forksAllSolved: "All four patients solved.",
   forksNotTheLaw: "Same Weber as the law in Unit 4, different idea: this test is about which ear hears a vibration louder.",
+  calmView: "Calm view",
+  calmNext: "Next second",
+  calmNote: "Calm view: nothing moves on its own. Press “Next second” to move time forward.",
 } as const

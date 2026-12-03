@@ -374,4 +374,7 @@ export const uiZh: Record<keyof typeof uiEn, string> = {
   forksNotRinneBone: "这和{side}耳的林纳试验不符：那里骨导胜过气导，说明这只耳朵是传导性损失。",
   forksAllSolved: "四位患者都判断出来了。",
   forksNotTheLaw: "和第4单元的韦伯定律是同一位韦伯，但讲的是另一回事：这个试验看的是哪只耳朵听到的振动更响。",
+  calmView: "平静视图",
+  calmNext: "下一秒",
+  calmNote: "平静视图：画面不会自己动。按“下一秒”让时间前进。",
 }

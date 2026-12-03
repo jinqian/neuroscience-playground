@@ -516,3 +516,8 @@ button { font: inherit; color: inherit; }
 .forks__log ul { margin: 8px 0 0; padding-left: 18px; display: flex; flex-direction: column; gap: 8px; }
 .forks__empty { opacity: .7; margin-top: 8px; }
 .forks__answer { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; }
+
+/* Calm view (Labs built on motion) */
+.calm-switch { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 700; cursor: pointer; }
+.calm-switch input { width: 1.1rem; height: 1.1rem; accent-color: var(--purple-deep); }
+.calm-note { font-size: 0.9rem; color: var(--ink-soft); margin: 0.25rem 0; }
