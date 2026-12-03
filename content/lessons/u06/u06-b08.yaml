@@ -1,0 +1,60 @@
+id: u06-b08
+type: bite
+title: { en: "Eyes that beat", fr: "Des yeux qui battent", zh: "跳动的眼睛" }
+sources: ["Nystagmus"]
+cards:
+  - id: c1
+    illustration: nystagmus-trace
+    body:
+      en: >-
+        During a long turn, the eyes can't keep counter-rotating: they would hit the corner of the eye. So they drift
+        slowly against the turn, then flick quickly back, again and again. This sawtooth is [[nystagmus]]. It is named
+        after its quick phase: nystagmus that flicks to the right "beats right".
+      fr: "Pendant une longue rotation, les yeux ne peuvent pas tourner en sens inverse indéfiniment : ils arriveraient au coin de l'œil. Alors ils dérivent lentement contre la rotation, puis reviennent d'un coup, encore et encore. Ce motif en dents de scie est le [[nystagmus]]. On le nomme d'après sa phase rapide : un nystagmus qui revient vers la droite « bat vers la droite »."
+      zh: "长时间转动时，眼睛无法一直反向转动：它们会转到眼角。所以眼睛先逆着转动方向慢慢漂移，再快速弹回来，一次又一次。这种锯齿状的运动就是[[nystagmus|眼球震颤]]。它按快相命名：快速弹向右边的眼球震颤叫“向右跳”。"
+  - id: c2
+    body:
+      en: >-
+        Nystagmus is normal while spinning, and just after stopping, when it beats the other way. Seen with the head
+        still, it is a clue. If one inner ear stops working, the eyes beat away from that ear, towards the working
+        side. Doctors look at which way the eyes beat, and when, to find which side is failing.
+      fr: "Le nystagmus est normal pendant une rotation, et juste après l'arrêt, où il bat dans l'autre sens. Observé tête immobile, c'est un indice. Si une oreille interne cesse de fonctionner, les yeux battent à l'opposé de cette oreille, vers le côté qui fonctionne. Les médecins regardent de quel côté et quand les yeux battent pour trouver le côté qui flanche."
+      zh: "转动时出现眼球震颤是正常的，刚停下时也会出现，只是方向相反。如果在头不动时看到它，那就是一个线索。若一侧内耳停止工作，眼睛会背离那只耳朵、朝正常的一侧跳。医生观察眼睛朝哪边跳、什么时候跳，来找出出问题的一侧。"
+    verify: true
+questions:
+  - id: q1
+    kind: mc
+    prompt: { en: "The eyes drift slowly to the left, then flick quickly to the right. What is this nystagmus called?", fr: "Les yeux dérivent lentement vers la gauche, puis reviennent vite vers la droite. Comment appelle-t-on ce nystagmus ?", zh: "眼睛慢慢向左漂移，再快速弹向右边。这种眼球震颤叫什么？" }
+    options:
+      - { id: a, text: { en: "Right-beating", fr: "Battant vers la droite", zh: "向右跳" } }
+      - { id: b, text: { en: "Left-beating", fr: "Battant vers la gauche", zh: "向左跳" } }
+      - { id: c, text: { en: "Slow-beating", fr: "Battant lentement", zh: "慢跳" } }
+    answer: a
+    explain: { en: "It is named after the quick phase, which goes right.", fr: "On le nomme d'après la phase rapide, qui va vers la droite.", zh: "按快相命名，快相朝右。" }
+  - id: q2
+    kind: tfwhy
+    statement: { en: "Nystagmus after stepping off a merry-go-round is a sign of disease.", fr: "Un nystagmus en descendant d'un manège est le signe d'une maladie.", zh: "从旋转木马上下来后出现眼球震颤，是生病的迹象。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "Stopping makes the canals report a turn the other way, so it is normal.", fr: "L'arrêt fait signaler aux canaux une rotation dans l'autre sens : c'est normal.", zh: "停下时半规管会报告反方向的转动，所以是正常的。" } }
+      - { id: r2, text: { en: "Nystagmus never happens in healthy people.", fr: "Le nystagmus n'arrive jamais chez les personnes en bonne santé.", zh: "健康人从不会出现眼球震颤。" } }
+    answerReason: r1
+    explain: { en: "It fades within seconds as the canals settle.", fr: "Il s'estompe en quelques secondes, quand les canaux se calment.", zh: "半规管平静下来后，几秒内就会消失。" }
+  - id: q3
+    kind: mc
+    prompt: { en: "Sitting still, a patient's eyes beat to the right. Which ear is the likely problem?", fr: "Assis immobile, un patient a des yeux qui battent vers la droite. Quelle oreille est probablement en cause ?", zh: "病人静坐时眼睛向右跳。最可能是哪只耳朵出了问题？" }
+    options:
+      - { id: a, text: { en: "The left", fr: "La gauche", zh: "左耳" } }
+      - { id: b, text: { en: "The right", fr: "La droite", zh: "右耳" } }
+      - { id: c, text: { en: "Both", fr: "Les deux", zh: "双耳" } }
+    answer: a
+    explain: { en: "The eyes beat away from a failing ear.", fr: "Les yeux battent à l'opposé de l'oreille qui flanche.", zh: "眼睛背离出问题的耳朵跳动。" }
+  - id: q4
+    kind: gap
+    prompt: { en: "Nystagmus has a slow drift and a quick ___.", fr: "Le nystagmus a une dérive lente et un ___ rapide.", zh: "眼球震颤有慢速漂移和快速___。" }
+    options:
+      - { id: a, text: { en: "reset", fr: "retour", zh: "复位" } }
+      - { id: b, text: { en: "blink", fr: "clignement", zh: "眨眼" } }
+      - { id: c, text: { en: "stop", fr: "arrêt", zh: "停止" } }
+    answer: a
+    explain: { en: "The quick reset gives it its name.", fr: "C'est le retour rapide qui lui donne son nom.", zh: "快速复位决定了它的名字。" }

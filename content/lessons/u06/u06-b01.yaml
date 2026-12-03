@@ -1,0 +1,59 @@
+id: u06-b01
+type: bite
+title: { en: "The silent sense", fr: "Le sens silencieux", zh: "沉默的感觉" }
+sources: ["Intro", "The Vestibular Stimulus"]
+cards:
+  - id: c1
+    body:
+      en: >-
+        Deep in each inner ear, next to the [[cochlea]], sits the [[vestibular-system]]: your sense of balance. It
+        detects the head turning and tilting, speeding up or slowing down in a straight line, and the steady pull of
+        gravity. It works all day without your noticing. You only feel it when it goes wrong.
+      fr: "Au fond de chaque oreille interne, à côté de la [[cochlea|cochlée]], se trouve le [[vestibular-system|système vestibulaire]] : votre sens de l'équilibre. Il détecte la tête qui tourne et qui s'incline, qui accélère ou ralentit en ligne droite, et l'attraction constante de la pesanteur. Il travaille toute la journée sans que vous le remarquiez. On ne le sent que quand il se dérègle."
+      zh: "在每只内耳深处、紧挨着[[cochlea|耳蜗]]的地方，是[[vestibular-system|前庭系统]]：你的平衡感。它探测头部的转动和倾斜、沿直线的加速或减速，以及持续不断的重力。它整天都在工作，你却察觉不到。只有在它出问题时，你才会感觉到它。"
+  - id: c2
+    body:
+      en: >-
+        When it fails, the world can spin around you: [[vertigo]]. You may feel unsteady on your feet, sick, or see
+        the room jump with every step. Because it is so quiet when it works, the balance sense is easy to forget,
+        yet it steadies your eyes, your posture and your sense of where "up" is.
+      fr: "Quand il flanche, le monde peut tourner autour de vous : c'est le [[vertigo|vertige]]. On peut se sentir instable, nauséeux, ou voir la pièce sauter à chaque pas. Parce qu'il est si discret quand il fonctionne, on oublie facilement le sens de l'équilibre ; pourtant il stabilise vos yeux, votre posture et votre idée de ce qui est « en haut »."
+      zh: "当它出故障时，世界可能会绕着你旋转：这就是[[vertigo|眩晕]]。你可能站不稳、恶心，或者每走一步都觉得房间在跳动。因为它正常工作时如此安静，平衡感很容易被忽略；然而它稳定着你的眼睛、你的姿势，以及你对“哪边是上”的感觉。"
+questions:
+  - id: q1
+    kind: mc
+    prompt: { en: "Which of these does the balance sense not detect?", fr: "Lequel de ces éléments le sens de l'équilibre ne détecte-t-il pas ?", zh: "下面哪一项不是平衡感探测的？" }
+    options:
+      - { id: a, text: { en: "The pitch of a sound", fr: "La hauteur d'un son", zh: "声音的音高" } }
+      - { id: b, text: { en: "The head turning", fr: "La tête qui tourne", zh: "头的转动" } }
+      - { id: c, text: { en: "The pull of gravity", fr: "L'attraction de la pesanteur", zh: "重力的牵引" } }
+      - { id: d, text: { en: "Speeding up in a straight line", fr: "L'accélération en ligne droite", zh: "沿直线加速" } }
+    answer: a
+    explain: { en: "Pitch is the cochlea's job, its neighbour in the inner ear.", fr: "La hauteur est l'affaire de la cochlée, sa voisine dans l'oreille interne.", zh: "音高是耳蜗的工作，它是内耳里的邻居。" }
+  - id: q2
+    kind: tfwhy
+    statement: { en: "We are usually aware of our balance sense working.", fr: "Nous avons en général conscience que notre sens de l'équilibre travaille.", zh: "我们通常能意识到平衡感在工作。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "It works silently; we notice it mostly when it fails.", fr: "Il travaille en silence ; on le remarque surtout quand il flanche.", zh: "它默默工作；我们大多在它出故障时才注意到它。" } }
+      - { id: r2, text: { en: "It only works when we are moving fast.", fr: "Il ne fonctionne que quand on bouge vite.", zh: "它只在我们快速移动时工作。" } }
+    answerReason: r1
+    explain: { en: "Vertigo is often the first time people learn they have this sense at all.", fr: "Le vertige est souvent la première occasion de découvrir qu'on possède ce sens.", zh: "很多人是在第一次眩晕时，才知道自己有这种感觉。" }
+  - id: q3
+    kind: gap
+    prompt: { en: "The feeling that the world is spinning around you is called ___.", fr: "L'impression que le monde tourne autour de soi s'appelle le ___.", zh: "觉得世界在绕着自己旋转，这叫作___。" }
+    options:
+      - { id: a, text: { en: "vertigo", fr: "vertige", zh: "眩晕" } }
+      - { id: b, text: { en: "tinnitus", fr: "acouphène", zh: "耳鸣" } }
+      - { id: c, text: { en: "blind spot", fr: "tache aveugle", zh: "盲点" } }
+    answer: a
+    explain: { en: "Vertigo is a false sense of turning.", fr: "Le vertige est une fausse sensation de rotation.", zh: "眩晕是一种错误的转动感。" }
+  - id: q4
+    kind: mc
+    prompt: { en: "Where is the balance sense's organ?", fr: "Où se trouve l'organe de l'équilibre ?", zh: "平衡感的器官在哪里？" }
+    options:
+      - { id: a, text: { en: "In the inner ear, beside the cochlea", fr: "Dans l'oreille interne, à côté de la cochlée", zh: "在内耳里，耳蜗旁边" } }
+      - { id: b, text: { en: "In the soles of the feet", fr: "Sous la plante des pieds", zh: "在脚底" } }
+      - { id: c, text: { en: "Behind the eyes", fr: "Derrière les yeux", zh: "在眼睛后面" } }
+    answer: a
+    explain: { en: "Hearing and balance share the inner ear, and their nerves travel together.", fr: "L'audition et l'équilibre partagent l'oreille interne, et leurs nerfs voyagent ensemble.", zh: "听觉和平衡共用内耳，它们的神经也一起走行。" }

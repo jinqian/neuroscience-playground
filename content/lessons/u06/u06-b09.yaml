@@ -1,0 +1,60 @@
+id: u06-b09
+type: bite
+title: { en: "Retuning the reflex", fr: "Réajuster le réflexe", zh: "重新调节反射" }
+sources: ["Adapting the VOR"]
+cards:
+  - id: c1
+    body:
+      en: >-
+        A reflex that never changed would soon be wrong. Eye muscles weaken with age, and new glasses change how far the
+        world moves for each turn of the head. The VOR's gain, how far the eyes turn for each degree of head turn, must
+        be kept right. When it is off, the image slips on the retina, and that slip is the error to fix.
+      fr: "Un réflexe qui ne changerait jamais serait vite faux. Les muscles des yeux faiblissent avec l'âge, et de nouvelles lunettes changent combien le monde bouge à chaque mouvement de tête. Le gain du RVO, l'angle dont les yeux tournent pour chaque degré de tête, doit rester juste. Quand il est faux, l'image glisse sur la rétine, et ce glissement est l'erreur à corriger."
+      zh: "一个永远不变的反射很快就会出错。眼部肌肉会随年龄变弱，新眼镜也会改变头每转一下时世界移动的距离。前庭眼反射的增益，即头每转一度眼睛转多少度，必须保持准确。增益不对时，图像会在视网膜上滑动，而这种滑动正是需要纠正的误差。"
+  - id: c2
+    body:
+      en: >-
+        The [[cerebellum]] does the retuning. It compares the command sent to the eyes with whether the image slipped,
+        and slowly nudges the gain in the brainstem up or down. With new glasses this takes hours to days, which is
+        why the world can seem to swim at first. People with cerebellar damage often can't make this adjustment.
+      fr: "C'est le [[cerebellum|cervelet]] qui réajuste. Il compare l'ordre envoyé aux yeux avec le glissement éventuel de l'image, et pousse lentement le gain du tronc cérébral vers le haut ou le bas. Avec de nouvelles lunettes, cela prend des heures à des jours : c'est pourquoi le monde peut sembler flotter au début. Les personnes atteintes au cervelet n'arrivent souvent pas à faire cet ajustement."
+      zh: "负责重新调节的是[[cerebellum|小脑]]。它把发给眼睛的指令和图像有没有滑动进行比较，再慢慢把脑干里的增益调高或调低。换新眼镜后，这需要几个小时到几天，所以一开始世界会显得有点晃。小脑受损的人往往做不到这种调节。"
+    verify: true
+questions:
+  - id: q1
+    kind: mc
+    prompt: { en: "What signal tells the cerebellum that the VOR needs retuning?", fr: "Quel signal indique au cervelet que le RVO doit être réajusté ?", zh: "什么信号告诉小脑前庭眼反射需要重新调节？" }
+    options:
+      - { id: a, text: { en: "The image slipping on the retina during head turns", fr: "Le glissement de l'image sur la rétine pendant les mouvements de tête", zh: "转头时图像在视网膜上滑动" } }
+      - { id: b, text: { en: "A sound in the cochlea", fr: "Un son dans la cochlée", zh: "耳蜗里的声音" } }
+      - { id: c, text: { en: "Tired eye muscles hurting", fr: "La douleur des muscles oculaires fatigués", zh: "疲劳的眼肌疼痛" } }
+    answer: a
+    explain: { en: "Slip means the eyes turned too much or too little.", fr: "Le glissement signifie que les yeux ont trop ou pas assez tourné.", zh: "滑动说明眼睛转多了或转少了。" }
+  - id: q2
+    kind: tfwhy
+    statement: { en: "After getting strong new glasses, the world can seem to swim for a while.", fr: "Après avoir reçu de nouvelles lunettes fortes, le monde peut sembler flotter un moment.", zh: "配了度数较高的新眼镜后，世界可能会有一阵子显得在晃。" }
+    isTrue: true
+    reasons:
+      - { id: r1, text: { en: "The old gain no longer fits, until the cerebellum retunes it.", fr: "L'ancien gain ne convient plus, jusqu'à ce que le cervelet le réajuste.", zh: "旧的增益不再合适，直到小脑把它重新调好。" } }
+      - { id: r2, text: { en: "New glasses damage the inner ear.", fr: "De nouvelles lunettes abîment l'oreille interne.", zh: "新眼镜会损伤内耳。" } }
+    answerReason: r1
+    explain: { en: "It usually settles within days.", fr: "Cela se règle en général en quelques jours.", zh: "通常几天内就会适应。" }
+    verify: true
+  - id: q3
+    kind: gap
+    prompt: { en: "The VOR's ___ is how far the eyes turn for each degree the head turns.", fr: "Le ___ du RVO, c'est l'angle dont tournent les yeux pour chaque degré de rotation de la tête.", zh: "前庭眼反射的___，是头每转一度时眼睛转动的度数。" }
+    options:
+      - { id: a, text: { en: "gain", fr: "gain", zh: "增益" } }
+      - { id: b, text: { en: "pitch", fr: "hauteur", zh: "音高" } }
+      - { id: c, text: { en: "threshold", fr: "seuil", zh: "阈值" } }
+    answer: a
+    explain: { en: "A gain of 1 means the eyes turn exactly as far as the head, the other way.", fr: "Un gain de 1 signifie que les yeux tournent exactement autant que la tête, dans l'autre sens.", zh: "增益为 1，表示眼睛朝反方向转动的角度正好等于头转动的角度。" }
+  - id: q4
+    kind: mc
+    prompt: { en: "Which part of the brain retunes the reflex?", fr: "Quelle partie du cerveau réajuste le réflexe ?", zh: "大脑的哪个部位负责重新调节这个反射？" }
+    options:
+      - { id: a, text: { en: "The cerebellum", fr: "Le cervelet", zh: "小脑" } }
+      - { id: b, text: { en: "The auditory cortex", fr: "Le cortex auditif", zh: "听觉皮层" } }
+      - { id: c, text: { en: "The cochlea", fr: "La cochlée", zh: "耳蜗" } }
+    answer: a
+    explain: { en: "The cerebellum fine-tunes movements by learning from errors.", fr: "Le cervelet affine les mouvements en apprenant de ses erreurs.", zh: "小脑通过从误差中学习来微调动作。" }

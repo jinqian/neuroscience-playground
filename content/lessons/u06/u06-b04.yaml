@@ -1,0 +1,62 @@
+id: u06-b04
+type: bite
+title: { en: "A push–pull pair", fr: "Une paire qui tire et qui pousse", zh: "一推一拉的一对" }
+sources: ["Yoked End Organs 1", "Yoked End Organs 2"]
+cards:
+  - id: c1
+    illustration: canal-pair
+    body:
+      en: >-
+        The two ears' canals work in pairs. The left and right horizontal canals sit in the same plane, facing
+        opposite ways. Turn your head to the left and the left canal fires faster while the right fires slower. The
+        brain doesn't read either side alone: it reads the difference between them. Each vertical canal pairs up with
+        one on the other side in the same way.
+      fr: "Les canaux des deux oreilles travaillent par paires. Les canaux horizontaux gauche et droit sont dans le même plan, tournés en sens inverse. Tournez la tête à gauche : le canal gauche s'active plus vite, le droit plus lentement. Le cerveau ne lit aucun côté seul : il lit la différence entre les deux. Chaque canal vertical fait de même équipe avec un canal de l'autre côté."
+      zh: "两只耳朵的半规管成对工作。左右两个水平半规管位于同一平面，朝向相反。把头向左转，左侧半规管放电变快，右侧变慢。大脑不单独读取任何一侧：它读的是两侧之差。每个垂直半规管也同样和对侧的一个半规管配对。"
+  - id: c2
+    body:
+      en: >-
+        So what if one side stops working, say after a sudden infection of the nerve, [[vestibular-neuritis]]? With the
+        head still, one side fires at its resting rate and the other is silent. To the brain that looks like a constant
+        turn towards the working side. The world spins, and the eyes keep beating. Over days to weeks, the brain
+        learns to rebalance the two sides and the spinning fades.
+      fr: "Et si un côté cesse de fonctionner, par exemple après une infection soudaine du nerf, la [[vestibular-neuritis|névrite vestibulaire]] ? Tête immobile, un côté s'active à son rythme de repos et l'autre se tait. Pour le cerveau, cela ressemble à une rotation permanente vers le côté qui fonctionne. Le monde tourne et les yeux battent sans arrêt. En quelques jours ou semaines, le cerveau apprend à rééquilibrer les deux côtés et le vertige s'estompe."
+      zh: "那么，如果一侧停止工作，比如神经突然发炎，即[[vestibular-neuritis|前庭神经炎]]，会怎样？头不动时，一侧以静息频率放电，另一侧却沉默了。在大脑看来，这就像在不停地朝正常的那一侧转。世界在旋转，眼睛也一直在跳。几天到几周后，大脑学会重新平衡两侧，旋转感就慢慢消退了。"
+    verify: true
+questions:
+  - id: q1
+    kind: mc
+    prompt: { en: "You turn your head to the right. What do the two horizontal canals do?", fr: "Vous tournez la tête à droite. Que font les deux canaux horizontaux ?", zh: "你把头向右转。两个水平半规管会怎样？" }
+    options:
+      - { id: a, text: { en: "The right fires faster, the left slower", fr: "Le droit s'active plus vite, le gauche plus lentement", zh: "右侧放电变快，左侧变慢" } }
+      - { id: b, text: { en: "The left fires faster, the right slower", fr: "Le gauche s'active plus vite, le droit plus lentement", zh: "左侧放电变快，右侧变慢" } }
+      - { id: c, text: { en: "Both fire faster", fr: "Les deux s'activent plus vite", zh: "两侧都变快" } }
+    answer: a
+    explain: { en: "The canal on the side you turn towards speeds up; its partner slows down.", fr: "Le canal du côté vers lequel on tourne accélère ; son partenaire ralentit.", zh: "朝哪边转，哪边的半规管就加快；它的搭档则变慢。" }
+  - id: q2
+    kind: tfwhy
+    statement: { en: "Losing the left inner ear makes the brain think you are turning to the right.", fr: "Perdre l'oreille interne gauche fait croire au cerveau qu'on tourne vers la droite.", zh: "失去左侧内耳，会让大脑以为你在向右转。" }
+    isTrue: true
+    reasons:
+      - { id: r1, text: { en: "Only the right side still fires, just as when turning right.", fr: "Seul le côté droit s'active encore, comme lors d'une rotation à droite.", zh: "只有右侧还在放电，就像向右转时一样。" } }
+      - { id: r2, text: { en: "The left side fires faster to make up for the loss.", fr: "Le côté gauche s'active plus vite pour compenser.", zh: "左侧会放电更快来弥补损失。" } }
+    answerReason: r1
+    explain: { en: "The brain reads the difference, and now the right side wins.", fr: "Le cerveau lit la différence, et c'est maintenant le côté droit qui l'emporte.", zh: "大脑读取两侧之差，现在右侧占了上风。" }
+  - id: q3
+    kind: gap
+    prompt: { en: "The brain works out turning from the ___ between the two sides.", fr: "Le cerveau calcule la rotation à partir de la ___ entre les deux côtés.", zh: "大脑根据两侧之间的___来判断转动。" }
+    options:
+      - { id: a, text: { en: "difference", fr: "différence", zh: "差值" } }
+      - { id: b, text: { en: "sum", fr: "somme", zh: "总和" } }
+      - { id: c, text: { en: "loudness", fr: "intensité sonore", zh: "响度" } }
+    answer: a
+    explain: { en: "Push on one side, pull on the other: the difference doubles the signal.", fr: "Pousser d'un côté, tirer de l'autre : la différence double le signal.", zh: "一侧推、一侧拉：两者之差让信号加倍。" }
+  - id: q4
+    kind: mc
+    prompt: { en: "Weeks after losing one side, why does the spinning usually fade?", fr: "Pourquoi, des semaines après la perte d'un côté, le vertige s'estompe-t-il en général ?", zh: "失去一侧几周后，为什么旋转感通常会消退？" }
+    options:
+      - { id: a, text: { en: "The brain learns to rebalance the two sides", fr: "Le cerveau apprend à rééquilibrer les deux côtés", zh: "大脑学会重新平衡两侧" } }
+      - { id: b, text: { en: "The other ear stops working too", fr: "L'autre oreille cesse aussi de fonctionner", zh: "另一只耳朵也停止工作了" } }
+      - { id: c, text: { en: "The eyes take over hearing", fr: "Les yeux prennent le relais de l'audition", zh: "眼睛接管了听觉" } }
+    answer: a
+    explain: { en: "This is called compensation; the lost side may not come back.", fr: "On parle de compensation ; le côté perdu peut ne pas revenir.", zh: "这叫作代偿；失去的那一侧未必会恢复。" }

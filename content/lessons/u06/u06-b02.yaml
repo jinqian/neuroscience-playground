@@ -1,0 +1,65 @@
+id: u06-b02
+type: bite
+title: { en: "Canals and stones", fr: "Canaux et cristaux", zh: "半规管与耳石" }
+sources: ["Canals and Otoconial Masses"]
+cards:
+  - id: c1
+    illustration: labyrinth
+    body:
+      en: >-
+        Each inner ear has three [[semicircular-canal|semicircular canals]], fluid-filled loops set at right angles to
+        each other, like the corner of a box. When the head turns, the fluid lags behind and pushes on a soft flap,
+        the [[cupula]]. Between them, the three canals catch a turn in any direction.
+      fr: "Chaque oreille interne possède trois [[semicircular-canal|canaux semi-circulaires]], des boucles remplies de liquide placées à angle droit, comme le coin d'une boîte. Quand la tête tourne, le liquide prend du retard et pousse un petit volet souple, la [[cupula|cupule]]. À eux trois, les canaux captent une rotation dans n'importe quelle direction."
+      zh: "每只内耳都有三个[[semicircular-canal|半规管]]：充满液体的环，彼此成直角，就像盒子的一个角。头转动时，液体会落后一步，推动一块柔软的小帽，即[[cupula|壶腹帽]]。三个半规管合起来，能捕捉任何方向的转动。"
+  - id: c2
+    body:
+      en: >-
+        In the middle sit two [[otolith-organ|otolith organs]], the [[utricle]] and the [[saccule]]. Their hair cells
+        sit under a gel topped with tiny crystals, the [[otoconia]]. When you tilt your head or speed up in a car, the
+        heavy crystals slide and bend the hairs. They sense gravity and straight-line movement. The
+        [[vestibular-nerve]] carries all of it to the brainstem.
+      fr: "Au milieu se trouvent deux [[otolith-organ|organes otolithiques]], l'[[utricle|utricule]] et le [[saccule]]. Leurs cellules ciliées sont couvertes d'un gel surmonté de minuscules cristaux, les [[otoconia|otoconies]]. Quand vous inclinez la tête ou qu'une voiture accélère, les cristaux, lourds, glissent et plient les cils. Ils perçoivent la pesanteur et les mouvements en ligne droite. Le [[vestibular-nerve|nerf vestibulaire]] porte tout cela au tronc cérébral."
+      zh: "中间是两个[[otolith-organ|耳石器官]]：[[utricle|椭圆囊]]和[[saccule|球囊]]。它们的毛细胞上覆盖着一层胶质，胶质上面是微小的晶体，即[[otoconia|耳石]]。当你歪头，或者坐的车加速时，较重的晶体会滑动，使纤毛弯曲。它们感受重力和直线运动。[[vestibular-nerve|前庭神经]]把这些信息都送到脑干。"
+questions:
+  - id: q1
+    kind: tap2d
+    prompt: { en: "Tap the canal that lies flat, roughly level with the ground when you stand.", fr: "Touchez le canal qui est à plat, à peu près parallèle au sol quand on est debout.", zh: "点击站立时大致与地面平行、平躺着的那个半规管。" }
+    figure: labyrinth
+    answer: horizontal-canal
+    explain: { en: "The horizontal canal senses turning the head left and right, as in shaking your head \"no\".", fr: "Le canal horizontal perçoit les rotations de la tête à gauche et à droite, comme quand on fait « non ».", zh: "水平半规管感受头向左右转动，就像摇头说“不”。" }
+  - id: q2
+    kind: match
+    prompt: { en: "Match each part to what it senses.", fr: "Associez chaque partie à ce qu'elle perçoit.", zh: "把每个部位和它感受的东西配对。" }
+    pairs:
+      - { id: p1, left: { en: "Semicircular canals", fr: "Canaux semi-circulaires", zh: "半规管" }, right: { en: "Turning of the head", fr: "Rotation de la tête", zh: "头的转动" } }
+      - { id: p2, left: { en: "Otolith organs", fr: "Organes otolithiques", zh: "耳石器官" }, right: { en: "Tilt and straight-line movement", fr: "Inclinaison et mouvement en ligne droite", zh: "倾斜和直线运动" } }
+      - { id: p3, left: { en: "Cochlea", fr: "Cochlée", zh: "耳蜗" }, right: { en: "Sound", fr: "Le son", zh: "声音" } }
+    explain: { en: "Three neighbours in one inner ear, each with its own job.", fr: "Trois voisins dans une même oreille interne, chacun son rôle.", zh: "同一只内耳里的三个邻居，各有分工。" }
+  - id: q3
+    kind: mc
+    prompt: { en: "Why are the three canals at right angles?", fr: "Pourquoi les trois canaux sont-ils à angle droit ?", zh: "为什么三个半规管互成直角？" }
+    options:
+      - { id: a, text: { en: "So that together they catch a turn in any direction", fr: "Pour qu'à eux trois ils captent une rotation dans toute direction", zh: "这样合起来能捕捉任何方向的转动" } }
+      - { id: b, text: { en: "So that each one hears a different pitch", fr: "Pour que chacun entende une hauteur différente", zh: "这样每个能听到不同的音高" } }
+      - { id: c, text: { en: "To hold the crystals in place", fr: "Pour maintenir les cristaux en place", zh: "为了把晶体固定住" } }
+    answer: a
+    explain: { en: "Any turn can be split into the three directions, like the edges of a box.", fr: "Toute rotation se décompose selon trois directions, comme les arêtes d'une boîte.", zh: "任何转动都能分解到三个方向上，就像盒子的三条棱。" }
+  - id: q4
+    kind: tfwhy
+    statement: { en: "The otolith organs can tell which way is down even when you sit perfectly still.", fr: "Les organes otolithiques savent où est le bas même quand on est parfaitement immobile.", zh: "即使你一动不动地坐着，耳石器官也能分辨哪边是下。" }
+    isTrue: true
+    reasons:
+      - { id: r1, text: { en: "Gravity keeps pulling on their heavy crystals.", fr: "La pesanteur tire sans cesse sur leurs cristaux lourds.", zh: "重力一直在拉它们那些较重的晶体。" } }
+      - { id: r2, text: { en: "Their fluid keeps flowing in a circle.", fr: "Leur liquide circule sans arrêt en cercle.", zh: "它们里面的液体一直在绕圈流动。" } }
+    answerReason: r1
+    explain: { en: "That is why you know you are tilted even with your eyes closed.", fr: "C'est pourquoi vous savez que vous êtes penché même les yeux fermés.", zh: "所以即使闭着眼，你也知道自己是歪着的。" }
+  - id: q5
+    kind: gap
+    prompt: { en: "The tiny crystals that sit on the otolith organs are called ___.", fr: "Les minuscules cristaux posés sur les organes otolithiques s'appellent les ___.", zh: "耳石器官上那些微小的晶体叫作___。" }
+    options:
+      - { id: a, text: { en: "otoconia", fr: "otoconies", zh: "耳石" } }
+      - { id: b, text: { en: "ossicles", fr: "osselets", zh: "听小骨" } }
+      - { id: c, text: { en: "cupulas", fr: "cupules", zh: "壶腹帽" } }
+    answer: a
+    explain: { en: "From the Greek for ear dust.", fr: "Du grec pour « poussière d'oreille ».", zh: "名字来自希腊语，意思是“耳朵里的尘土”。" }

@@ -5,26 +5,56 @@ sources: ["Yoked End Organs 1", "Yoked End Organs 2", "Nystagmus"]
 intro:
   - id: c1
     body:
-      en: "Temporary intro, rewritten in Task 6."
-      fr: "Introduction provisoire, réécrite à la tâche 6."
-      zh: "临时介绍，第 6 步重写。"
+      en: >-
+        A person sits on a swivel chair, seen from above. Beside them are the firing rates of their two horizontal
+        canals and a trace of where their eyes point. Spin the chair, keep it turning, then stop it, and watch how the
+        push–pull pair and the eyes respond.
+      fr: "Une personne est assise sur une chaise pivotante, vue de dessus. À côté, l'activité de ses deux canaux horizontaux et un tracé de la direction de ses yeux. Faites tourner la chaise, continuez, puis arrêtez-la, et observez comment la paire et les yeux réagissent."
+      zh: "一个人坐在转椅上，从上方看。旁边是他两个水平半规管的放电频率，以及他眼睛朝向的轨迹。让椅子转起来、保持转动，然后停下，观察这对一推一拉的半规管和眼睛如何反应。"
+  - id: c2
+    body:
+      en: >-
+        Watch the eye trace. A slow drift one way, then a quick jump back, again and again, is [[nystagmus]]. It is named
+        after its quick jump. If the motion bothers you, tick Calm view: nothing then moves on its own, and you move
+        time forward one second at a time.
+      fr: "Regardez le tracé des yeux. Une dérive lente dans un sens, puis un retour rapide, encore et encore : c'est le [[nystagmus]]. Il porte le nom de sa secousse rapide. Si le mouvement vous gêne, cochez Vue calme : plus rien ne bouge tout seul, et vous avancez le temps seconde par seconde."
+      zh: "看眼睛的轨迹。朝一边慢慢漂移，再快速跳回来，一次又一次：这就是[[nystagmus|眼球震颤]]。它按快速跳动的方向命名。如果画面的运动让你不舒服，就勾选“平静视图”：画面不会自己动，你可以一秒一秒地让时间前进。"
 sim: chair
-goal: { en: "Finish all four steps.", fr: "Terminez les quatre étapes.", zh: "完成四个步骤。" }
-simplified: { en: "Temporary.", fr: "Provisoire.", zh: "临时。" }
+goal: { en: "Finish all four steps: spin, settle and stop, name the beat, and find the patient's bad ear.", fr: "Terminez les quatre étapes : tourner, attendre puis arrêter, nommer le battement et trouver l'oreille atteinte du patient.", zh: "完成四个步骤：转动、等平静后停下、说出跳动方向，并找出病人的患耳。" }
+simplified:
+  en: >-
+    The real system also has vertical canals, and a store in the brainstem stretches the canal signal: the canal's own
+    signal fades in about 6 seconds, the felt spin in about 15 to 20. This Lab shortens both to a few seconds and slows
+    the drawn eye drift so you can see it. After losing one side, the brain compensates over days to weeks, which the
+    Lab leaves out.
+  fr: "Le vrai système a aussi des canaux verticaux, et une réserve dans le tronc cérébral prolonge le signal des canaux : le signal du canal lui-même s'éteint en 6 secondes environ, la rotation ressentie en 15 à 20. Ce Labo raccourcit les deux à quelques secondes et ralentit la dérive dessinée des yeux pour qu'on la voie. Après la perte d'un côté, le cerveau compense en quelques jours à semaines, ce que le Labo laisse de côté."
+  zh: "真实的系统还有垂直半规管，而且脑干里有一种“储存”机制会把半规管的信号拉长：半规管本身的信号大约 6 秒就消退了，而感觉到的旋转能持续约 15 到 20 秒。本实验把两者都缩短到几秒，还放慢了画出来的眼睛漂移，好让你看清。失去一侧后，大脑会在几天到几周内代偿，本实验没有表现这一点。"
 reflection:
   - id: q1
     kind: mc
-    prompt: { en: "Temporary?", fr: "Provisoire ?", zh: "临时？" }
+    prompt: { en: "During a long, steady spin, why does the feeling of turning fade?", fr: "Pendant une longue rotation régulière, pourquoi la sensation de tourner s'estompe-t-elle ?", zh: "长时间匀速转动时，为什么转动的感觉会消退？" }
     options:
-      - { id: a, text: { en: "Yes", fr: "Oui", zh: "是" } }
-      - { id: b, text: { en: "No", fr: "Non", zh: "否" } }
+      - { id: a, text: { en: "The canals report changes in speed, not steady turning", fr: "Les canaux signalent les changements de vitesse, pas une rotation régulière", zh: "半规管报告的是速度的变化，而不是匀速转动" } }
+      - { id: b, text: { en: "The hair cells run out of energy", fr: "Les cellules ciliées manquent d'énergie", zh: "毛细胞的能量耗尽了" } }
+      - { id: c, text: { en: "The eyes close", fr: "Les yeux se ferment", zh: "眼睛闭上了" } }
     answer: a
-    explain: { en: "Yes.", fr: "Oui.", zh: "是。" }
+    explain: { en: "Once the fluid catches up with the canal, nothing bends the flap any more.", fr: "Une fois que le liquide a rattrapé le canal, plus rien ne plie la cupule.", zh: "液体一旦赶上半规管的转动，就不再有东西推动壶腹帽了。" }
+    verify: true
   - id: q2
+    kind: tfwhy
+    statement: { en: "Right after stopping a spin to the left, you feel as if you are turning to the right.", fr: "Juste après l'arrêt d'une rotation vers la gauche, on a l'impression de tourner vers la droite.", zh: "向左转的椅子刚停下时，你会觉得自己在向右转。" }
+    isTrue: true
+    reasons:
+      - { id: r1, text: { en: "Stopping is a change in speed the other way, so the canals report a turn to the right.", fr: "S'arrêter est un changement de vitesse dans l'autre sens : les canaux signalent une rotation vers la droite.", zh: "停下是反方向的速度变化，所以半规管报告向右转。" } }
+      - { id: r2, text: { en: "The chair keeps turning a little after it stops.", fr: "La chaise continue de tourner un peu après l'arrêt.", zh: "椅子停下后还会再转一点点。" } }
+    answerReason: r1
+    explain: { en: "And the eyes beat to the right too, named by their quick jump.", fr: "Et les yeux battent eux aussi vers la droite, nommés d'après leur secousse rapide.", zh: "眼睛也向右跳，这是按快速跳动的方向来命名的。" }
+  - id: q3
     kind: mc
-    prompt: { en: "Temporary 2?", fr: "Provisoire 2 ?", zh: "临时 2？" }
+    prompt: { en: "A patient's eyes beat to the left while they sit still. Which inner ear has probably stopped working?", fr: "Les yeux d'un patient battent vers la gauche alors qu'il est immobile. Quelle oreille interne a probablement cessé de fonctionner ?", zh: "一位病人静坐时眼睛向左跳。哪一侧内耳可能停止工作了？" }
     options:
-      - { id: a, text: { en: "Yes", fr: "Oui", zh: "是" } }
-      - { id: b, text: { en: "No", fr: "Non", zh: "否" } }
+      - { id: a, text: { en: "The right", fr: "La droite", zh: "右侧" } }
+      - { id: b, text: { en: "The left", fr: "La gauche", zh: "左侧" } }
+      - { id: c, text: { en: "Neither: that is normal", fr: "Aucune : c'est normal", zh: "都没有：这是正常的" } }
     answer: a
-    explain: { en: "Yes.", fr: "Oui.", zh: "是。" }
+    explain: { en: "The eyes beat towards the working side, away from the bad ear.", fr: "Les yeux battent vers le côté qui fonctionne, à l'opposé de l'oreille atteinte.", zh: "眼睛朝正常的一侧跳，背离患耳。" }

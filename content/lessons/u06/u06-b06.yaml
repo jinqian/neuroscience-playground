@@ -1,0 +1,58 @@
+id: u06-b06
+type: bite
+title: { en: "When the senses disagree", fr: "Quand les sens ne sont pas d'accord", zh: "当感觉彼此不一致" }
+sources: ["Visual Integration"]
+cards:
+  - id: c1
+    body:
+      en: >-
+        Your brain never trusts balance alone. It blends three reports: the inner ear, the eyes, and the body's sense of
+        its own position, [[proprioception]], from muscles, joints and the soles of the feet. When they agree, you feel
+        steady. When one is missing, such as walking in the dark, the others must carry more of the load.
+      fr: "Votre cerveau ne se fie jamais à l'équilibre seul. Il mélange trois rapports : l'oreille interne, les yeux et le sens de la position du corps, la [[proprioception]], qui vient des muscles, des articulations et de la plante des pieds. Quand ils concordent, on se sent stable. Quand l'un manque, par exemple en marchant dans le noir, les autres doivent en porter davantage."
+      zh: "大脑从不只信平衡感。它把三份报告融合在一起：内耳、眼睛，以及身体对自身位置的感觉，即来自肌肉、关节和脚底的[[proprioception|本体感觉]]。三者一致时，你会觉得很稳。缺了一个，比如在黑暗中走路，其他几个就要多承担一些。"
+  - id: c2
+    body:
+      en: >-
+        When they disagree, trouble follows. Reading in a moving car, your eyes see a still page while your inner ear
+        feels the bumps and turns. That clash is a likely cause of [[motion-sickness]]. And when the train beside yours
+        pulls away, your eyes can convince you that you are moving, even though your inner ear feels nothing.
+      fr: "Quand ils ne sont pas d'accord, les ennuis commencent. En lisant dans une voiture, vos yeux voient une page immobile tandis que votre oreille interne sent les secousses et les virages. Ce conflit est une cause probable du [[motion-sickness|mal des transports]]. Et quand le train d'à côté démarre, vos yeux peuvent vous convaincre que c'est vous qui bougez, alors que votre oreille interne ne sent rien."
+      zh: "三者不一致时，麻烦就来了。在行驶的车里看书，你的眼睛看到的是静止的书页，而内耳感到颠簸和转弯。这种冲突很可能是[[motion-sickness|晕动病]]的原因。旁边的火车开动时，眼睛也会让你相信是自己在动，尽管内耳什么也没感觉到。"
+    verify: true
+questions:
+  - id: q1
+    kind: match
+    prompt: { en: "Match each source to what it reports.", fr: "Associez chaque source à ce qu'elle rapporte.", zh: "把每个信息来源和它报告的内容配对。" }
+    pairs:
+      - { id: p1, left: { en: "Inner ear", fr: "Oreille interne", zh: "内耳" }, right: { en: "Head turning, tilt and gravity", fr: "Rotation, inclinaison et pesanteur", zh: "头的转动、倾斜和重力" } }
+      - { id: p2, left: { en: "Eyes", fr: "Yeux", zh: "眼睛" }, right: { en: "How the scene moves around you", fr: "Comment la scène bouge autour de vous", zh: "周围景物如何移动" } }
+      - { id: p3, left: { en: "Proprioception", fr: "Proprioception", zh: "本体感觉" }, right: { en: "Where your limbs and feet are", fr: "Où sont vos membres et vos pieds", zh: "四肢和双脚在哪里" } }
+    explain: { en: "The brain blends all three into one sense of balance.", fr: "Le cerveau fond les trois en un seul sens de l'équilibre.", zh: "大脑把三者融合成一种平衡感。" }
+  - id: q2
+    kind: mc
+    prompt: { en: "Why might reading in a car make you feel sick?", fr: "Pourquoi lire en voiture peut-il donner mal au cœur ?", zh: "为什么在车里看书可能让人恶心？" }
+    options:
+      - { id: a, text: { en: "The eyes say still while the inner ear says moving", fr: "Les yeux disent « immobile » quand l'oreille interne dit « en mouvement »", zh: "眼睛说“静止”，内耳却说“在动”" } }
+      - { id: b, text: { en: "Reading tires the inner ear", fr: "Lire fatigue l'oreille interne", zh: "看书让内耳疲劳" } }
+      - { id: c, text: { en: "The page is too close to focus on", fr: "La page est trop proche pour faire la mise au point", zh: "书离得太近，无法对焦" } }
+    answer: a
+    explain: { en: "Looking out at the road lets the eyes agree with the inner ear again.", fr: "Regarder la route permet aux yeux d'être de nouveau d'accord avec l'oreille interne.", zh: "望向窗外的路，能让眼睛和内耳重新一致。" }
+  - id: q3
+    kind: tfwhy
+    statement: { en: "Standing on one leg is harder with your eyes closed.", fr: "Tenir sur une jambe est plus difficile les yeux fermés.", zh: "闭上眼睛单腿站立会更难。" }
+    isTrue: true
+    reasons:
+      - { id: r1, text: { en: "One of the three reports is gone, so the others must do more.", fr: "L'un des trois rapports a disparu, les autres doivent en faire plus.", zh: "三份报告少了一份，其余的就要承担更多。" } }
+      - { id: r2, text: { en: "Closing the eyes switches off the inner ear.", fr: "Fermer les yeux éteint l'oreille interne.", zh: "闭眼会关掉内耳。" } }
+    answerReason: r1
+    explain: { en: "Try it, safely, next to a wall.", fr: "Essayez-le, prudemment, près d'un mur.", zh: "可以靠着墙小心试一试。" }
+  - id: q4
+    kind: mc
+    prompt: { en: "Your train is still, but the one beside it pulls away, and you feel you are moving. Which sense fooled you?", fr: "Votre train est à l'arrêt, mais celui d'à côté démarre et vous croyez avancer. Quel sens vous a trompé ?", zh: "你的火车停着，旁边的火车开动了，你却觉得自己在动。是哪种感觉骗了你？" }
+    options:
+      - { id: a, text: { en: "Vision", fr: "La vue", zh: "视觉" } }
+      - { id: b, text: { en: "The inner ear", fr: "L'oreille interne", zh: "内耳" } }
+      - { id: c, text: { en: "Hearing", fr: "L'ouïe", zh: "听觉" } }
+    answer: a
+    explain: { en: "A large moving scene can make you feel self-motion, even with a still inner ear.", fr: "Une grande scène en mouvement peut donner l'impression de bouger soi-même, même si l'oreille interne est immobile.", zh: "大片移动的景物能让你觉得自己在动，即使内耳没有感觉到运动。" }

@@ -1,0 +1,59 @@
+id: u06-b03
+type: bite
+title: { en: "One cell, two directions", fr: "Une cellule, deux sens", zh: "一个细胞，两个方向" }
+sources: ["Hair Cell Orientation"]
+cards:
+  - id: c1
+    illustration: hair-cell-direction
+    body:
+      en: >-
+        Balance runs on [[hair-cell|hair cells]], like hearing. Each has a staircase of hairs, short to tall. At rest
+        it fires its nerve at a steady rate. Bend the hairs towards the tallest one and it fires faster; bend them the
+        other way and it fires slower. So one cell reports two opposite directions, with no movement as the middle.
+      fr: "L'équilibre repose sur des [[hair-cell|cellules ciliées]], comme l'audition. Chacune porte un escalier de cils, du plus court au plus haut. Au repos, elle active son nerf à un rythme régulier. Pliez les cils vers le plus haut, elle s'active plus vite ; dans l'autre sens, plus lentement. Une seule cellule signale donc deux sens opposés, l'immobilité étant le milieu."
+      zh: "平衡和听觉一样，依靠[[hair-cell|毛细胞]]。每个毛细胞顶上有一排由短到高的纤毛，像台阶一样。静息时，它以稳定的频率让神经放电。把纤毛朝最高的那根弯，它就放电更快；朝另一边弯，放电就更慢。所以一个细胞就能报告两个相反的方向，不动则居中。"
+  - id: c2
+    body:
+      en: >-
+        In each canal, all the hair cells face the same way, so the whole canal speaks for one turning direction and
+        its opposite. In the otolith organs, the cells face many directions, fanned out across the surface. Whichever
+        way the head tilts, some cells fire faster and others slower, and the pattern tells the brain which way.
+      fr: "Dans chaque canal, toutes les cellules ciliées regardent dans le même sens : le canal entier parle pour un sens de rotation et son contraire. Dans les organes otolithiques, les cellules regardent dans de nombreuses directions, en éventail. Quel que soit le sens où la tête s'incline, certaines cellules s'activent plus vite et d'autres plus lentement, et ce motif indique au cerveau la direction."
+      zh: "在每个半规管里，所有毛细胞都朝同一个方向，所以整个半规管代表一个转动方向及其反方向。在耳石器官里，细胞朝向许多方向，像扇子一样铺开。无论头朝哪边倾斜，总有一些细胞放电变快、另一些变慢，这种模式告诉大脑倾斜的方向。"
+questions:
+  - id: q1
+    kind: mc
+    prompt: { en: "A hair cell's hairs are bent away from the tallest hair. What happens to its firing?", fr: "Les cils d'une cellule ciliée sont pliés à l'opposé du plus haut. Que devient son activité ?", zh: "毛细胞的纤毛朝背离最高纤毛的方向弯曲。它的放电会怎样？" }
+    options:
+      - { id: a, text: { en: "It slows down", fr: "Elle ralentit", zh: "变慢" } }
+      - { id: b, text: { en: "It speeds up", fr: "Elle accélère", zh: "变快" } }
+      - { id: c, text: { en: "It stays the same", fr: "Elle ne change pas", zh: "不变" } }
+    answer: a
+    explain: { en: "Towards the tallest: faster. Away: slower.", fr: "Vers le plus haut : plus vite. À l'opposé : plus lentement.", zh: "朝最高的弯：更快；背离：更慢。" }
+  - id: q2
+    kind: tfwhy
+    statement: { en: "A balance hair cell is silent until the head moves.", fr: "Une cellule ciliée de l'équilibre reste muette tant que la tête ne bouge pas.", zh: "平衡毛细胞在头不动时是沉默的。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "It fires steadily at rest, so it can signal both faster and slower.", fr: "Elle s'active régulièrement au repos, ce qui lui permet de signaler plus vite et plus lent.", zh: "它在静息时就稳定放电，所以既能报告“更快”也能报告“更慢”。" } }
+      - { id: r2, text: { en: "It only fires when you hear a sound.", fr: "Elle ne s'active que quand on entend un son.", zh: "它只在听到声音时放电。" } }
+    answerReason: r1
+    explain: { en: "A steady resting rate is what lets one cell report two directions.", fr: "C'est ce rythme de repos qui permet à une seule cellule de signaler deux sens.", zh: "正是静息时的稳定放电，让一个细胞能报告两个方向。" }
+  - id: q3
+    kind: mc
+    prompt: { en: "Why do the otolith organs have hair cells facing many directions?", fr: "Pourquoi les organes otolithiques ont-ils des cellules ciliées orientées dans de nombreuses directions ?", zh: "为什么耳石器官里的毛细胞朝向许多方向？" }
+    options:
+      - { id: a, text: { en: "So the pattern of faster and slower cells shows which way the head tilts", fr: "Pour que le motif des cellules plus rapides et plus lentes indique le sens de l'inclinaison", zh: "这样快慢不同的细胞组成的模式就能显示头朝哪边倾斜" } }
+      - { id: b, text: { en: "So they can hear high and low pitches", fr: "Pour entendre les aigus et les graves", zh: "这样能听到高音和低音" } }
+      - { id: c, text: { en: "So that some of them can rest while others work", fr: "Pour que certaines se reposent pendant que d'autres travaillent", zh: "这样一些细胞休息时另一些可以工作" } }
+    answer: a
+    explain: { en: "A tilt in any direction gives its own pattern.", fr: "Chaque direction d'inclinaison donne son propre motif.", zh: "每个方向的倾斜都会产生独特的模式。" }
+  - id: q4
+    kind: gap
+    prompt: { en: "In a semicircular canal, all the hair cells face ___.", fr: "Dans un canal semi-circulaire, toutes les cellules ciliées regardent ___.", zh: "在一个半规管里，所有毛细胞都朝向___。" }
+    options:
+      - { id: a, text: { en: "the same way", fr: "dans le même sens", zh: "同一个方向" } }
+      - { id: b, text: { en: "every way", fr: "dans tous les sens", zh: "各个方向" } }
+      - { id: c, text: { en: "the eardrum", fr: "le tympan", zh: "鼓膜" } }
+    answer: a
+    explain: { en: "So one canal reports one turning direction and its opposite.", fr: "Un canal signale donc un sens de rotation et son contraire.", zh: "所以一个半规管报告一个转动方向及其反方向。" }

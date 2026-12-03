@@ -1,0 +1,67 @@
+id: u06-b10
+type: bite
+title: { en: "Four ways to move the eyes", fr: "Quatre façons de bouger les yeux", zh: "眼睛的四种运动" }
+sources: ["Eye Movements", "Saccades", "Saccade Circuits", "Controlling Saccades"]
+cards:
+  - id: c1
+    illustration: eye-movements
+    body:
+      en: >-
+        Only the small centre of the retina, the [[fovea]], sees fine detail, so the eyes keep moving to aim it.
+        [[saccade|Saccades]] are quick jumps from one point to the next, several a second as you read.
+        [[smooth-pursuit]] follows a moving target. [[vergence]] turns both eyes in or out for near and far. And the VOR
+        holds the gaze still while the head moves.
+      fr: "Seul le petit centre de la rétine, la [[fovea|fovéa]], voit les détails fins : les yeux bougent sans cesse pour la viser. Les [[saccade|saccades]] sont des sauts rapides d'un point à l'autre, plusieurs par seconde quand on lit. La [[smooth-pursuit|poursuite lente]] suit une cible qui bouge. La [[vergence]] tourne les deux yeux vers l'intérieur ou l'extérieur, de près ou de loin. Et le RVO garde le regard fixe quand la tête bouge."
+      zh: "只有视网膜中央一小块，即[[fovea|中央凹]]，能看清细节，所以眼睛要不停地移动来对准目标。[[saccade|扫视]]是从一点到下一点的快速跳动，阅读时每秒好几次。[[smooth-pursuit|平滑追踪]]跟随移动的目标。[[vergence|辐辏]]让双眼向内或向外转，以看近或看远。前庭眼反射则在头动时让视线保持不动。"
+  - id: c2
+    body:
+      en: >-
+        Saccades are planned in the cortex, by the [[frontal-eye-field|frontal eye fields]], and triggered through the
+        [[superior-colliculus]], two bumps on the back of the midbrain that turn the eyes and head towards what catches
+        your attention. Try moving your eyes smoothly across an empty wall: you can't. Without a target to follow, they
+        jump in saccades.
+      fr: "Les saccades sont planifiées dans le cortex, par les [[frontal-eye-field|champs oculomoteurs frontaux]], et déclenchées par le [[superior-colliculus|colliculus supérieur]], deux bosses à l'arrière du mésencéphale qui tournent les yeux et la tête vers ce qui attire l'attention. Essayez de bouger les yeux en douceur le long d'un mur vide : impossible. Sans cible à suivre, ils sautent par saccades."
+      zh: "扫视由皮层里的[[frontal-eye-field|额叶眼区]]来计划，再通过[[superior-colliculus|上丘]]来触发。上丘是中脑背面的两个隆起，能让眼睛和头转向吸引注意的东西。试着让眼睛平稳地扫过一面空墙：你做不到。没有可以跟随的目标时，眼睛只会一跳一跳地扫视。"
+    verify: true
+questions:
+  - id: q1
+    kind: match
+    prompt: { en: "Match each eye movement to what it does.", fr: "Associez chaque mouvement des yeux à son rôle.", zh: "把每种眼球运动和它的作用配对。" }
+    pairs:
+      - { id: p1, left: { en: "Saccade", fr: "Saccade", zh: "扫视" }, right: { en: "A quick jump to a new point", fr: "Un saut rapide vers un nouveau point", zh: "快速跳到新的一点" } }
+      - { id: p2, left: { en: "Smooth pursuit", fr: "Poursuite lente", zh: "平滑追踪" }, right: { en: "Following a moving target", fr: "Suivre une cible qui bouge", zh: "跟随移动的目标" } }
+      - { id: p3, left: { en: "Vergence", fr: "Vergence", zh: "辐辏" }, right: { en: "Turning both eyes in for something near", fr: "Tourner les deux yeux vers l'intérieur pour un objet proche", zh: "看近处时双眼向内转" } }
+      - { id: p4, left: { en: "VOR", fr: "RVO", zh: "前庭眼反射" }, right: { en: "Holding the gaze still while the head turns", fr: "Garder le regard fixe pendant que la tête tourne", zh: "头转动时保持视线不动" } }
+    explain: { en: "Four tools, one aim: keep the fovea on what matters.", fr: "Quatre outils, un seul but : garder la fovéa sur ce qui compte.", zh: "四种工具，一个目的：让中央凹对准重要的东西。" }
+  - id: q2
+    kind: tap3d
+    prompt: { en: "Find the superior colliculus.", fr: "Trouvez le colliculus supérieur.", zh: "找到上丘。" }
+    structure: superior-colliculus
+    explain: { en: "Two bumps on the back of the midbrain, just above the inferior colliculi you met in hearing.", fr: "Deux bosses à l'arrière du mésencéphale, juste au-dessus des colliculus inférieurs vus avec l'audition.", zh: "中脑背面的两个隆起，就在讲听觉时见过的下丘正上方。" }
+  - id: q3
+    kind: tfwhy
+    statement: { en: "With nothing to follow, you can sweep your eyes smoothly across a blank wall.", fr: "Sans rien à suivre, on peut balayer un mur vide d'un mouvement des yeux fluide.", zh: "没有东西可跟随时，你也能让眼睛平稳地扫过一面空墙。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "Smooth pursuit needs a moving target; without one, the eyes jump in saccades.", fr: "La poursuite lente a besoin d'une cible qui bouge ; sans elle, les yeux sautent par saccades.", zh: "平滑追踪需要一个移动的目标；没有它，眼睛只会扫视跳动。" } }
+      - { id: r2, text: { en: "The eyes can't move at all without a target.", fr: "Les yeux ne peuvent pas bouger du tout sans cible.", zh: "没有目标，眼睛根本动不了。" } }
+    answerReason: r1
+    explain: { en: "Try it with a finger to follow, then without.", fr: "Essayez avec un doigt à suivre, puis sans.", zh: "可以先跟着手指试，再不跟手指试一试。" }
+  - id: q4
+    kind: mc
+    prompt: { en: "Why do the eyes need to move at all to see detail?", fr: "Pourquoi les yeux doivent-ils bouger pour voir les détails ?", zh: "为什么眼睛必须移动才能看清细节？" }
+    options:
+      - { id: a, text: { en: "Only the small fovea sees fine detail", fr: "Seule la petite fovéa voit les détails fins", zh: "只有很小的中央凹能看清细节" } }
+      - { id: b, text: { en: "The retina only works while moving", fr: "La rétine ne fonctionne qu'en mouvement", zh: "视网膜只在移动时工作" } }
+      - { id: c, text: { en: "To keep the eye muscles warm", fr: "Pour garder les muscles des yeux au chaud", zh: "为了让眼肌保持温暖" } }
+    answer: a
+    explain: { en: "Each saccade brings a new spot onto the fovea.", fr: "Chaque saccade amène un nouvel endroit sur la fovéa.", zh: "每次扫视都会把新的位置带到中央凹上。" }
+  - id: q5
+    kind: gap
+    prompt: { en: "Saccades are planned by the frontal eye fields and triggered through the ___.", fr: "Les saccades sont planifiées par les champs oculomoteurs frontaux et déclenchées par le ___.", zh: "扫视由额叶眼区计划，再通过___来触发。" }
+    options:
+      - { id: a, text: { en: "superior colliculus", fr: "colliculus supérieur", zh: "上丘" } }
+      - { id: b, text: { en: "cochlea", fr: "cochlée", zh: "耳蜗" } }
+      - { id: c, text: { en: "utricle", fr: "utricule", zh: "椭圆囊" } }
+    answer: a
+    explain: { en: "It turns the eyes and head towards what catches your attention.", fr: "Il tourne les yeux et la tête vers ce qui attire l'attention.", zh: "它让眼睛和头转向吸引注意的东西。" }

@@ -1,0 +1,61 @@
+id: u06-b07
+type: bite
+title: { en: "The fastest reflex", fr: "Le réflexe le plus rapide", zh: "最快的反射" }
+sources: ["The VOR Is Fast", "Horizontal VOR Circuitry"]
+cards:
+  - id: c1
+    illustration: vor-arc
+    body:
+      en: >-
+        Every step you take jolts your head, yet the world doesn't bounce. The [[vestibulo-ocular-reflex]] (VOR) turns
+        your eyes the opposite way to your head, by the same amount, so the image stays put on the retina. It starts
+        within about 10 milliseconds of the head moving, faster than any image could be processed.
+      fr: "Chaque pas secoue votre tête, et pourtant le monde ne sautille pas. Le [[vestibulo-ocular-reflex|réflexe vestibulo-oculaire]] (RVO) tourne vos yeux dans le sens opposé à la tête, d'autant, pour que l'image reste en place sur la rétine. Il démarre environ 10 millisecondes après le mouvement de la tête, plus vite que le traitement de n'importe quelle image."
+      zh: "你每走一步，头都会被颠一下，可世界并不会跟着晃。[[vestibulo-ocular-reflex|前庭眼反射]]（VOR）让眼睛朝与头相反的方向转动相同的角度，使图像在视网膜上保持不动。头一动，它大约 10 毫秒内就启动了，比处理任何图像都快。"
+    verify: true
+  - id: c2
+    body:
+      en: >-
+        It is fast because the path is short: three neurons. A nerve cell from the canal excites a cell in the
+        [[vestibular-nucleus]] in the brainstem. That cell crosses over to the [[abducens-nucleus]], whose motor neurons
+        pull the eye outward. Turn your head left: the left canal speeds up, and both eyes are pulled to the right.
+      fr: "Il est rapide parce que le chemin est court : trois neurones. Une cellule nerveuse du canal excite une cellule du [[vestibular-nucleus|noyau vestibulaire]] dans le tronc cérébral. Celle-ci traverse jusqu'au [[abducens-nucleus|noyau du nerf abducens]], dont les motoneurones tirent l'œil vers l'extérieur. Tournez la tête à gauche : le canal gauche accélère, et les deux yeux sont tirés vers la droite."
+      zh: "它之所以快，是因为通路很短：只有三个神经元。来自半规管的神经细胞兴奋脑干里[[vestibular-nucleus|前庭核]]的一个细胞。这个细胞越过中线，到达[[abducens-nucleus|展神经核]]，那里的运动神经元把眼睛向外拉。把头向左转：左侧半规管加快，双眼都被拉向右边。"
+questions:
+  - id: q1
+    kind: order
+    prompt: { en: "Put the reflex in order, from the ear to the eye.", fr: "Remettez le réflexe dans l'ordre, de l'oreille à l'œil.", zh: "按从耳朵到眼睛的顺序排列这个反射。" }
+    steps:
+      - { id: s1, text: { en: "Hair cells in the canal", fr: "Cellules ciliées du canal", zh: "半规管里的毛细胞" } }
+      - { id: s2, text: { en: "Nerve cell from the inner ear", fr: "Cellule nerveuse de l'oreille interne", zh: "来自内耳的神经细胞" } }
+      - { id: s3, text: { en: "Vestibular nucleus cell", fr: "Cellule du noyau vestibulaire", zh: "前庭核细胞" } }
+      - { id: s4, text: { en: "Eye-muscle motor neuron", fr: "Motoneurone d'un muscle de l'œil", zh: "眼肌运动神经元" } }
+      - { id: s5, text: { en: "Eye muscle", fr: "Muscle de l'œil", zh: "眼肌" } }
+    explain: { en: "Three neurons between the canal and the muscle make it very fast.", fr: "Trois neurones entre le canal et le muscle : c'est ce qui le rend si rapide.", zh: "半规管和肌肉之间只有三个神经元，所以非常快。" }
+  - id: q2
+    kind: mc
+    prompt: { en: "You shake your head while reading a page held still, then hold your head still while someone shakes the page. Which is easier to read?", fr: "Vous secouez la tête en lisant une page immobile, puis gardez la tête immobile pendant qu'on secoue la page. Qu'est-ce qui est le plus facile à lire ?", zh: "你摇着头读一页静止的纸，然后头不动、别人摇晃这页纸。哪种情况更容易读？" }
+    options:
+      - { id: a, text: { en: "Shaking your own head", fr: "Quand on secoue sa propre tête", zh: "自己摇头时" } }
+      - { id: b, text: { en: "The page being shaken", fr: "Quand c'est la page qu'on secoue", zh: "纸被摇晃时" } }
+      - { id: c, text: { en: "Both are the same", fr: "C'est pareil", zh: "两者一样" } }
+    answer: a
+    explain: { en: "The fast VOR steadies the eyes against your own head movement; following a shaking page relies on vision, which is far slower.", fr: "Le RVO, rapide, stabilise les yeux contre vos propres mouvements de tête ; suivre une page secouée dépend de la vue, bien plus lente.", zh: "快速的前庭眼反射能抵消自己头部的运动；而追随被摇晃的纸要靠视觉，慢得多。" }
+  - id: q3
+    kind: tfwhy
+    statement: { en: "When the head turns left, a working VOR turns the eyes to the left too.", fr: "Quand la tête tourne à gauche, un RVO qui fonctionne tourne aussi les yeux à gauche.", zh: "头向左转时，正常的前庭眼反射也会让眼睛向左转。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "It turns them the other way, to the right, so the gaze stays on target.", fr: "Il les tourne dans l'autre sens, à droite, pour que le regard reste sur la cible.", zh: "它让眼睛朝另一边，也就是向右转，使视线停留在目标上。" } }
+      - { id: r2, text: { en: "It keeps the eyes completely still in the head.", fr: "Il garde les yeux complètement immobiles dans la tête.", zh: "它让眼睛在眼眶里完全不动。" } }
+    answerReason: r1
+    explain: { en: "Head one way, eyes the other: that is what keeps the world steady.", fr: "La tête d'un côté, les yeux de l'autre : c'est ce qui garde le monde stable.", zh: "头朝一边，眼睛朝另一边：这样世界才保持稳定。" }
+  - id: q4
+    kind: gap
+    prompt: { en: "In the brainstem, the reflex passes through the ___ nucleus.", fr: "Dans le tronc cérébral, le réflexe passe par le noyau ___.", zh: "在脑干里，这个反射经过___核。" }
+    options:
+      - { id: a, text: { en: "vestibular", fr: "vestibulaire", zh: "前庭" } }
+      - { id: b, text: { en: "red", fr: "rouge", zh: "红" } }
+      - { id: c, text: { en: "geniculate", fr: "géniculé", zh: "膝状" } }
+    answer: a
+    explain: { en: "The vestibular nuclei receive the balance nerve's signals.", fr: "Les noyaux vestibulaires reçoivent les signaux du nerf de l'équilibre.", zh: "前庭核接收平衡神经的信号。" }

@@ -1,30 +1,49 @@
 id: u06-lab-vor
 type: lab
-title: { en: "Reflex tuner", fr: "Réglage du réflexe", zh: "调节反射" }
-sources: ["Yoked End Organs 1", "Yoked End Organs 2", "Nystagmus"]
+title: { en: "The reflex tuner", fr: "Le réglage du réflexe", zh: "调节反射" }
+sources: ["The VOR Is Fast", "Adapting the VOR"]
 intro:
   - id: c1
     body:
-      en: "Temporary intro, rewritten in Task 6."
-      fr: "Introduction provisoire, réécrite à la tâche 6."
-      zh: "临时介绍，第 6 步重写。"
+      en: >-
+        A head turns left and right in a steady rhythm. Its eyes counter-turn by the reflex's gain times the head's
+        turn. Beside it is what the eye sees: a letter. If the gain is right, the letter stays sharp and still. If not,
+        the image slips across the retina and the letter smears.
+      fr: "Une tête tourne à gauche et à droite à un rythme régulier. Ses yeux tournent en sens inverse, du gain du réflexe multiplié par la rotation de la tête. À côté, ce que voit l'œil : une lettre. Si le gain est juste, la lettre reste nette et immobile. Sinon, l'image glisse sur la rétine et la lettre se brouille."
+      zh: "一个头以稳定的节奏左右转动。它的眼睛反向转动，转动量等于反射的增益乘以头的转动量。旁边是眼睛看到的东西：一个字母。增益合适时，字母清晰、不动；不合适时，图像在视网膜上滑动，字母就变模糊。"
+  - id: c2
+    body:
+      en: >-
+        Strong magnifying glasses make the world move more for each turn of the head, so the eyes must turn more. Who
+        retunes the reflex? The [[cerebellum]], with practice. If the moving picture bothers you, tick Calm view: then
+        slip is shown as an arrow and a number, and you move time forward yourself.
+      fr: "De fortes lunettes grossissantes font bouger le monde davantage à chaque mouvement de tête : les yeux doivent tourner plus. Qui réajuste le réflexe ? Le [[cerebellum|cervelet]], par l'entraînement. Si l'image en mouvement vous gêne, cochez Vue calme : le glissement s'affiche alors par une flèche et un nombre, et c'est vous qui faites avancer le temps."
+      zh: "高倍放大镜会让头每转一下时世界移动得更多，所以眼睛必须转得更多。是谁重新调节这个反射的？是[[cerebellum|小脑]]，通过练习。如果运动的画面让你不舒服，就勾选“平静视图”：滑动会以箭头和数字显示，由你自己让时间前进。"
 sim: vor
-goal: { en: "Finish all three tasks.", fr: "Terminez les quatre étapes.", zh: "完成四个步骤。" }
-simplified: { en: "Temporary.", fr: "Provisoire.", zh: "临时。" }
+goal: { en: "Finish all three tasks: steady the image, set the gain for the new glasses, and let the brain learn it.", fr: "Terminez les trois tâches : stabiliser l'image, régler le gain pour les nouvelles lunettes, et laisser le cerveau l'apprendre.", zh: "完成三个任务：让图像稳定、为新眼镜调好增益，并让大脑自己学会。" }
+simplified:
+  en: >-
+    The real reflex works in three dimensions, and its gain also depends on how fast the head moves. Everyday
+    prescription glasses change the needed gain by only a few percent; this Lab's 1.5 is exaggerated so you can see
+    the effect. And real adaptation takes hours to days of wearing the glasses, not a few presses.
+  fr: "Le vrai réflexe fonctionne en trois dimensions, et son gain dépend aussi de la vitesse de la tête. Des lunettes de correction ordinaires ne changent le gain nécessaire que de quelques pour cent ; le 1,5 de ce Labo est exagéré pour qu'on voie l'effet. Et la vraie adaptation demande des heures à des jours de port des lunettes, pas quelques pressions."
+  zh: "真实的反射在三维空间里工作，它的增益还取决于头转动的快慢。日常的矫正眼镜只会让所需增益改变百分之几；本实验的 1.5 是夸大的，好让你看到效果。而且真正的适应需要戴着眼镜几个小时到几天，而不是按几下按钮。"
 reflection:
   - id: q1
     kind: mc
-    prompt: { en: "Temporary?", fr: "Provisoire ?", zh: "临时？" }
+    prompt: { en: "The gain is too low. Which way does the image slip?", fr: "Le gain est trop faible. Dans quel sens l'image glisse-t-elle ?", zh: "增益太低时，图像朝哪个方向滑动？" }
     options:
-      - { id: a, text: { en: "Yes", fr: "Oui", zh: "是" } }
-      - { id: b, text: { en: "No", fr: "Non", zh: "否" } }
+      - { id: a, text: { en: "Against the head's turn: the eyes turn too little, so the gaze is carried along", fr: "À contre-sens de la tête : les yeux ne tournent pas assez, le regard est entraîné", zh: "与头的转动方向相反：眼睛转得太少，视线被头带着走" } }
+      - { id: b, text: { en: "With the head's turn: the eyes turn too far", fr: "Dans le sens de la tête : les yeux tournent trop", zh: "与头的转动方向相同：眼睛转得太多" } }
+      - { id: c, text: { en: "It doesn't slip at all", fr: "Elle ne glisse pas du tout", zh: "完全不滑动" } }
     answer: a
-    explain: { en: "Yes.", fr: "Oui.", zh: "是。" }
+    explain: { en: "Undershoot carries the gaze with the head, so the scene slides the other way.", fr: "Si les yeux ne compensent pas assez, le regard suit la tête et la scène glisse dans l'autre sens.", zh: "眼睛补偿不足，视线就跟着头走，景物便朝相反方向滑动。" }
   - id: q2
-    kind: mc
-    prompt: { en: "Temporary 2?", fr: "Provisoire 2 ?", zh: "临时 2？" }
-    options:
-      - { id: a, text: { en: "Yes", fr: "Oui", zh: "是" } }
-      - { id: b, text: { en: "No", fr: "Non", zh: "否" } }
-    answer: a
-    explain: { en: "Yes.", fr: "Oui.", zh: "是。" }
+    kind: tfwhy
+    statement: { en: "The cerebellum learns the new gain by noticing that the image slips.", fr: "Le cervelet apprend le nouveau gain en remarquant que l'image glisse.", zh: "小脑是通过察觉图像在滑动来学会新增益的。" }
+    isTrue: true
+    reasons:
+      - { id: r1, text: { en: "Slip is the error signal that tells it the reflex is off.", fr: "Le glissement est le signal d'erreur qui lui dit que le réflexe est déréglé.", zh: "滑动就是告诉它反射不准的误差信号。" } }
+      - { id: r2, text: { en: "It reads the prescription written on the glasses.", fr: "Il lit l'ordonnance écrite sur les lunettes.", zh: "它读取写在眼镜上的度数。" } }
+    answerReason: r1
+    explain: { en: "Less slip, session after session, means the gain is getting closer.", fr: "Moins de glissement, séance après séance, signifie que le gain s'approche.", zh: "一轮又一轮，滑动越来越小，说明增益越来越接近。" }

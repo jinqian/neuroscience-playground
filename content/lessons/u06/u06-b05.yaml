@@ -1,0 +1,63 @@
+id: u06-b05
+type: bite
+title: { en: "Loose crystals", fr: "Des cristaux qui se détachent", zh: "脱落的耳石" }
+sources: ["Otoconial Disorders"]
+cards:
+  - id: c1
+    body:
+      en: >-
+        Sometimes a few [[otoconia]] break loose from the utricle and drift into a canal, most often the posterior one.
+        Now that canal responds to gravity. When the head moves into certain positions, such as lying back or rolling
+        over in bed, the crystals sink, drag the fluid and bend the cupula. The room spins for well under a minute,
+        then stops as they settle.
+      fr: "Il arrive que quelques [[otoconia|otoconies]] se détachent de l'utricule et dérivent dans un canal, le plus souvent le postérieur. Ce canal réagit alors à la pesanteur. Quand la tête prend certaines positions, comme s'allonger ou se retourner dans son lit, les cristaux tombent, entraînent le liquide et plient la cupule. La pièce tourne bien moins d'une minute, puis s'arrête quand ils se posent."
+      zh: "有时，几颗[[otoconia|耳石]]会从椭圆囊上脱落，漂进某个半规管，最常见的是后半规管。于是这个半规管开始对重力起反应。当头部转到某些位置，比如躺下或在床上翻身时，晶体下沉，带动液体，推动壶腹帽。房间会旋转不到一分钟，晶体沉定后旋转就停了。"
+    verify: true
+  - id: c2
+    body:
+      en: >-
+        This is [[bppv]], benign paroxysmal positional vertigo: harmless, in sudden spells, set off by position. It is
+        one of the most common causes of vertigo, especially in older people. Doctors confirm it with a positional test
+        such as the [[dix-hallpike-test]]. A guided series of head positions, such as the [[epley-manoeuvre]], can roll
+        the crystals back out of the canal.
+      fr: "C'est le [[bppv|vertige paroxystique positionnel bénin]] (VPPB) : sans gravité, par crises soudaines, déclenché par la position. C'est l'une des causes les plus fréquentes de vertige, surtout chez les personnes âgées. Les médecins le confirment par un test de position comme la [[dix-hallpike-test|manœuvre de Dix-Hallpike]]. Une série guidée de positions de la tête, comme la [[epley-manoeuvre|manœuvre d'Epley]], peut faire ressortir les cristaux du canal."
+      zh: "这就是[[bppv|良性阵发性位置性眩晕]]（BPPV）：良性、突然发作、由体位诱发。它是眩晕最常见的原因之一，在老年人中尤其多见。医生用体位试验来确认，比如[[dix-hallpike-test|Dix-Hallpike 试验]]。一套在指导下完成的头位动作，比如[[epley-manoeuvre|Epley 复位法]]，能把晶体从半规管里滚出去。"
+    verify: true
+questions:
+  - id: q1
+    kind: mc
+    prompt: { en: "Why does a canal with loose crystals in it start to respond to gravity?", fr: "Pourquoi un canal contenant des cristaux détachés se met-il à réagir à la pesanteur ?", zh: "为什么有脱落晶体的半规管会开始对重力起反应？" }
+    options:
+      - { id: a, text: { en: "The heavy crystals sink when the head moves and drag the fluid with them", fr: "Les cristaux, lourds, tombent quand la tête bouge et entraînent le liquide", zh: "头动时较重的晶体下沉，并带动液体" } }
+      - { id: b, text: { en: "The crystals block the nerve", fr: "Les cristaux bloquent le nerf", zh: "晶体堵住了神经" } }
+      - { id: c, text: { en: "The canal fills with air", fr: "Le canal se remplit d'air", zh: "半规管里充满了空气" } }
+    answer: a
+    explain: { en: "Normally a canal ignores gravity; the crystals give it weight.", fr: "Normalement un canal ignore la pesanteur ; les cristaux lui donnent du poids.", zh: "正常的半规管不受重力影响；是晶体给了它重量。" }
+  - id: q2
+    kind: tfwhy
+    statement: { en: "In this condition, the spinning lasts for hours after each head movement.", fr: "Dans cette affection, la sensation de rotation dure des heures après chaque mouvement de tête.", zh: "在这种病里，每次转头后旋转感会持续好几个小时。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "It stops within about a minute, once the crystals settle.", fr: "Elle cesse en une minute environ, une fois les cristaux posés.", zh: "晶体沉定后，大约一分钟内就停了。" } }
+      - { id: r2, text: { en: "The crystals dissolve after each spell.", fr: "Les cristaux se dissolvent après chaque crise.", zh: "每次发作后晶体都会溶解。" } }
+    answerReason: r1
+    explain: { en: "Short spells, set off by position, are the clue.", fr: "Des crises courtes, déclenchées par la position : c'est l'indice.", zh: "短暂、由体位诱发的发作，就是线索。" }
+  - id: q3
+    kind: gap
+    prompt: { en: "The canal most often affected by loose crystals is the ___ canal.", fr: "Le canal le plus souvent touché par les cristaux détachés est le canal ___.", zh: "最常被脱落晶体影响的是___半规管。" }
+    options:
+      - { id: a, text: { en: "posterior", fr: "postérieur", zh: "后" } }
+      - { id: b, text: { en: "anterior", fr: "antérieur", zh: "前" } }
+      - { id: c, text: { en: "horizontal", fr: "horizontal", zh: "水平" } }
+    answer: a
+    explain: { en: "It lies lowest when you lie down, so crystals fall in most easily.", fr: "C'est lui qui est le plus bas quand on est couché : les cristaux y tombent le plus facilement.", zh: "躺下时它的位置最低，晶体最容易掉进去。" }
+    verify: true
+  - id: q4
+    kind: mc
+    prompt: { en: "Where did the loose crystals come from?", fr: "D'où viennent les cristaux détachés ?", zh: "脱落的晶体是从哪里来的？" }
+    options:
+      - { id: a, text: { en: "The utricle, an otolith organ", fr: "L'utricule, un organe otolithique", zh: "椭圆囊，一个耳石器官" } }
+      - { id: b, text: { en: "The cochlea", fr: "La cochlée", zh: "耳蜗" } }
+      - { id: c, text: { en: "The eardrum", fr: "Le tympan", zh: "鼓膜" } }
+    answer: a
+    explain: { en: "They belong on the utricle's gel, where they sense tilt.", fr: "Leur place est sur le gel de l'utricule, où ils perçoivent l'inclinaison.", zh: "它们本该待在椭圆囊的胶质上，在那里感受倾斜。" }

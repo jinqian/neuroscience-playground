@@ -384,7 +384,7 @@ export const ART_TEXT: Record<string, { fr: string; zh: string }> = {
   "Four kinds of eye movement": { fr: "Quatre sortes de mouvements des yeux", zh: "四种眼球运动" },
   "saccade": { fr: "saccade", zh: "扫视" },
   "a quick jump": { fr: "un saut rapide", zh: "快速跳动" },
-  "smooth pursuit": { fr: "poursuite lente", zh: "平稳追踪" },
+  "smooth pursuit": { fr: "poursuite lente", zh: "平滑追踪" },
   "following a moving target": { fr: "suivre une cible qui bouge", zh: "跟随移动的目标" },
   "vergence": { fr: "vergence", zh: "聚散运动" },
   "both eyes turn in for something near": { fr: "les yeux convergent sur un objet proche", zh: "看近处时双眼向内转" },
