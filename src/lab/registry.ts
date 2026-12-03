@@ -9,6 +9,7 @@ import { FocusSim } from '../sims/focus/FocusSim'
 import { FieldsSim } from '../sims/fields/FieldsSim'
 import { CochleaSim } from '../sims/cochlea/CochleaSim'
 import { ForksSim } from '../sims/forks/ForksSim'
+import { ChairSim } from '../sims/chair/ChairSim'
 import { UnfoldingSim } from '../sims/unfolding/UnfoldingSim'
 import type { SimProps } from './types'
 
@@ -27,4 +28,5 @@ export const SIMS: Record<string, { Component: FC<SimProps> }> = {
   fields: { Component: FieldsSim },
   cochlea: { Component: CochleaSim },
   forks: { Component: ForksSim },
+  chair: { Component: ChairSim },
 }
