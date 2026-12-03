@@ -553,3 +553,24 @@ button { font: inherit; color: inherit; }
   .chair__board { grid-template-columns: minmax(0, 1fr) auto; }
   .chair__trace { grid-column: 1 / -1; }
 }
+
+/* Reflex tuner */
+.vor__board { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; align-items: center; }
+.vor__svg { width: 100%; max-width: 240px; height: auto; justify-self: center; }
+.vor__target-line { stroke: var(--bench-line); stroke-dasharray: 4 4; }
+.vor__target { fill: #ffc93c; }
+.vor__gaze { stroke: #ffc93c; stroke-width: 2; opacity: .7; }
+.vor__head { fill: #f2c9a0; stroke: #0d0b1a; stroke-width: 2; }
+.vor__nose { fill: #e0ad80; }
+.vor__eye { fill: #fff; stroke: #0d0b1a; stroke-width: 1; }
+.vor__pupil { fill: #0d0b1a; }
+.vor__view { margin: 0; display: flex; flex-direction: column; gap: 4px; }
+.vor__view svg { width: 100%; height: auto; }
+.vor__view figcaption { font-size: 13px; color: #a49dc2; font-weight: 800; }
+.vor__frame { fill: #f7f4ea; stroke: var(--bench-line); stroke-width: 2; }
+.vor__letter { font-size: 72px; font-weight: 900; fill: #0d0b1a; font-family: Georgia, serif; }
+.vor__arrow line { stroke: #ff5fa8; stroke-width: 4; }
+.vor__arrow path { fill: #ff5fa8; }
+.vor__gain { display: flex; flex-direction: column; gap: 6px; }
+.vor__glasses-label { font-weight: 800; color: #a49dc2; }
+@media (max-width: 640px) { .vor__board { grid-template-columns: minmax(0, 1fr); } }

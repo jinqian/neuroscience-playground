@@ -1,0 +1,30 @@
+id: u06-lab-vor
+type: lab
+title: { en: "Reflex tuner", fr: "Réglage du réflexe", zh: "调节反射" }
+sources: ["Yoked End Organs 1", "Yoked End Organs 2", "Nystagmus"]
+intro:
+  - id: c1
+    body:
+      en: "Temporary intro, rewritten in Task 6."
+      fr: "Introduction provisoire, réécrite à la tâche 6."
+      zh: "临时介绍，第 6 步重写。"
+sim: vor
+goal: { en: "Finish all three tasks.", fr: "Terminez les quatre étapes.", zh: "完成四个步骤。" }
+simplified: { en: "Temporary.", fr: "Provisoire.", zh: "临时。" }
+reflection:
+  - id: q1
+    kind: mc
+    prompt: { en: "Temporary?", fr: "Provisoire ?", zh: "临时？" }
+    options:
+      - { id: a, text: { en: "Yes", fr: "Oui", zh: "是" } }
+      - { id: b, text: { en: "No", fr: "Non", zh: "否" } }
+    answer: a
+    explain: { en: "Yes.", fr: "Oui.", zh: "是。" }
+  - id: q2
+    kind: mc
+    prompt: { en: "Temporary 2?", fr: "Provisoire 2 ?", zh: "临时 2？" }
+    options:
+      - { id: a, text: { en: "Yes", fr: "Oui", zh: "是" } }
+      - { id: b, text: { en: "No", fr: "Non", zh: "否" } }
+    answer: a
+    explain: { en: "Yes.", fr: "Oui.", zh: "是。" }
