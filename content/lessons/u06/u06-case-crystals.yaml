@@ -1,0 +1,82 @@
+id: u06-case-crystals
+type: case
+title: { en: "Spins when rolling over", fr: "Des vertiges en se retournant", zh: "一翻身就天旋地转" }
+sources: ["Otoconial Disorders", "Canals and Otoconial Masses"]
+story:
+  en: >-
+    Ana, 61, has woken several nights in a row with the room violently spinning as she rolls onto her right side. It
+    stops within a minute. Reaching for a jar on a high shelf, head tipped back, did it too. Between the spells she
+    feels completely fine, and she hears normally in both ears.
+  fr: "Ana, 61 ans, se réveille plusieurs nuits de suite avec la chambre qui tourne violemment quand elle se retourne sur le côté droit. Cela s'arrête en moins d'une minute. Attraper un bocal sur une étagère haute, la tête en arrière, l'a déclenché aussi. Entre les crises, elle se sent parfaitement bien, et elle entend normalement des deux oreilles."
+  zh: "61岁的安娜连续几个晚上醒来时，一翻身向右侧躺，房间就剧烈地旋转起来，不到一分钟就停了。仰着头去够高架子上的罐子时，也发作过一次。两次发作之间，她感觉完全正常，双耳听力也都正常。"
+clues:
+  - id: k1
+    text: { en: "Each spell is brought on by a head position and lasts under a minute.", fr: "Chaque crise est déclenchée par une position de la tête et dure moins d'une minute.", zh: "每次发作都由某个头位诱发，持续不到一分钟。" }
+    unlock:
+      id: q1
+      kind: mc
+      prompt: { en: "Short spells, set off by head position. What fits best?", fr: "Des crises courtes, déclenchées par la position de la tête. Qu'est-ce qui correspond le mieux ?", zh: "短暂的发作，由头位诱发。哪种情况最符合？" }
+      options:
+        - { id: a, text: { en: "Loose crystals in a canal, which move with gravity and then settle", fr: "Des cristaux détachés dans un canal, qui bougent avec la pesanteur puis se posent", zh: "半规管里有脱落的晶体，随重力移动，然后沉定" } }
+        - { id: b, text: { en: "A whole inner ear that has stopped working", fr: "Une oreille interne entière qui a cessé de fonctionner", zh: "整个内耳都停止了工作" } }
+        - { id: c, text: { en: "Damage to the auditory cortex", fr: "Une lésion du cortex auditif", zh: "听觉皮层受损" } }
+      answer: a
+      explain: { en: "A lost inner ear causes constant spinning for days, not brief spells tied to position.", fr: "Une oreille interne perdue donne un vertige continu pendant des jours, pas de brèves crises liées à la position.", zh: "失去一侧内耳会引起持续几天的旋转感，而不是与体位相关的短暂发作。" }
+  - id: k2
+    text: { en: "Hearing tests are normal on both sides.", fr: "Les tests auditifs sont normaux des deux côtés.", zh: "双侧听力检查都正常。" }
+    unlock:
+      id: q2
+      kind: tfwhy
+      statement: { en: "Normal hearing rules out a problem in the inner ear.", fr: "Une audition normale exclut un problème de l'oreille interne.", zh: "听力正常，就可以排除内耳的问题。" }
+      isTrue: false
+      reasons:
+        - { id: r1, text: { en: "The cochlea shares the inner ear but is a separate organ; the balance organs can fail on their own.", fr: "La cochlée partage l'oreille interne mais c'est un organe à part ; les organes de l'équilibre peuvent flancher seuls.", zh: "耳蜗虽与它们同在内耳，却是独立的器官；平衡器官可以单独出问题。" } }
+        - { id: r2, text: { en: "The inner ear has nothing to do with hearing.", fr: "L'oreille interne n'a rien à voir avec l'audition.", zh: "内耳与听觉无关。" } }
+      answerReason: r1
+      explain: { en: "Unlike Unit 5's case, the problem here spares the cochlea and its nerve.", fr: "Contrairement au cas de l'unité 5, le problème épargne ici la cochlée et son nerf.", zh: "和第5单元的病例不同，这里的问题没有累及耳蜗及其神经。" }
+  - id: k3
+    text: { en: "A positional test lays her back quickly with her head turned to the right. After a few seconds' delay, a burst of nystagmus: the eyes beat upwards while twisting so that their tops turn towards the lower, right ear. It fades within half a minute.", fr: "Un test de position l'allonge rapidement en arrière, la tête tournée vers la droite. Après quelques secondes, une bouffée de nystagmus : les yeux battent vers le haut en tournant de sorte que leur partie supérieure se dirige vers l'oreille droite, la plus basse. Il s'estompe en une demi-minute.", zh: "体位试验让她头转向右侧，快速向后躺下。几秒钟后，出现一阵眼球震颤：眼睛向上跳，同时旋转，使眼球上端转向位置较低的右耳。半分钟内就消退了。" }
+    verify: true
+    unlock:
+      id: q3
+      kind: mc
+      prompt: { en: "Lying back with the head turned to the right, which canal ends up lowest, where loose crystals would sink?", fr: "Allongé en arrière, la tête tournée à droite, quel canal se retrouve le plus bas, là où tomberaient des cristaux détachés ?", zh: "头转向右侧向后躺下时，哪个半规管位置最低，脱落的晶体会沉到那里？" }
+      options:
+        - { id: a, text: { en: "The right posterior canal", fr: "Le canal postérieur droit", zh: "右侧后半规管" } }
+        - { id: b, text: { en: "The left horizontal canal", fr: "Le canal horizontal gauche", zh: "左侧水平半规管" } }
+        - { id: c, text: { en: "The right anterior canal", fr: "Le canal antérieur droit", zh: "右侧前半规管" } }
+      answer: a
+      explain: { en: "That test lines the right posterior canal up with gravity, and the upward, twisting beat is its signature.", fr: "Ce test aligne le canal postérieur droit avec la pesanteur, et le battement vers le haut en torsion est sa signature.", zh: "这个试验让右侧后半规管与重力方向对齐，向上并带旋转的眼震正是它的特征。" }
+  - id: k4
+    text: { en: "A guided series of head positions, done by her doctor, stops the spells.", fr: "Une série guidée de positions de la tête, réalisée par son médecin, fait cesser les crises.", zh: "医生为她做了一套有指导的头位动作，发作就停止了。" }
+    unlock:
+      id: q4
+      kind: mc
+      prompt: { en: "What do the guided head positions do?", fr: "À quoi servent les positions de tête guidées ?", zh: "这些有指导的头位动作起什么作用？" }
+      options:
+        - { id: a, text: { en: "Roll the crystals out of the canal, back to the utricle where they belong", fr: "Faire rouler les cristaux hors du canal, jusqu'à l'utricule où est leur place", zh: "把晶体从半规管里滚出去，回到它们该待的椭圆囊" } }
+        - { id: b, text: { en: "Strengthen the neck muscles", fr: "Renforcer les muscles du cou", zh: "增强颈部肌肉" } }
+        - { id: c, text: { en: "Wake up the cochlea", fr: "Réveiller la cochlée", zh: "唤醒耳蜗" } }
+      answer: a
+      explain: { en: "Once out of the canal, the crystals can no longer drag its fluid.", fr: "Une fois sortis du canal, les cristaux ne peuvent plus entraîner son liquide.", zh: "晶体一旦离开半规管，就无法再带动里面的液体。" }
+final:
+  prompt: { en: "Where in her right inner ear are the loose crystals? Tap it.", fr: "Où se trouvent les cristaux détachés dans son oreille interne droite ? Touchez l'endroit.", zh: "脱落的晶体在她右侧内耳的哪个位置？点击它。" }
+  kind: tap2d
+  figure: labyrinth
+  answer: posterior-canal
+  explanations:
+    posterior-canal: { en: "Yes. Lying back with the head turned right puts this canal lowest, and its signature is the upward, twisting beat she showed.", fr: "Oui. S'allonger en arrière tête tournée à droite place ce canal au plus bas, et sa signature est le battement vers le haut en torsion qu'elle a présenté.", zh: "对。头转向右侧向后躺下时，这个半规管位置最低，而她出现的向上并带旋转的眼震正是它的特征。" }
+    anterior-canal: { en: "Close, but crystals in the anterior canal would make the eyes beat downwards, and they rarely end up there.", fr: "Presque, mais des cristaux dans le canal antérieur feraient battre les yeux vers le bas, et ils s'y retrouvent rarement.", zh: "很接近，但前半规管里的晶体会让眼睛向下跳，而且晶体很少跑到那里。" }
+    horizontal-canal: { en: "Crystals here would give a side-to-side beat when the head is turned while lying flat, not an upward, twisting one.", fr: "Des cristaux ici donneraient un battement de gauche à droite en tournant la tête allongé, pas vers le haut en torsion.", zh: "晶体若在这里，平躺转头时眼睛会左右跳，而不是向上并带旋转。" }
+    utricle: { en: "The utricle is where the crystals belong. They broke loose from here, but trouble starts only once they drift into a canal.", fr: "L'utricule est la place normale des cristaux. Ils s'en sont détachés, mais les ennuis ne commencent qu'une fois qu'ils dérivent dans un canal.", zh: "椭圆囊是晶体本来该待的地方。它们是从这里脱落的，但只有漂进半规管后才会惹麻烦。" }
+    saccule: { en: "The saccule senses up-and-down movement and gravity; loose crystals cause trouble in a canal, not here.", fr: "Le saccule perçoit les mouvements verticaux et la pesanteur ; les cristaux détachés posent problème dans un canal, pas ici.", zh: "球囊感受上下运动和重力；脱落的晶体是在半规管里惹麻烦，而不是在这里。" }
+    cochlea: { en: "Her hearing is normal, and the cochlea senses sound, not position.", fr: "Son audition est normale, et la cochlée perçoit le son, pas la position.", zh: "她的听力正常，而且耳蜗感受的是声音，不是体位。" }
+    vestibular-nerve: { en: "A nerve problem would not depend on head position, and it would not stop after a few seconds.", fr: "Un problème du nerf ne dépendrait pas de la position de la tête, et ne s'arrêterait pas au bout de quelques secondes.", zh: "神经的问题不会取决于头位，也不会几秒钟后就停下。" }
+solved:
+  en: >-
+    Ana has [[bppv]] of the right posterior canal. A few [[otoconia]] broke loose from the [[utricle]] and drifted into
+    the canal, where they sink with every change of head position and bend its [[cupula]]. A positional test such as
+    the [[dix-hallpike-test]] confirmed it, and a guided series of head positions, such as the [[epley-manoeuvre]],
+    rolled them out.
+  fr: "Ana a un [[bppv|vertige paroxystique positionnel bénin]] du canal postérieur droit. Quelques [[otoconia|otoconies]] se sont détachées de l'[[utricle|utricule]] et ont dérivé dans le canal, où elles tombent à chaque changement de position de la tête et plient sa [[cupula|cupule]]. Un test de position comme la [[dix-hallpike-test|manœuvre de Dix-Hallpike]] l'a confirmé, et une série guidée de positions, comme la [[epley-manoeuvre|manœuvre d'Epley]], les a fait ressortir."
+  zh: "安娜患的是右侧后半规管的[[bppv|良性阵发性位置性眩晕]]。几颗[[otoconia|耳石]]从[[utricle|椭圆囊]]上脱落，漂进了半规管；每当头位改变，它们就下沉并推动[[cupula|壶腹帽]]。[[dix-hallpike-test|Dix-Hallpike 试验]]这样的体位试验确认了诊断，再通过一套有指导的头位动作，比如[[epley-manoeuvre|Epley 复位法]]，把它们滚了出去。"
