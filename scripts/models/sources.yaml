@@ -14,7 +14,9 @@ nodes:
   occipital-lobe_L: { files: [FMA72976] }
   occipital-lobe_R: { files: [FMA72975] }
   cerebellum: { files: [FMA67944] }
-  brainstem: { files: [FMA61993nsn, FMA62394, FMA73422, FMA73423, FMA67943, FMA62004] }
+  brainstem: { files: [FMA61993nsn, FMA62394, FMA67943, FMA62004] }
+  superior-colliculus_L: { files: [FMA73423] }
+  superior-colliculus_R: { files: [FMA73422] }
   inferior-colliculus_L: { files: [FMA73435] }
   inferior-colliculus_R: { files: [FMA73434] }
   hypothalamus: { files: [FMA62008nsn, FMA62327] }

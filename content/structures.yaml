@@ -273,3 +273,15 @@
   units: [u05]
   meshNodes: [mgn_L, mgn_R]
   partOf: thalamus
+- id: superior-colliculus
+  name:
+    en: "Superior colliculus"
+    fr: "Colliculus supérieur"
+    zh: "上丘"
+  note:
+    en: "Two small bumps on the back of the midbrain, just above the inferior colliculi. They turn the eyes and head towards something that catches your attention, and trigger the eyes' quick jumps."
+    fr: "Deux petites bosses à l'arrière du mésencéphale, juste au-dessus des colliculus inférieurs. Elles tournent les yeux et la tête vers ce qui attire l'attention, et déclenchent les sauts rapides des yeux."
+    zh: "中脑背面的两个小隆起，位于下丘的正上方。它们让眼睛和头转向吸引注意的东西，并触发眼睛的快速跳动。"
+  units: [u06]
+  meshNodes: [superior-colliculus_L, superior-colliculus_R]
+  partOf: brainstem

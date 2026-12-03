@@ -51,6 +51,7 @@ export const STRUCTURE_COLORS: Record<string, string> = {
   lgn: '#e6a100',
   'inferior-colliculus': '#ff6f91',
   mgn: '#d94f8a',
+  'superior-colliculus': '#14b8a6',
   pituitary: '#ff6fb5',
 }
 
