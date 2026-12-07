@@ -4,7 +4,7 @@ import { t, type UiKey } from '../../i18n/t'
 import type { SimProps } from '../../lab/types'
 import { CalmSwitch, TICK_MS, TICK_S, TICKS_PER_SECOND, useCalmView, useTicker } from '../calm'
 import {
-  active, EGG_MAX, EGG_MIN, eggBroken, eggHeld, force, initial, N_UNITS, RECRUIT_TASKS, setEffort, setOrder,
+  active, EGG_MAX, EGG_MIN, eggHeld, force, initial, N_UNITS, RECRUIT_TASKS, setEffort, setOrder,
   squeezeTired, step, STRENGTHS, type RecruitState,
 } from './model'
 
@@ -21,7 +21,7 @@ type Game = { s: RecruitState; stage: number; asking: boolean; feedback: Feedbac
 function checkTasks(g: Game): Game {
   const task = RECRUIT_TASKS[g.stage]
   if (task === 'egg' && eggHeld(g.s)) return { ...g, stage: 1, feedback: { ok: true, key: 'recDone1' } }
-  if (task === 'big-first' && g.s.order === 'big-first' && g.s.effort > 0 && eggBroken(g.s)) {
+  if (task === 'big-first' && g.s.order === 'big-first' && force(g.s) > EGG_MAX) {
     return { ...g, stage: 2, feedback: { ok: true, key: 'recDone2' } }
   }
   if (task === 'squeeze' && !g.asking && g.s.order === 'small-first' && squeezeTired(g.s)) return { ...g, asking: true }

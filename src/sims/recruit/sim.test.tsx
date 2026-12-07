@@ -61,6 +61,15 @@ describe('squeeze', () => {
     expect(screen.queryByRole('button', { name: t('recTiredBig', 'en') })).toBeNull()
   })
 
+  test('with big units first, any effort that cracks the egg passes task 2', () => {
+    const { seconds, effort } = setup()
+    effort(40); seconds(3)
+    effort(0)
+    fireEvent.click(screen.getByRole('checkbox', { name: t('recBigFirst', 'en') }))
+    effort(50)
+    expect(screen.getByText(t('recDone2', 'en'))).toBeInTheDocument()
+  })
+
   test('goalMet mounts finished', () => {
     setup(true)
     expect(screen.getByText(t('recAllDone', 'en'))).toBeInTheDocument()
