@@ -8,6 +8,13 @@ import { CochleaStripArt } from './cochleaStrip'
 import { EAR_PATHWAY_REGIONS, EarPathwayArt } from './hearingPathway'
 import { LABYRINTH_REGIONS, LabyrinthArt } from './labyrinth'
 import { HairCellArt } from './hairCell'
+import { MotorHierarchyArt } from './motorHierarchy'
+import { MOTOR_PATH_REGIONS, MotorPathArt } from './motorPath'
+import { FibreTypesArt } from './fibreTypes'
+import { MotorUnitsArt } from './motorUnits'
+import { StretchReflexArt } from './stretchReflex'
+import { GammaLoopArt } from './gammaLoop'
+import { WalkingRhythmArt } from './walkingRhythm'
 import { CanalPairArt } from './canalPair'
 import { VorArcArt } from './vorArc'
 import { NystagmusArt } from './nystagmus'
@@ -93,6 +100,13 @@ export const ILLUSTRATIONS: Record<string, FC> = {
   'vor-arc': VorArcArt,
   'nystagmus-trace': NystagmusArt,
   'eye-movements': EyeMovementsArt,
+  'motor-hierarchy': MotorHierarchyArt,
+  'motor-path': () => <MotorPathArt labels />,
+  'fibre-types': FibreTypesArt,
+  'motor-units': MotorUnitsArt,
+  'stretch-reflex': StretchReflexArt,
+  'gamma-loop': GammaLoopArt,
+  'walking-rhythm': WalkingRhythmArt,
 }
 
 /** Tappable figures by id, with the region ids a learner can tap. */
@@ -113,4 +127,5 @@ export const FIGURES: Record<string, { Component: FC<FigureProps>; regions: stri
   'ear-anatomy': { Component: (p) => <EarAnatomyArt onTap={p.onTap} picked={p.picked} />, regions: EAR_REGIONS },
   'ear-pathway': { Component: (p) => <EarPathwayArt onTap={p.onTap} picked={p.picked} sideLabels />, regions: EAR_PATHWAY_REGIONS },
   labyrinth: { Component: (p) => <LabyrinthArt onTap={p.onTap} picked={p.picked} />, regions: LABYRINTH_REGIONS },
+  'motor-path': { Component: (p) => <MotorPathArt onTap={p.onTap} picked={p.picked} />, regions: MOTOR_PATH_REGIONS },
 }

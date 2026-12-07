@@ -472,7 +472,7 @@ export const uiZh: Record<keyof typeof uiEn, string> = {
   recTrace: "力量随时间的变化",
   recEggBand: "鸡蛋",
   hamStep1: "敲一下膝盖骨正下方的肌腱，看信号沿着回路走一圈。",
-  hamStep2: "现在让他双手手指互相勾住、用力拉，再敲一次。",
+  hamStep2: "现在请被检查者双手手指互相勾住、用力拉，再敲一次。",
   hamStep3: "分别敲病人 A 和病人 B 的膝盖，并说出各自的损伤在哪里。",
   hamDone1: "这都是一个回路完成的：大腿肌肉感到被拉长，脊髓里只经过一个突触，同一块肌肉就收缩了。",
   hamDone2: "更大了，但仍属正常：在别处用力拉，会让大脑把反射回路调强。",
