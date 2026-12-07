@@ -599,3 +599,40 @@ button { font: inherit; color: inherit; }
 @media (prefers-reduced-motion: reduce) {
   .recruit__force-fill { transition: none; }
 }
+
+/* The reflex hammer */
+.hammer__board { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.4fr); gap: 16px; align-items: center; }
+.hammer__leg { width: 100%; max-width: 260px; height: auto; justify-self: center; }
+.hammer__leg g { transition: transform .15s ease-out; }
+.hammer__seat { fill: #2e2850; }
+.hammer__limb { stroke: #f2c9a0; stroke-width: 22; stroke-linecap: round; }
+.hammer__foot { stroke: #f2c9a0; stroke-width: 14; stroke-linecap: round; }
+.hammer__kneecap { fill: #e0ad80; stroke: #0d0b1a; stroke-width: 2; }
+.hammer__ghost { opacity: .3; }
+.hammer__tool line { stroke: #a49dc2; stroke-width: 5; stroke-linecap: round; }
+.hammer__tool rect { fill: #ff5fa8; stroke: #0d0b1a; stroke-width: 2; }
+.hammer__loop { width: 100%; height: auto; }
+.hammer__cord { fill: #2e2850; stroke: var(--bench-line); stroke-width: 2; }
+.hammer__label { fill: #a49dc2; font-size: 13px; font-weight: 800; }
+.hammer__label--break { fill: #ff5fa8; }
+.hammer__fibre { fill: none; stroke: #4a4370; stroke-width: 4; stroke-linecap: round; transition: stroke .1s; }
+.hammer__fibre--inhib { stroke-dasharray: 6 5; }
+.hammer__fibre.hammer__on { stroke: #9ff0b6; }
+.hammer__fibre--inhib.hammer__on { stroke: #4cc9f0; }
+.hammer__node { fill: #4a4370; stroke: #0d0b1a; stroke-width: 1.5; }
+.hammer__node.hammer__on { fill: #9ff0b6; }
+.hammer__muscle { fill: #5a2d3c; stroke: #0d0b1a; stroke-width: 1.5; }
+.hammer__muscle.hammer__on { fill: #ff5fa8; }
+.hammer__muscle--back.hammer__on { fill: #4cc9f0; }
+.hammer__spindle { fill: #a49dc2; stroke: #0d0b1a; stroke-width: 1.5; }
+.hammer__spindle.hammer__on { fill: #f5d77a; }
+.hammer__arrow { stroke: #4a4370; stroke-width: 4; }
+.hammer__arrow.hammer__on { stroke: #f5d77a; }
+.hammer__arrowhead { fill: #a49dc2; }
+.hammer__break path { stroke: #ff5fa8; stroke-width: 4; stroke-linecap: round; }
+@media (max-width: 640px) {
+  .hammer__board { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hammer__leg g { transition: none; }
+}

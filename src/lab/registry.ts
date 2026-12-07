@@ -12,6 +12,7 @@ import { ForksSim } from '../sims/forks/ForksSim'
 import { ChairSim } from '../sims/chair/ChairSim'
 import { VorSim } from '../sims/vor/VorSim'
 import { RecruitSim } from '../sims/recruit/RecruitSim'
+import { HammerSim } from '../sims/hammer/HammerSim'
 import { UnfoldingSim } from '../sims/unfolding/UnfoldingSim'
 import type { SimProps } from './types'
 
@@ -33,4 +34,5 @@ export const SIMS: Record<string, { Component: FC<SimProps> }> = {
   chair: { Component: ChairSim },
   vor: { Component: VorSim },
   recruit: { Component: RecruitSim },
+  hammer: { Component: HammerSim },
 }
