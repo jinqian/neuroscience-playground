@@ -1,0 +1,83 @@
+id: u07-case-disc
+type: case
+title: { en: "The knee that gives way", fr: "Le genou qui lâche", zh: "发软的膝盖" }
+sources: ["Monosynaptic Reflex", "Gamma Reflex Loop", "Exercise and Muscle Mass"]
+story:
+  en: >-
+    Tomás, 45, has had low back pain for six weeks, since he helped a friend move a sofa. Lately his right knee gives
+    way on the stairs, and the front of his right thigh looks thinner than the left. A patch on the inside of his right
+    shin feels numb.
+  fr: "Tomás, 45 ans, a mal au bas du dos depuis six semaines, depuis qu'il a aidé un ami à déménager un canapé. Depuis peu, son genou droit lâche dans les escaliers, et l'avant de sa cuisse droite paraît plus mince que la gauche. Une zone à l'intérieur de son tibia droit est engourdie."
+  zh: "45岁的托马斯六周前帮朋友搬沙发后，下背部就一直疼。最近上下楼梯时他的右膝会发软，右大腿前侧看起来比左边细。右小腿内侧有一块地方发麻。"
+clues:
+  - id: k1
+    text: { en: "Straightening the right knee is weak, and the muscle at the front of the right thigh is visibly thinner.", fr: "Tendre le genou droit est faible, et le muscle de l'avant de la cuisse droite est visiblement plus mince.", zh: "伸直右膝的力量很弱，右大腿前侧的肌肉明显变细了。" }
+    verify: true
+    unlock:
+      id: q1
+      kind: mc
+      prompt: { en: "Weakness with a wasted muscle. Which kind of damage fits best?", fr: "Une faiblesse avec un muscle fondu. Quel type d'atteinte correspond le mieux ?", zh: "无力加上肌肉萎缩。哪种损伤最符合？" }
+      options:
+        - { id: a, text: { en: "Damage to the lower motor neuron or its nerve, which keeps the muscle healthy", fr: "Une atteinte du motoneurone périphérique ou de son nerf, qui garde le muscle en bonne santé", zh: "下运动神经元或其神经受损，它们负责维持肌肉健康" } }
+        - { id: b, text: { en: "Damage to upper motor neurons in the brain", fr: "Une atteinte des motoneurones centraux dans le cerveau", zh: "大脑里的上运动神经元受损" } }
+        - { id: c, text: { en: "A muscle that is simply tired", fr: "Un muscle simplement fatigué", zh: "肌肉只是累了" } }
+      answer: a
+      explain: { en: "A muscle that loses its nerve wastes away; upper damage leaves it stiff rather than thin.", fr: "Un muscle qui perd son nerf fond ; une atteinte centrale le rend plutôt raide que mince.", zh: "失去神经的肌肉会萎缩；上运动神经元损伤则让肌肉变僵硬，而不是变细。" }
+  - id: k2
+    text: { en: "The right knee jerk is absent, even with his fingers hooked and pulling. The left is normal. Stroking the soles makes both big toes curl down.", fr: "Le réflexe rotulien droit est absent, même doigts crochetés en tirant. Le gauche est normal. Frotter la plante des pieds fait replier les deux gros orteils vers le bas.", zh: "右侧膝跳反射消失，即使他双手勾住用力拉也没有。左侧正常。划两侧足底时，两个大脚趾都向下弯。" }
+    unlock:
+      id: q2
+      kind: tfwhy
+      statement: { en: "These findings point to damage in the brain.", fr: "Ces signes orientent vers une lésion du cerveau.", zh: "这些表现提示大脑受损。" }
+      isTrue: false
+      reasons:
+        - { id: r1, text: { en: "An absent reflex on one side with no Babinski sign means the reflex loop itself is broken, like Patient A's.", fr: "Un réflexe absent d'un côté sans signe de Babinski signifie que la boucle elle-même est rompue, comme chez le patient A.", zh: "一侧反射消失且没有巴宾斯基征，说明反射回路本身断了，就像病人 A 一样。" } }
+        - { id: r2, text: { en: "Brain damage always makes reflexes disappear.", fr: "Une lésion du cerveau fait toujours disparaître les réflexes.", zh: "大脑损伤总会让反射消失。" } }
+      answerReason: r1
+      explain: { en: "Damage above the loop would make the knee jerk brisk and the big toe go up.", fr: "Une lésion au-dessus de la boucle rendrait le réflexe vif et ferait monter le gros orteil.", zh: "回路以上的损伤会让膝跳反射亢进，大脚趾上翘。" }
+  - id: k3
+    text: { en: "The numb patch on the inner shin, and pain that starts in his lower back and shoots down the leg.", fr: "La zone engourdie à l'intérieur du tibia, et une douleur qui part du bas du dos et descend dans la jambe.", zh: "小腿内侧的麻木区，以及从下背部开始、沿腿向下放射的疼痛。" }
+    unlock:
+      id: q3
+      kind: mc
+      prompt: { en: "Sensory fibres are hit too, and the pain starts in the back. Where do sensory and motor fibres run together, right beside the spine?", fr: "Les fibres sensitives sont touchées aussi, et la douleur part du dos. Où les fibres sensitives et motrices cheminent-elles ensemble, juste à côté de la colonne ?", zh: "感觉纤维也受累了，而且疼痛从背部开始。感觉纤维和运动纤维在哪里紧挨着脊柱一起走行？" }
+      options:
+        - { id: a, text: { en: "In a nerve root, where they leave the spine", fr: "Dans une racine nerveuse, là où elles sortent de la colonne", zh: "在神经根里，即它们离开脊柱的地方" } }
+        - { id: b, text: { en: "In the motor neurons' cell bodies, in the front horn", fr: "Dans les corps cellulaires des motoneurones, dans la corne antérieure", zh: "在前角里运动神经元的细胞体中" } }
+        - { id: c, text: { en: "In the motor strip", fr: "Dans la bande motrice", zh: "在运动带里" } }
+      answer: a
+      explain: { en: "Motor neuron cell bodies carry no feeling. A nerve in the thigh could explain the weakness and numbness too, but not pain starting in the back.", fr: "Les corps des motoneurones ne portent aucune sensation. Un nerf de la cuisse pourrait aussi expliquer la faiblesse et l'engourdissement, mais pas une douleur qui part du dos.", zh: "运动神经元的细胞体不传递感觉。大腿里的神经受损也能解释无力和麻木，但解释不了从背部开始的疼痛。" }
+  - id: k4
+    text: { en: "A scan shows a disc bulging between two lower back vertebrae, pressing on a nerve root on the right.", fr: "Un examen d'imagerie montre un disque qui fait saillie entre deux vertèbres du bas du dos et appuie sur une racine nerveuse à droite.", zh: "影像检查显示，下背部两节椎骨之间的椎间盘向外突出，压迫着右侧的一条神经根。" }
+    verify: true
+    unlock:
+      id: q4
+      kind: mc
+      prompt: { en: "The knee jerk depends mainly on which nerve roots?", fr: "Le réflexe rotulien dépend surtout de quelles racines nerveuses ?", zh: "膝跳反射主要依赖哪些神经根？" }
+      options:
+        - { id: a, text: { en: "Lower back roots, around L3 and L4", fr: "Des racines lombaires, autour de L3 et L4", zh: "腰部的神经根，大约 L3 和 L4" } }
+        - { id: b, text: { en: "Neck roots", fr: "Des racines cervicales", zh: "颈部的神经根" } }
+        - { id: c, text: { en: "The lowest roots, at S1", fr: "Les racines les plus basses, en S1", zh: "最低处的神经根，S1" } }
+      answer: a
+      explain: { en: "The ankle jerk, by contrast, depends mainly on S1.", fr: "Le réflexe achilléen, lui, dépend surtout de S1.", zh: "相比之下，跟腱反射主要依赖 S1。" }
+final:
+  prompt: { en: "Where is the damage on the path to his right thigh? Tap it.", fr: "Où est la lésion sur le trajet vers sa cuisse droite ? Touchez l'endroit.", zh: "通往他右大腿的通路上，损伤在哪里？点击它。" }
+  kind: tap2d
+  figure: motor-path
+  answer: nerve-root
+  explanations:
+    nerve-root: { en: "Yes. Motor and sensory fibres leave the spine together here, so pressure on the root weakens and wastes the thigh, breaks the knee-jerk loop, numbs the shin and sends pain down from the back.", fr: "Oui. Les fibres motrices et sensitives sortent ensemble de la colonne ici : la pression sur la racine affaiblit et fait fondre la cuisse, rompt la boucle du réflexe rotulien, engourdit le tibia et envoie une douleur depuis le dos.", zh: "对。运动纤维和感觉纤维在这里一起离开脊柱，所以神经根受压会让大腿无力、萎缩，中断膝跳反射回路，让小腿发麻，并引起从背部向下的疼痛。" }
+    motor-strip: { en: "Damage here would weaken the opposite side with brisk reflexes and a Babinski sign, and no wasting.", fr: "Une lésion ici affaiblirait le côté opposé avec des réflexes vifs et un signe de Babinski, sans fonte musculaire.", zh: "这里受损会导致对侧无力，伴反射亢进和巴宾斯基征，但不会有肌肉萎缩。" }
+    internal-capsule: { en: "A small stroke here would weaken a whole side with brisk reflexes, not one thin thigh with an absent reflex.", fr: "Un petit AVC ici affaiblirait tout un côté avec des réflexes vifs, pas une seule cuisse amincie avec un réflexe absent.", zh: "这里的小中风会让整侧身体无力并伴反射亢进，而不是一侧大腿变细、反射消失。" }
+    brainstem: { en: "Damage here would give upper motor neuron signs, often with other problems such as double vision, not an absent knee jerk.", fr: "Une lésion ici donnerait des signes centraux, souvent avec d'autres troubles comme une vision double, pas un réflexe rotulien absent.", zh: "这里受损会出现上运动神经元体征，常伴有复视等其他问题，而不是膝跳反射消失。" }
+    spinal-cord: { en: "Damage to the descending path in the cord would leave the loop below it working, so the reflex would be brisk, not absent.", fr: "Une lésion de la voie descendante dans la moelle laisserait la boucle d'en dessous intacte : le réflexe serait vif, pas absent.", zh: "脊髓里的下行通路受损，下方的反射回路仍然完好，所以反射会亢进，而不是消失。" }
+    front-horn: { en: "Losing these motor neurons would waste the muscle and remove the reflex, but cause no numbness or back pain.", fr: "Perdre ces motoneurones ferait fondre le muscle et supprimerait le réflexe, mais sans engourdissement ni douleur de dos.", zh: "失去这些运动神经元会导致肌肉萎缩、反射消失，但不会引起麻木或背痛。" }
+    thigh-muscle: { en: "A problem in the muscle itself would not numb the shin or cause pain starting in the back.", fr: "Un problème du muscle lui-même n'engourdirait pas le tibia et ne causerait pas de douleur partant du dos.", zh: "肌肉本身的问题不会让小腿发麻，也不会引起从背部开始的疼痛。" }
+solved:
+  en: >-
+    Tomás has a [[radiculopathy]]: a [[disc-herniation|slipped disc]] in his lower back presses on a nerve root on the
+    right. The motor and sensory fibres for the front of his thigh and his inner shin run through it, so his
+    [[lower-motor-neuron]] signs, weakness, wasting and an absent [[patellar-reflex|knee jerk]], come with numbness
+    and pain. Many such cases settle over weeks to months; some are treated with surgery.
+  fr: "Tomás a une [[radiculopathy|radiculopathie]] : une [[disc-herniation|hernie discale]] dans le bas du dos appuie sur une racine nerveuse à droite. Les fibres motrices et sensitives de l'avant de sa cuisse et de l'intérieur de son tibia y passent : ses signes d'atteinte du [[lower-motor-neuron|motoneurone périphérique]], faiblesse, fonte et [[patellar-reflex|réflexe rotulien]] absent, s'accompagnent donc d'engourdissement et de douleur. Beaucoup de ces cas s'arrangent en quelques semaines ou mois ; certains sont traités par chirurgie."
+  zh: "托马斯患的是[[radiculopathy|神经根病]]：他下背部的[[disc-herniation|椎间盘突出]]压迫了右侧的一条神经根。支配他大腿前侧和小腿内侧的运动纤维与感觉纤维都从这里经过，所以他的[[lower-motor-neuron|下运动神经元]]体征，即无力、萎缩和[[patellar-reflex|膝跳反射]]消失，同时伴有麻木和疼痛。很多这样的病例会在几周到几个月内好转；有些则需要手术治疗。"
