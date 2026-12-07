@@ -1,0 +1,78 @@
+id: u07-b08
+type: bite
+title: { en: "Gamma and reflex strength", fr: "Le gamma et la force des réflexes", zh: "γ运动神经元与反射强度" }
+sources: ["Co-activation", "Gamma Reflex Loop"]
+cards:
+  - id: c1
+    illustration: gamma-loop
+    body:
+      en: >-
+        A spindle has its own tiny muscle fibres at each end, driven by [[gamma-motor-neuron|gamma motor neurons]].
+        The main fibres are driven by [[alpha-motor-neuron|alpha motor neurons]]. If only alpha fired, the muscle
+        would shorten, the spindle would go slack and fall silent, and the brain would lose track of the muscle. So
+        the brain fires alpha and gamma together, keeping the spindle taut: co-activation.
+      fr: "Un fuseau a ses propres petites fibres musculaires à chaque bout, commandées par des [[gamma-motor-neuron|motoneurones gamma]]. Les fibres principales sont commandées par des [[alpha-motor-neuron|motoneurones alpha]]. Si seul l'alpha déchargeait, le muscle raccourcirait, le fuseau se détendrait et se tairait, et le cerveau perdrait la trace du muscle. Le cerveau active donc l'alpha et le gamma ensemble, et le fuseau reste tendu : c'est la coactivation."
+      zh: "肌梭两端有它自己的微小肌纤维，由[[gamma-motor-neuron|γ运动神经元]]支配。主要的肌纤维则由[[alpha-motor-neuron|α运动神经元]]支配。如果只有α放电，肌肉缩短，肌梭就会松弛、不再发出信号，大脑就无法掌握这块肌肉的状态。所以大脑让α和γ一起放电，使肌梭保持绷紧：这叫共同激活。"
+  - id: c2
+    body:
+      en: >-
+        Gamma neurons also help set how strong reflexes are, and the brain normally keeps the stretch reflex in check.
+        When [[upper-motor-neuron|upper motor neurons]] are damaged, that check is lost: reflexes become brisk and
+        muscles stiff, a state called [[spasticity]], and stroking the sole makes the big toe go up, the
+        [[babinski-sign]]. Damage to lower motor neurons does the opposite: reflexes are weak or absent, with wasting.
+      fr: "Les motoneurones gamma aident aussi à régler la force des réflexes, et le cerveau tient normalement le réflexe myotatique en bride. Quand les [[upper-motor-neuron|motoneurones centraux]] sont lésés, cette bride disparaît : les réflexes deviennent vifs et les muscles raides, c'est la [[spasticity|spasticité]], et frotter la plante du pied fait monter le gros orteil : c'est le [[babinski-sign|signe de Babinski]]. Une atteinte des motoneurones périphériques fait l'inverse : réflexes faibles ou absents, avec une fonte musculaire."
+      zh: "γ运动神经元还参与设定反射的强弱，而大脑平时会抑制牵张反射。[[upper-motor-neuron|上运动神经元]]受损时，这种抑制消失：反射变得亢进，肌肉变得僵硬，这叫[[spasticity|痉挛]]；划足底时大脚趾向上翘，这是[[babinski-sign|巴宾斯基征]]。下运动神经元受损则相反：反射减弱或消失，并伴有肌肉萎缩。"
+  - id: c3
+    body:
+      en: >-
+        Doctors who can't see a knee jerk ask the person to hook their fingers together and pull hard, the
+        [[jendrassik-manoeuvre]]. The reflex usually grows. The brain turns the reflex circuit up, possibly partly
+        through gamma drive, but exactly how is still debated.
+      fr: "Quand ils ne voient pas le réflexe rotulien, les médecins demandent à la personne de crocheter ses doigts et de tirer fort : c'est la [[jendrassik-manoeuvre|manœuvre de Jendrassik]]. Le réflexe grandit en général. Le cerveau monte le réglage du circuit réflexe, peut-être en partie par la commande gamma, mais le mécanisme exact est encore discuté."
+      zh: "看不到膝跳反射时，医生会让被检查者双手手指互相勾住、用力拉，这叫[[jendrassik-manoeuvre|Jendrassik 手法]]。反射通常会变大。大脑把反射回路调强了，可能部分是通过γ驱动，但具体机制仍有争论。"
+    verify: true
+questions:
+  - id: q1
+    kind: mc
+    prompt: { en: "If only alpha motor neurons fired, what would happen to the spindle as the muscle shortened?", fr: "Si seuls les motoneurones alpha déchargeaient, qu'arriverait-il au fuseau quand le muscle raccourcit ?", zh: "如果只有α运动神经元放电，肌肉缩短时肌梭会怎样？" }
+    options:
+      - { id: a, text: { en: "It would go slack and fall silent", fr: "Il se détendrait et se tairait", zh: "松弛下来，不再发出信号" } }
+      - { id: b, text: { en: "It would fire faster than ever", fr: "Il déchargerait plus vite que jamais", zh: "放电比以往更快" } }
+      - { id: c, text: { en: "It would tear", fr: "Il se déchirerait", zh: "被撕裂" } }
+    answer: a
+    explain: { en: "Gamma keeps it taut, so it can keep reporting.", fr: "Le gamma le garde tendu, pour qu'il continue de renseigner.", zh: "γ让它保持绷紧，好继续报告信息。" }
+  - id: q2
+    kind: match
+    prompt: { en: "Match each to its job.", fr: "Associez chaque élément à son rôle.", zh: "把每一项和它的作用配对。" }
+    pairs:
+      - { id: p1, left: { en: "Alpha motor neuron", fr: "Motoneurone alpha", zh: "α运动神经元" }, right: { en: "Drives the main muscle fibres", fr: "Commande les fibres musculaires principales", zh: "驱动主要的肌纤维" } }
+      - { id: p2, left: { en: "Gamma motor neuron", fr: "Motoneurone gamma", zh: "γ运动神经元" }, right: { en: "Tightens the spindle's ends", fr: "Tend les bouts du fuseau", zh: "收紧肌梭两端" } }
+      - { id: p3, left: { en: "Co-activation", fr: "Coactivation", zh: "共同激活" }, right: { en: "Firing both together", fr: "Faire décharger les deux ensemble", zh: "让两者一起放电" } }
+    explain: { en: "Two kinds of motor neuron, working as a pair.", fr: "Deux sortes de motoneurones qui travaillent en paire.", zh: "两种运动神经元成对工作。" }
+  - id: q3
+    kind: mc
+    prompt: { en: "A patient has brisk reflexes, stiff legs and a big toe that goes up when the sole is stroked. Where is the damage most likely?", fr: "Un patient a des réflexes vifs, des jambes raides et un gros orteil qui monte quand on frotte la plante. Où est probablement la lésion ?", zh: "一位病人反射亢进、双腿僵硬，划足底时大脚趾上翘。损伤最可能在哪里？" }
+    options:
+      - { id: a, text: { en: "Upper motor neurons", fr: "Les motoneurones centraux", zh: "上运动神经元" } }
+      - { id: b, text: { en: "Lower motor neurons", fr: "Les motoneurones périphériques", zh: "下运动神经元" } }
+      - { id: c, text: { en: "The muscle spindles", fr: "Les fuseaux neuromusculaires", zh: "肌梭" } }
+    answer: a
+    explain: { en: "The brain's check on the reflexes is lost.", fr: "La bride que le cerveau mettait aux réflexes a disparu.", zh: "大脑对反射的抑制消失了。" }
+  - id: q4
+    kind: tfwhy
+    statement: { en: "Weak or absent reflexes with wasted muscles point to upper motor neuron damage.", fr: "Des réflexes faibles ou absents avec des muscles fondus signalent une atteinte des motoneurones centraux.", zh: "反射减弱或消失、肌肉萎缩，提示上运动神经元受损。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "That is lower motor neuron damage: the loop is broken and the muscle has lost its nerve.", fr: "C'est une atteinte périphérique : la boucle est rompue et le muscle a perdu son nerf.", zh: "这是下运动神经元损伤：回路断了，肌肉失去了神经支配。" } }
+      - { id: r2, text: { en: "Upper damage always weakens reflexes.", fr: "Une atteinte centrale affaiblit toujours les réflexes.", zh: "上运动神经元损伤总会让反射减弱。" } }
+    answerReason: r1
+    explain: { en: "Brisk means upper; weak or absent with wasting means lower.", fr: "Vif : central ; faible ou absent avec fonte : périphérique.", zh: "亢进提示上运动神经元；减弱或消失并伴萎缩提示下运动神经元。" }
+  - id: q5
+    kind: gap
+    prompt: { en: "When stroking the sole makes the big toe go up, that is the ___ sign.", fr: "Quand frotter la plante fait monter le gros orteil, c'est le signe de ___.", zh: "划足底时大脚趾上翘，这是___征。" }
+    options:
+      - { id: a, text: { en: "Babinski", fr: "Babinski", zh: "巴宾斯基" } }
+      - { id: b, text: { en: "Jendrassik", fr: "Jendrassik", zh: "Jendrassik" } }
+      - { id: c, text: { en: "Weber", fr: "Weber", zh: "韦伯" } }
+    answer: a
+    explain: { en: "In healthy adults the toes curl down instead.", fr: "Chez l'adulte en bonne santé, les orteils se replient plutôt vers le bas.", zh: "健康成年人的脚趾则会向下弯。" }

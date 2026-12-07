@@ -1,0 +1,49 @@
+id: u07-lab-recruit
+type: lab
+title: { en: "Squeeze", fr: "Serrez", zh: "握紧" }
+sources: ["Orderly Recruitment"]
+intro:
+  - id: c1
+    body:
+      en: >-
+        Your grip is driven by many [[motor-unit|motor units]], from small, slow, red ones to big, fast, pale ones.
+        Slide the effort up and watch which units join first, how much force each one adds, and what happens when
+        you hold a full squeeze.
+      fr: "Votre prise est commandée par de nombreuses [[motor-unit|unités motrices]], des petites unités lentes et rouges aux grandes unités rapides et pâles. Augmentez l'effort et regardez lesquelles s'ajoutent en premier, combien de force chacune apporte, et ce qui se passe quand vous tenez une pression maximale."
+      zh: "你的握力由许多[[motor-unit|运动单位]]驱动，从小而慢的红色单位，到大而快的苍白单位。慢慢加大用力，看看哪些单位先加入，每个单位增加多少力量，以及全力握住不放时会发生什么。"
+  - id: c2
+    body:
+      en: >-
+        There are three tasks: hold an egg without crushing it, try again with the order reversed, then squeeze hard
+        until something gives. If the motion bothers you, tick Calm view: nothing then changes on its own, and you move
+        time forward one second at a time.
+      fr: "Il y a trois tâches : tenir un œuf sans l'écraser, réessayer avec l'ordre inversé, puis serrer fort jusqu'à ce que quelque chose lâche. Si le mouvement vous gêne, cochez Vue calme : plus rien ne change tout seul, et vous avancez le temps seconde par seconde."
+      zh: "一共有三个任务：握住鸡蛋而不捏碎它；把顺序反过来再试一次；然后用力握紧，直到有什么撑不住。如果画面的变化让你不舒服，就勾选“平静视图”：画面不会自己变化，你可以一秒一秒地让时间前进。"
+sim: recruit
+goal: { en: "Finish all three tasks: hold the egg, break it with big units first, and find which units tire.", fr: "Terminez les trois tâches : tenir l'œuf, le casser avec les grandes unités d'abord, et trouver quelles unités se fatiguent.", zh: "完成三个任务：握住鸡蛋，用“大单位先上”把它捏碎，并找出哪些单位会疲劳。" }
+simplified:
+  en: >-
+    A real muscle has dozens to hundreds of motor units, not ten, and its strongest unit can be a hundred times the
+    weakest or more. A newly recruited unit starts firing slowly, which the Lab simplifies to a fixed starting share of
+    its strength. Real fatigue takes longer and has many causes; the Lab speeds it up to seconds.
+  fr: "Un vrai muscle a des dizaines à des centaines d'unités motrices, pas dix, et sa plus forte unité peut valoir cent fois la plus faible, voire plus. Une unité qui vient d'être recrutée décharge d'abord lentement, ce que le Labo simplifie en une part fixe de sa force au départ. La vraie fatigue prend plus de temps et a de nombreuses causes ; le Labo l'accélère à quelques secondes."
+  zh: "真实的肌肉有几十到几百个运动单位，而不是十个；最强的单位可能是最弱单位的一百倍甚至更多。刚被募集的单位起初放电较慢，本实验把它简化为一开始就提供固定比例的力量。真实的疲劳需要更长时间，原因也有很多；本实验把它加快到几秒钟。"
+reflection:
+  - id: q1
+    kind: mc
+    prompt: { en: "Why could you hold the egg with small units first, but not with big units first?", fr: "Pourquoi pouviez-vous tenir l'œuf avec les petites unités d'abord, mais pas avec les grandes d'abord ?", zh: "为什么“小单位先上”时能握住鸡蛋，而“大单位先上”时不行？" }
+    options:
+      - { id: a, text: { en: "Small units add force in tiny steps; the first big unit adds a huge one", fr: "Les petites unités ajoutent la force par tout petits pas ; la première grande en ajoute un énorme", zh: "小单位一点一点地增加力量；第一个大单位一下子就增加很多" } }
+      - { id: b, text: { en: "Big units are slower to start", fr: "Les grandes unités démarrent plus lentement", zh: "大单位启动更慢" } }
+      - { id: c, text: { en: "The egg was heavier the second time", fr: "L'œuf était plus lourd la deuxième fois", zh: "第二次鸡蛋更重" } }
+    answer: a
+    explain: { en: "That is why the size principle gives fine control at low forces.", fr: "C'est pourquoi le principe de taille donne un contrôle fin aux faibles forces.", zh: "这就是大小原则在小力量时能实现精细控制的原因。" }
+  - id: q2
+    kind: tfwhy
+    statement: { en: "In a long, hard squeeze, the force falls because the small units tire first.", fr: "Dans une pression longue et forte, la force baisse parce que les petites unités se fatiguent en premier.", zh: "长时间用力握紧时，力量下降是因为小单位先疲劳了。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "The big, fast units tire within seconds; the small, slow ones keep going.", fr: "Les grandes unités rapides se fatiguent en quelques secondes ; les petites lentes continuent.", zh: "大的快单位几秒钟就疲劳了；小的慢单位还能继续。" } }
+      - { id: r2, text: { en: "Small units carry most of the force.", fr: "Les petites unités portent l'essentiel de la force.", zh: "大部分力量来自小单位。" } }
+    answerReason: r1
+    explain: { en: "And the big units carry most of the force, so the total drops fast.", fr: "Et ce sont les grandes qui portent l'essentiel de la force : le total baisse vite.", zh: "而大部分力量来自大单位，所以总力量下降得很快。" }

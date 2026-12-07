@@ -1,0 +1,68 @@
+id: u07-b01
+type: bite
+title: { en: "The motor hierarchy", fr: "La hiérarchie motrice", zh: "运动的层级" }
+sources: ["Intro", "Motor Hierarchy"]
+cards:
+  - id: c1
+    illustration: motor-hierarchy
+    body:
+      en: >-
+        Every movement starts as a plan. Areas at the front of the cortex choose and sequence it, and the
+        [[primary-motor-cortex|motor strip]] sends the commands. They travel down through the brainstem and the
+        [[spinal-cord]] to the [[motor-neuron|motor neurons]], the "final common path": every movement, planned or
+        reflex, ends with motor neurons driving a muscle.
+      fr: "Tout mouvement commence par un plan. Des aires à l'avant du cortex le choisissent et l'enchaînent, et la [[primary-motor-cortex|bande motrice]] envoie les ordres. Ils descendent par le tronc cérébral et la [[spinal-cord|moelle épinière]] jusqu'aux [[motor-neuron|motoneurones]], la « voie finale commune » : tout mouvement, planifié ou réflexe, se termine par des motoneurones qui commandent un muscle."
+      zh: "每个动作都从一个计划开始。皮层前部的一些区域负责选择动作并安排顺序，[[primary-motor-cortex|运动带]]发出指令。指令经过脑干和[[spinal-cord|脊髓]]向下传到[[motor-neuron|运动神经元]]，也就是“最终共同通路”：无论是计划好的动作还是反射，最后都由运动神经元来驱动肌肉。"
+  - id: c2
+    body:
+      en: >-
+        Doctors split the path in two. [[upper-motor-neuron|Upper motor neurons]] run from the brain down to the
+        spinal cord, many of them in the [[corticospinal-tract]], which crosses to the other side in the lower
+        brainstem. [[lower-motor-neuron|Lower motor neurons]] run from the spinal cord out to the muscles. Working out
+        which half is damaged is a large part of a neurological exam.
+      fr: "Les médecins coupent ce trajet en deux. Les [[upper-motor-neuron|motoneurones centraux]] descendent du cerveau jusqu'à la moelle épinière, beaucoup dans le [[corticospinal-tract|faisceau corticospinal]], qui passe de l'autre côté dans le bas du tronc cérébral. Les [[lower-motor-neuron|motoneurones périphériques]] vont de la moelle épinière jusqu'aux muscles. Savoir quelle moitié est atteinte est une grande partie de l'examen neurologique."
+      zh: "医生把这条通路分成两半。[[upper-motor-neuron|上运动神经元]]从大脑下行到脊髓，其中很多走在[[corticospinal-tract|皮质脊髓束]]里，这条束在脑干下部交叉到对侧。[[lower-motor-neuron|下运动神经元]]从脊髓出发通往肌肉。判断是哪一半受损，是神经系统检查的一大部分。"
+questions:
+  - id: q1
+    kind: tap3d
+    prompt: { en: "Find the motor strip, which sends the commands for voluntary movement.", fr: "Trouvez la bande motrice, qui envoie les ordres des mouvements volontaires.", zh: "找到运动带，它发出随意运动的指令。" }
+    structure: motor-strip
+    explain: { en: "It runs across the top of the brain, just in front of the central groove.", fr: "Elle traverse le haut du cerveau, juste devant le sillon central.", zh: "它横跨大脑顶部，就在中央沟前面。" }
+  - id: q2
+    kind: order
+    prompt: { en: "Put the path of a voluntary movement in order.", fr: "Remettez dans l'ordre le trajet d'un mouvement volontaire.", zh: "把随意运动的通路按顺序排列。" }
+    steps:
+      - { id: s1, text: { en: "Planning areas in the cortex", fr: "Aires de planification du cortex", zh: "皮层的计划区域" } }
+      - { id: s2, text: { en: "Motor strip", fr: "Bande motrice", zh: "运动带" } }
+      - { id: s3, text: { en: "Brainstem", fr: "Tronc cérébral", zh: "脑干" } }
+      - { id: s4, text: { en: "Spinal cord", fr: "Moelle épinière", zh: "脊髓" } }
+      - { id: s5, text: { en: "Motor neuron", fr: "Motoneurone", zh: "运动神经元" } }
+      - { id: s6, text: { en: "Muscle", fr: "Muscle", zh: "肌肉" } }
+    explain: { en: "From plan to command to the final common path.", fr: "Du plan à l'ordre, puis à la voie finale commune.", zh: "从计划到指令，再到最终共同通路。" }
+  - id: q3
+    kind: mc
+    prompt: { en: "Why are motor neurons called the \"final common path\"?", fr: "Pourquoi appelle-t-on les motoneurones la « voie finale commune » ?", zh: "为什么把运动神经元叫作“最终共同通路”？" }
+    options:
+      - { id: a, text: { en: "Every movement, planned or reflex, has to go through them", fr: "Tout mouvement, planifié ou réflexe, doit passer par eux", zh: "无论计划好的动作还是反射，都必须经过它们" } }
+      - { id: b, text: { en: "They are the last neurons to develop", fr: "Ce sont les derniers neurones à se développer", zh: "它们是最后发育的神经元" } }
+      - { id: c, text: { en: "Both sides of the body share them", fr: "Les deux côtés du corps les partagent", zh: "身体两侧共用它们" } }
+    answer: a
+    explain: { en: "Only motor neurons connect to muscle, so every command ends with them.", fr: "Seuls les motoneurones sont reliés aux muscles : tout ordre finit par eux.", zh: "只有运动神经元连接肌肉，所以每条指令最后都要经过它们。" }
+  - id: q4
+    kind: match
+    prompt: { en: "Match each part to what it does.", fr: "Associez chaque partie à son rôle.", zh: "把每个部分和它的作用配对。" }
+    pairs:
+      - { id: p1, left: { en: "Upper motor neuron", fr: "Motoneurone central", zh: "上运动神经元" }, right: { en: "Carries commands from brain to spinal cord", fr: "Porte les ordres du cerveau à la moelle", zh: "把指令从大脑带到脊髓" } }
+      - { id: p2, left: { en: "Lower motor neuron", fr: "Motoneurone périphérique", zh: "下运动神经元" }, right: { en: "Carries commands from spinal cord to muscle", fr: "Porte les ordres de la moelle au muscle", zh: "把指令从脊髓带到肌肉" } }
+      - { id: p3, left: { en: "Motor strip", fr: "Bande motrice", zh: "运动带" }, right: { en: "Sends the commands", fr: "Envoie les ordres", zh: "发出指令" } }
+      - { id: p4, left: { en: "Planning areas", fr: "Aires de planification", zh: "计划区域" }, right: { en: "Choose and sequence the movement", fr: "Choisissent et enchaînent le mouvement", zh: "选择动作并安排顺序" } }
+    explain: { en: "Two halves of one path, with the plan before them.", fr: "Deux moitiés d'un même trajet, précédées du plan.", zh: "一条通路的两半，前面是计划。" }
+  - id: q5
+    kind: tfwhy
+    statement: { en: "The left motor strip moves the left side of the body.", fr: "La bande motrice gauche fait bouger le côté gauche du corps.", zh: "左侧运动带控制身体左侧的运动。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "The main path crosses in the lower brainstem, so the left strip moves the right side.", fr: "La voie principale croise dans le bas du tronc cérébral : la bande gauche fait bouger le côté droit.", zh: "主要通路在脑干下部交叉，所以左侧运动带控制身体右侧。" } }
+      - { id: r2, text: { en: "Each strip moves both sides equally.", fr: "Chaque bande fait bouger les deux côtés à égalité.", zh: "每侧运动带对两侧的控制都一样。" } }
+    answerReason: r1
+    explain: { en: "You met this crossing in Unit 3's stroke Case.", fr: "Vous avez vu ce croisement dans le cas d'AVC de l'unité 3.", zh: "你在第3单元的中风病例里见过这种交叉。" }

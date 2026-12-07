@@ -1,0 +1,69 @@
+id: u07-b04
+type: bite
+title: { en: "Motor units", fr: "Les unités motrices", zh: "运动单位" }
+sources: ["Motoneuron Types"]
+cards:
+  - id: c1
+    illustration: motor-units
+    body:
+      en: >-
+        A [[motor-unit]] is one [[motor-neuron|motor neuron]] and all the muscle fibres it drives. When the neuron
+        fires, all its fibres contract together, and they are all of one kind, slow or fast. A muscle never
+        contracts a single fibre on its own: one motor unit is the smallest step it can take.
+      fr: "Une [[motor-unit|unité motrice]], c'est un [[motor-neuron|motoneurone]] et toutes les fibres musculaires qu'il commande. Quand le neurone décharge, toutes ses fibres se contractent ensemble, et elles sont toutes de la même sorte, lentes ou rapides. Un muscle ne contracte jamais une fibre seule : une unité motrice est le plus petit pas qu'il puisse faire."
+      zh: "一个[[motor-unit|运动单位]]就是一个[[motor-neuron|运动神经元]]加上它支配的全部肌纤维。这个神经元一放电，它的所有纤维就一起收缩，而且这些纤维都是同一种：要么都是慢肌纤维，要么都是快肌纤维。肌肉从不单独收缩一根纤维：一个运动单位就是它能迈出的最小一步。"
+  - id: c2
+    body:
+      en: >-
+        Motor neurons come in sizes that match their units. Small motor neurons drive small units of slow fibres; big
+        motor neurons drive big units of fast fibres. Units also differ by muscle: in an eye muscle a unit may have
+        around ten fibres, allowing very fine control, while in a thigh muscle a unit can have over a thousand.
+      fr: "Les motoneurones ont des tailles assorties à leurs unités. Les petits motoneurones commandent de petites unités de fibres lentes ; les gros, de grandes unités de fibres rapides. Les unités diffèrent aussi selon le muscle : dans un muscle de l'œil, une unité peut compter une dizaine de fibres, ce qui permet un contrôle très fin, alors que dans un muscle de la cuisse, une unité peut en avoir plus de mille."
+      zh: "运动神经元的大小与它的运动单位相匹配。小的运动神经元支配由慢肌纤维组成的小单位；大的运动神经元支配由快肌纤维组成的大单位。不同肌肉的运动单位也不一样：眼肌的一个单位可能只有十来根纤维，所以能做非常精细的控制；而大腿肌肉的一个单位可以有一千多根纤维。"
+    verify: true
+questions:
+  - id: q1
+    kind: mc
+    prompt: { en: "What is a motor unit?", fr: "Qu'est-ce qu'une unité motrice ?", zh: "什么是运动单位？" }
+    options:
+      - { id: a, text: { en: "One motor neuron and all the fibres it drives", fr: "Un motoneurone et toutes les fibres qu'il commande", zh: "一个运动神经元和它支配的全部纤维" } }
+      - { id: b, text: { en: "One muscle and its tendon", fr: "Un muscle et son tendon", zh: "一块肌肉和它的肌腱" } }
+      - { id: c, text: { en: "All the motor neurons of one muscle", fr: "Tous les motoneurones d'un muscle", zh: "一块肌肉的全部运动神经元" } }
+    answer: a
+    explain: { en: "Fire the neuron and every fibre in its unit contracts.", fr: "Le neurone décharge, et chaque fibre de son unité se contracte.", zh: "神经元一放电，它单位里的每根纤维都会收缩。" }
+  - id: q2
+    kind: tfwhy
+    statement: { en: "One motor unit can contain both slow and fast fibres.", fr: "Une unité motrice peut contenir à la fois des fibres lentes et rapides.", zh: "一个运动单位里可以同时有慢肌纤维和快肌纤维。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "All the fibres in a unit are of one kind, matched to its motor neuron.", fr: "Toutes les fibres d'une unité sont de la même sorte, assortie à son motoneurone.", zh: "一个单位里的纤维都是同一种，与它的运动神经元相匹配。" } }
+      - { id: r2, text: { en: "Units mix both kinds to save energy.", fr: "Les unités mélangent les deux pour économiser l'énergie.", zh: "运动单位混合两种纤维以节省能量。" } }
+    answerReason: r1
+    explain: { en: "A muscle mixes kinds by mixing units, not within a unit.", fr: "Un muscle mélange les sortes en mélangeant les unités, pas à l'intérieur d'une unité.", zh: "肌肉是通过混合不同的运动单位来混合纤维类型，而不是在一个单位内部混合。" }
+  - id: q3
+    kind: match
+    prompt: { en: "Match each to its unit.", fr: "Associez chaque élément à son unité.", zh: "把每一项和它的运动单位配对。" }
+    pairs:
+      - { id: p1, left: { en: "Small motor neuron", fr: "Petit motoneurone", zh: "小运动神经元" }, right: { en: "A few slow fibres", fr: "Quelques fibres lentes", zh: "少量慢肌纤维" } }
+      - { id: p2, left: { en: "Big motor neuron", fr: "Gros motoneurone", zh: "大运动神经元" }, right: { en: "Many fast fibres", fr: "Beaucoup de fibres rapides", zh: "大量快肌纤维" } }
+      - { id: p3, left: { en: "Eye muscle", fr: "Muscle de l'œil", zh: "眼肌" }, right: { en: "About ten fibres per unit", fr: "Une dizaine de fibres par unité", zh: "每个单位约十根纤维" } }
+      - { id: p4, left: { en: "Thigh muscle", fr: "Muscle de la cuisse", zh: "大腿肌肉" }, right: { en: "Over a thousand fibres per unit", fr: "Plus de mille fibres par unité", zh: "每个单位一千多根纤维" } }
+    explain: { en: "Size of neuron, size of unit and kind of fibre go together.", fr: "Taille du neurone, taille de l'unité et sorte de fibre vont ensemble.", zh: "神经元的大小、单位的大小和纤维的种类是相互对应的。" }
+  - id: q4
+    kind: mc
+    prompt: { en: "Why can the eyes make finer movements than the thigh?", fr: "Pourquoi les yeux font-ils des mouvements plus fins que la cuisse ?", zh: "为什么眼睛的动作比大腿更精细？" }
+    options:
+      - { id: a, text: { en: "Their motor units are much smaller", fr: "Leurs unités motrices sont beaucoup plus petites", zh: "它们的运动单位小得多" } }
+      - { id: b, text: { en: "Eye muscles have no motor neurons", fr: "Les muscles de l'œil n'ont pas de motoneurones", zh: "眼肌没有运动神经元" } }
+      - { id: c, text: { en: "Eye muscles are all slow fibres", fr: "Les muscles de l'œil sont tous en fibres lentes", zh: "眼肌全是慢肌纤维" } }
+    answer: a
+    explain: { en: "Smaller units mean smaller steps of force.", fr: "Des unités plus petites, ce sont des pas de force plus petits.", zh: "单位越小，每一步增加的力量就越小。" }
+  - id: q5
+    kind: gap
+    prompt: { en: "The smallest step of force a muscle can take is one ___.", fr: "Le plus petit pas de force qu'un muscle puisse faire est une ___.", zh: "肌肉力量的最小一步是一个___。" }
+    options:
+      - { id: a, text: { en: "motor unit", fr: "unité motrice", zh: "运动单位" } }
+      - { id: b, text: { en: "single fibre", fr: "fibre isolée", zh: "单根纤维" } }
+      - { id: c, text: { en: "whole muscle", fr: "muscle entier", zh: "整块肌肉" } }
+    answer: a
+    explain: { en: "The fibres of a unit always contract together.", fr: "Les fibres d'une unité se contractent toujours ensemble.", zh: "一个单位里的纤维总是一起收缩。" }

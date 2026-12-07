@@ -1,0 +1,66 @@
+id: u07-b10
+type: bite
+title: { en: "Planned and emotional movements", fr: "Mouvements planifiés et émotionnels", zh: "计划的动作与情绪的动作" }
+sources: ["Self-Generated: Intro", "Praxis", "Emotional Movements"]
+cards:
+  - id: c1
+    body:
+      en: >-
+        Just in front of the motor strip, the [[premotor-cortex]] and the [[supplementary-motor-area]] plan and
+        sequence movements, such as the steps of tying a shoelace, and are active even when you only imagine them.
+        Praxis is the skill of planned, purposeful movement. Losing it despite normal strength is [[apraxia]]: a person
+        may be unable to show how to use a comb, often after damage to the left parietal lobe.
+      fr: "Juste devant la bande motrice, le [[premotor-cortex|cortex prémoteur]] et l'[[supplementary-motor-area|aire motrice supplémentaire]] planifient et enchaînent les mouvements, comme les étapes pour nouer un lacet, et sont actifs même quand on ne fait que les imaginer. La praxie est le savoir-faire des mouvements planifiés et intentionnels. La perdre malgré une force normale, c'est l'[[apraxia|apraxie]] : une personne peut ne plus savoir montrer comment se servir d'un peigne, souvent après une lésion du lobe pariétal gauche."
+      zh: "就在运动带前方，[[premotor-cortex|前运动皮层]]和[[supplementary-motor-area|辅助运动区]]负责计划动作并安排顺序，比如系鞋带的各个步骤；即使你只是在想象这个动作，它们也会活跃。运用是完成有计划、有目的的动作的能力。在力量正常的情况下失去这种能力，就是[[apraxia|失用症]]：患者可能无法演示怎样用梳子，这常常发生在左侧顶叶受损之后。"
+    verify: true
+  - id: c2
+    body:
+      en: >-
+        Emotional movements take a different route. A genuine smile, the [[duchenne-smile]], which crinkles the eyes,
+        is driven by emotional circuits rather than by the motor strip. So after a stroke, a person may be unable to
+        smile on one side when asked to, yet smile evenly at a joke. The reverse can happen too.
+      fr: "Les mouvements émotionnels empruntent un autre chemin. Un vrai sourire, le [[duchenne-smile|sourire de Duchenne]], qui plisse les yeux, est piloté par des circuits émotionnels plutôt que par la bande motrice. Après un AVC, une personne peut donc ne pas réussir à sourire d'un côté quand on le lui demande, mais sourire de façon égale à une blague. L'inverse peut aussi arriver."
+      zh: "情绪性动作走的是另一条路。真正的笑容，即会让眼角起皱的[[duchenne-smile|杜兴式微笑]]，由情绪回路驱动，而不是由运动带驱动。所以中风后，患者可能在被要求微笑时一侧笑不出来，听到笑话时却能两侧对称地笑。反过来的情况也会发生。"
+    verify: true
+questions:
+  - id: q1
+    kind: tap3d
+    prompt: { en: "The planning areas lie just in front of the motor strip. Find the motor strip.", fr: "Les aires de planification sont juste devant la bande motrice. Trouvez la bande motrice.", zh: "计划区域就在运动带前方。找到运动带。" }
+    structure: motor-strip
+    explain: { en: "The premotor cortex and supplementary motor area sit just in front of it, in the frontal lobe.", fr: "Le cortex prémoteur et l'aire motrice supplémentaire sont juste devant, dans le lobe frontal.", zh: "前运动皮层和辅助运动区就在它前面，位于额叶。" }
+  - id: q2
+    kind: mc
+    prompt: { en: "What is apraxia?", fr: "Qu'est-ce que l'apraxie ?", zh: "什么是失用症？" }
+    options:
+      - { id: a, text: { en: "Losing the skill of planned movement despite normal strength", fr: "Perdre le savoir-faire des mouvements planifiés malgré une force normale", zh: "力量正常，却失去了完成计划动作的能力" } }
+      - { id: b, text: { en: "Paralysis of one side", fr: "Une paralysie d'un côté", zh: "一侧瘫痪" } }
+      - { id: c, text: { en: "Losing the sense of touch", fr: "Perdre le sens du toucher", zh: "失去触觉" } }
+    answer: a
+    explain: { en: "The muscles work; the plan for using them is lost.", fr: "Les muscles fonctionnent ; c'est le plan pour s'en servir qui est perdu.", zh: "肌肉是好的，丢失的是使用它们的计划。" }
+  - id: q3
+    kind: tfwhy
+    statement: { en: "Someone who can't smile on command on one side after a stroke can never smile on that side.", fr: "Quelqu'un qui ne peut pas sourire sur commande d'un côté après un AVC ne pourra jamais sourire de ce côté.", zh: "中风后一侧无法按要求微笑的人，那一侧就再也笑不出来了。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "A genuine smile at a joke takes an emotional route that can be spared.", fr: "Un vrai sourire à une blague passe par un chemin émotionnel qui peut être épargné.", zh: "听到笑话时的真笑走情绪通路，这条通路可能未受损。" } }
+      - { id: r2, text: { en: "Smiling uses no muscles.", fr: "Sourire n'utilise aucun muscle.", zh: "微笑不用任何肌肉。" } }
+    answerReason: r1
+    explain: { en: "Voluntary and emotional movements of the same muscles take different paths.", fr: "Les mouvements volontaires et émotionnels des mêmes muscles suivent des chemins différents.", zh: "同样的肌肉，随意动作和情绪动作走的是不同的通路。" }
+  - id: q4
+    kind: match
+    prompt: { en: "Match each to its role.", fr: "Associez chaque élément à son rôle.", zh: "把每一项和它的作用配对。" }
+    pairs:
+      - { id: p1, left: { en: "Premotor and supplementary areas", fr: "Aires prémotrice et supplémentaire", zh: "前运动区和辅助运动区" }, right: { en: "Plan and sequence movements", fr: "Planifient et enchaînent les mouvements", zh: "计划动作并安排顺序" } }
+      - { id: p2, left: { en: "Motor strip", fr: "Bande motrice", zh: "运动带" }, right: { en: "Sends the commands", fr: "Envoie les ordres", zh: "发出指令" } }
+      - { id: p3, left: { en: "Apraxia", fr: "Apraxie", zh: "失用症" }, right: { en: "Lost skill of planned movement", fr: "Perte du savoir-faire du mouvement planifié", zh: "失去完成计划动作的能力" } }
+      - { id: p4, left: { en: "Duchenne smile", fr: "Sourire de Duchenne", zh: "杜兴式微笑" }, right: { en: "A genuine smile that crinkles the eyes", fr: "Un vrai sourire qui plisse les yeux", zh: "让眼角起皱的真笑" } }
+    explain: { en: "Planning, commanding, and the emotional side road.", fr: "Planifier, commander, et le chemin émotionnel à côté.", zh: "计划、指挥，以及旁边的情绪通路。" }
+  - id: q5
+    kind: gap
+    prompt: { en: "The skill of planned, purposeful movement is called ___.", fr: "Le savoir-faire des mouvements planifiés et intentionnels s'appelle la ___.", zh: "完成有计划、有目的的动作的能力叫作___。" }
+    options:
+      - { id: a, text: { en: "praxis", fr: "praxie", zh: "运用" } }
+      - { id: b, text: { en: "posture", fr: "posture", zh: "姿势" } }
+      - { id: c, text: { en: "pursuit", fr: "poursuite", zh: "追踪" } }
+    answer: a
+    explain: { en: "Apraxia is its loss.", fr: "L'apraxie en est la perte.", zh: "失用症就是失去了这种能力。" }

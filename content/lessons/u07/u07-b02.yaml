@@ -1,0 +1,60 @@
+id: u07-b02
+type: bite
+title: { en: "Not a strict chain", fr: "Pas une simple chaîne de commandement", zh: "不是简单的指挥链" }
+sources: ["Problems with Motor Hierarchy", "Motor Modulation"]
+cards:
+  - id: c1
+    body:
+      en: >-
+        A neat chain of command doesn't fit everything. The levels work in parallel, and the lower ones run a lot on
+        their own. The spinal cord handles reflexes and even the rhythm of walking; the brainstem keeps your posture.
+        Meanwhile the cortex is free for the parts that need a plan: a pianist's fingers are planned, but the arm
+        holding them steady is not.
+      fr: "Une belle chaîne de commandement n'explique pas tout. Les niveaux travaillent en parallèle, et les plus bas fonctionnent beaucoup tout seuls. La moelle épinière gère les réflexes et même le rythme de la marche ; le tronc cérébral maintient la posture. Pendant ce temps, le cortex reste libre pour ce qui demande un plan : les doigts d'un pianiste sont planifiés, mais le bras qui les tient stables ne l'est pas."
+      zh: "一条整齐的指挥链并不能解释一切。各个层级是并行工作的，较低的层级很多事都能自己完成。脊髓负责反射，甚至负责走路的节律；脑干维持姿势。与此同时，皮层可以专心处理需要计划的部分：钢琴家的手指动作是计划好的，但让手臂保持稳定的却不是。"
+  - id: c2
+    body:
+      en: >-
+        Two large structures shape movement without commanding a single muscle: the [[cerebellum]] and the
+        [[basal-ganglia]]. They have no direct line to the motor neurons. Instead they loop back to the cortex and
+        brainstem, tuning timing, smoothness and which movement gets to start. Damage to them makes movement clumsy,
+        shaky or hard to start rather than paralysed. Unit 8 covers them.
+      fr: "Deux grandes structures façonnent le mouvement sans commander le moindre muscle : le [[cerebellum|cervelet]] et les [[basal-ganglia|ganglions de la base]]. Ils n'ont pas de ligne directe vers les motoneurones. Ils bouclent plutôt vers le cortex et le tronc cérébral, et règlent le moment, la fluidité et le choix du mouvement qui peut démarrer. Leur lésion rend le mouvement maladroit, tremblant ou difficile à lancer, plutôt que paralysé. L'unité 8 leur est consacrée."
+      zh: "有两个大结构塑造着动作，却不直接指挥任何一块肌肉：[[cerebellum|小脑]]和[[basal-ganglia|基底神经节]]。它们没有直通运动神经元的线路，而是通过回路返回皮层和脑干，调节动作的时机、流畅度，以及哪个动作可以启动。它们受损时，动作会变得笨拙、发抖或难以启动，而不是瘫痪。第8单元会专门讲它们。"
+questions:
+  - id: q1
+    kind: mc
+    prompt: { en: "Damage to the cerebellum or basal ganglia usually makes movement…", fr: "Une lésion du cervelet ou des ganglions de la base rend généralement le mouvement…", zh: "小脑或基底神经节受损，通常会让动作……" }
+    options:
+      - { id: a, text: { en: "Clumsy, shaky or hard to start", fr: "Maladroit, tremblant ou difficile à lancer", zh: "笨拙、发抖或难以启动" } }
+      - { id: b, text: { en: "Completely impossible", fr: "Complètement impossible", zh: "完全无法进行" } }
+      - { id: c, text: { en: "Numb", fr: "Insensible", zh: "麻木" } }
+    answer: a
+    explain: { en: "They tune movement; the commands still get through.", fr: "Ils règlent le mouvement ; les ordres passent toujours.", zh: "它们负责调节动作；指令仍能传下去。" }
+  - id: q2
+    kind: tfwhy
+    statement: { en: "The cerebellum sends its commands straight to the motor neurons.", fr: "Le cervelet envoie ses ordres directement aux motoneurones.", zh: "小脑把指令直接发给运动神经元。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "It works through loops back to the cortex and brainstem.", fr: "Il agit par des boucles qui reviennent vers le cortex et le tronc cérébral.", zh: "它通过返回皮层和脑干的回路起作用。" } }
+      - { id: r2, text: { en: "It only works during sleep.", fr: "Il ne fonctionne que pendant le sommeil.", zh: "它只在睡眠时工作。" } }
+    answerReason: r1
+    explain: { en: "It adjusts the commands others send.", fr: "Il ajuste les ordres que d'autres envoient.", zh: "它调整别处发出的指令。" }
+  - id: q3
+    kind: mc
+    prompt: { en: "Which of these runs largely without the cortex?", fr: "Lequel de ces mouvements se fait en grande partie sans le cortex ?", zh: "下面哪项基本不需要皮层参与？" }
+    options:
+      - { id: a, text: { en: "The rhythm of walking", fr: "Le rythme de la marche", zh: "走路的节律" } }
+      - { id: b, text: { en: "Signing your name", fr: "Signer de son nom", zh: "签自己的名字" } }
+      - { id: c, text: { en: "Learning a new piano piece", fr: "Apprendre un nouveau morceau de piano", zh: "学一首新的钢琴曲" } }
+    answer: a
+    explain: { en: "The spinal cord makes the rhythm; the brain starts and steers it.", fr: "La moelle épinière fait le rythme ; le cerveau le lance et l'oriente.", zh: "节律由脊髓产生；大脑负责启动和调整。" }
+  - id: q4
+    kind: gap
+    prompt: { en: "The cerebellum and basal ganglia ___ movement rather than command it.", fr: "Le cervelet et les ganglions de la base ___ le mouvement au lieu de le commander.", zh: "小脑和基底神经节___动作，而不是指挥动作。" }
+    options:
+      - { id: a, text: { en: "tune", fr: "règlent", zh: "调节" } }
+      - { id: b, text: { en: "store", fr: "stockent", zh: "储存" } }
+      - { id: c, text: { en: "see", fr: "voient", zh: "看见" } }
+    answer: a
+    explain: { en: "Timing, smoothness and which movement starts.", fr: "Le moment, la fluidité et le mouvement qui démarre.", zh: "时机、流畅度，以及哪个动作启动。" }

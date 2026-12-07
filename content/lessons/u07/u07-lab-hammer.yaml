@@ -1,0 +1,59 @@
+id: u07-lab-hammer
+type: lab
+title: { en: "The reflex hammer", fr: "Le marteau à réflexes", zh: "叩诊锤" }
+sources: ["Monosynaptic Reflex", "Gamma Reflex Loop"]
+intro:
+  - id: c1
+    body:
+      en: >-
+        A doctor taps the tendon just below the kneecap, and the lower leg kicks. Tap it here and follow the signal
+        round the [[stretch-reflex|stretch reflex]] loop: the stretch sensor, the sensory fibre, a single synapse in the
+        spinal cord, the motor neuron, and back to the thigh muscle, while the muscle behind it relaxes.
+      fr: "Un médecin tape sur le tendon juste sous la rotule, et la jambe se lève. Tapez ici et suivez le signal tout autour de la boucle du [[stretch-reflex|réflexe myotatique]] : le capteur d'étirement, la fibre sensitive, une seule synapse dans la moelle épinière, le motoneurone, et retour au muscle de la cuisse, tandis que le muscle de derrière se relâche."
+      zh: "医生轻敲膝盖骨正下方的肌腱，小腿就会踢起。在这里敲一下，沿着[[stretch-reflex|牵张反射]]回路跟踪信号：牵张感受器、感觉纤维、脊髓里的一个突触、运动神经元，再回到大腿肌肉；与此同时，后侧的肌肉放松。"
+  - id: c2
+    body:
+      en: >-
+        Then examine two patients and decide where each one's damage lies. When a kick is hard to see, doctors ask the
+        person to hook their fingers together and pull: the brain turns the reflex circuit up. Tick Calm view to see
+        each tap as a still picture.
+      fr: "Examinez ensuite deux patients et décidez où se trouve la lésion de chacun. Quand le réflexe est difficile à voir, les médecins demandent à la personne de crocheter ses doigts et de tirer : le cerveau monte alors le réglage du circuit réflexe. Cochez Vue calme pour voir chaque coup en image fixe."
+      zh: "然后检查两位病人，判断各自的损伤在哪里。反射不容易看出来时，医生会让被检查者双手手指勾住、用力拉：大脑就会把反射回路调强。勾选“平静视图”，每次敲击都会显示为静止的画面。"
+sim: hammer
+goal: { en: "Finish all three steps: tap the healthy knee, tap it while they pull, and say where each patient's damage is.", fr: "Terminez les trois étapes : taper sur le genou sain, le taper pendant qu'il tire, et dire où se trouve la lésion de chaque patient.", zh: "完成三个步骤：敲健康人的膝盖，在他用力拉时再敲一次，并说出每位病人的损伤位置。" }
+simplified:
+  en: >-
+    Doctors grade reflexes on a 0 to 4 scale, and a brisk reflex on its own is not a diagnosis. The real loop takes
+    about 20 to 30 thousandths of a second, not the visible second shown here. Right after sudden damage, such as a
+    stroke or a spinal injury, reflexes can be absent for days or weeks, [[spinal-shock]], before they become brisk.
+  fr: "Les médecins notent les réflexes sur une échelle de 0 à 4, et un réflexe vif à lui seul n'est pas un diagnostic. La vraie boucle prend environ 20 à 30 millièmes de seconde, pas la seconde visible montrée ici. Juste après une lésion brutale, comme un AVC ou un traumatisme de la moelle, les réflexes peuvent être absents pendant des jours ou des semaines, le [[spinal-shock|choc spinal]], avant de devenir vifs."
+  zh: "医生用 0 到 4 级给反射评分，而且单凭反射亢进并不能下诊断。真实的回路大约只需 20 到 30 毫秒，而不是这里显示的一秒钟左右。在突然的损伤之后，比如中风或脊髓损伤，反射可能在几天到几周内消失，即[[spinal-shock|脊髓休克]]，之后才变得亢进。"
+reflection:
+  - id: q1
+    kind: mc
+    prompt: { en: "Patient A had no kick at all, even while pulling. What does that tell you?", fr: "Le patient A n'avait aucun réflexe, même en tirant. Qu'est-ce que cela vous dit ?", zh: "病人 A 即使用力拉也完全没有踢腿反应。这说明了什么？" }
+    options:
+      - { id: a, text: { en: "The reflex loop itself is broken", fr: "La boucle réflexe elle-même est rompue", zh: "反射回路本身断了" } }
+      - { id: b, text: { en: "The brain is holding the reflex back too strongly", fr: "Le cerveau freine trop fort le réflexe", zh: "大脑对反射抑制得太强了" } }
+      - { id: c, text: { en: "The tap was too gentle", fr: "Le coup était trop doux", zh: "敲得太轻了" } }
+    answer: a
+    explain: { en: "Turning the circuit up can't help when the circuit is cut.", fr: "Monter le réglage n'aide pas quand le circuit est coupé.", zh: "回路断了，把它调强也没用。" }
+    verify: true
+  - id: q2
+    kind: tfwhy
+    statement: { en: "A brisk knee jerk means the reflex loop in the spinal cord is damaged.", fr: "Un réflexe rotulien vif signifie que la boucle réflexe de la moelle est lésée.", zh: "膝跳反射亢进，说明脊髓里的反射回路受损了。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "The loop works; what's lost is the brain's restraint from above.", fr: "La boucle fonctionne ; ce qui manque, c'est le frein du cerveau venu d'en haut.", zh: "回路是好的；失去的是来自上方大脑的抑制。" } }
+      - { id: r2, text: { en: "A damaged loop always kicks harder.", fr: "Une boucle lésée donne toujours un réflexe plus fort.", zh: "受损的回路总是踢得更用力。" } }
+    answerReason: r1
+    explain: { en: "Brisk points upwards: to the brain or the spinal cord above the loop.", fr: "Vif oriente vers le haut : le cerveau ou la moelle au-dessus de la boucle.", zh: "亢进提示病变在上方：大脑或反射回路以上的脊髓。" }
+  - id: q3
+    kind: mc
+    prompt: { en: "Why does the muscle at the back of the thigh relax during the kick?", fr: "Pourquoi le muscle de l'arrière de la cuisse se relâche-t-il pendant le réflexe ?", zh: "踢腿时，大腿后侧的肌肉为什么会放松？" }
+    options:
+      - { id: a, text: { en: "An interneuron holds back its motor neurons", fr: "Un interneurone freine ses motoneurones", zh: "一个中间神经元抑制了它的运动神经元" } }
+      - { id: b, text: { en: "The hammer numbs it", fr: "Le marteau l'engourdit", zh: "叩诊锤让它麻木了" } }
+      - { id: c, text: { en: "It has no motor neurons", fr: "Il n'a pas de motoneurones", zh: "它没有运动神经元" } }
+    answer: a
+    explain: { en: "Reciprocal inhibition: one muscle contracts while its opponent lets go.", fr: "L'inhibition réciproque : un muscle se contracte pendant que son opposé lâche.", zh: "这就是交互抑制：一块肌肉收缩时，它的对抗肌放松。" }

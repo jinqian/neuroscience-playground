@@ -1,0 +1,71 @@
+id: u07-b07
+type: bite
+title: { en: "The stretch reflex", fr: "Le réflexe myotatique", zh: "牵张反射" }
+sources: ["Monosynaptic Reflex"]
+cards:
+  - id: c1
+    illustration: stretch-reflex
+    body:
+      en: >-
+        Inside each muscle lie [[muscle-spindle|muscle spindles]], tiny stretch sensors. When a muscle is pulled
+        longer, its spindles fire. Their sensory fibres enter the spinal cord and connect directly to the motor neurons
+        of the same muscle, across a single synapse. So the muscle contracts back, resisting the stretch. This is the
+        [[stretch-reflex]], and with only one synapse it is very fast.
+      fr: "Dans chaque muscle se trouvent des [[muscle-spindle|fuseaux neuromusculaires]], de minuscules capteurs d'étirement. Quand un muscle est allongé, ses fuseaux déchargent. Leurs fibres sensitives entrent dans la moelle épinière et se branchent directement sur les motoneurones du même muscle, par une seule synapse. Le muscle se contracte donc en retour et résiste à l'étirement. C'est le [[stretch-reflex|réflexe myotatique]], et avec une seule synapse, il est très rapide."
+      zh: "每块肌肉里都有[[muscle-spindle|肌梭]]，即微小的牵张感受器。肌肉被拉长时，肌梭就会放电。它们的感觉纤维进入脊髓，通过一个突触直接连到同一块肌肉的运动神经元上。于是这块肌肉收缩回去，抵抗拉伸。这就是[[stretch-reflex|牵张反射]]，因为只有一个突触，所以非常快。"
+  - id: c2
+    body:
+      en: >-
+        A tap on the tendon below the kneecap stretches the front thigh muscle for an instant, and the leg kicks: the
+        [[patellar-reflex|knee jerk]]. At the same moment a branch of the sensory fibre excites an [[interneuron]] that
+        holds back the motor neurons of the muscle at the back of the thigh, so that opposing muscle relaxes. This is
+        [[reciprocal-inhibition]].
+      fr: "Un petit coup sur le tendon sous la rotule étire un instant le muscle de l'avant de la cuisse, et la jambe se lève : c'est le [[patellar-reflex|réflexe rotulien]]. Au même moment, une branche de la fibre sensitive excite un [[interneuron|interneurone]] qui freine les motoneurones du muscle de l'arrière de la cuisse : ce muscle opposé se relâche. C'est l'[[reciprocal-inhibition|inhibition réciproque]]."
+      zh: "轻敲膝盖骨下方的肌腱，大腿前侧的肌肉会被拉长一瞬间，小腿随之踢起：这就是[[patellar-reflex|膝跳反射]]。与此同时，感觉纤维的一个分支兴奋一个[[interneuron|中间神经元]]，它抑制大腿后侧肌肉的运动神经元，让这块对抗肌放松。这就是[[reciprocal-inhibition|交互抑制]]。"
+questions:
+  - id: q1
+    kind: order
+    prompt: { en: "Put the knee jerk in order.", fr: "Remettez le réflexe rotulien dans l'ordre.", zh: "把膝跳反射的过程按顺序排列。" }
+    steps:
+      - { id: s1, text: { en: "A tap stretches the thigh muscle", fr: "Un coup étire le muscle de la cuisse", zh: "叩击拉长大腿肌肉" } }
+      - { id: s2, text: { en: "Its spindles fire", fr: "Ses fuseaux déchargent", zh: "肌梭放电" } }
+      - { id: s3, text: { en: "The sensory fibre carries it to the spinal cord", fr: "La fibre sensitive le porte jusqu'à la moelle", zh: "感觉纤维把信号传到脊髓" } }
+      - { id: s4, text: { en: "One synapse excites the motor neuron", fr: "Une synapse excite le motoneurone", zh: "一个突触兴奋运动神经元" } }
+      - { id: s5, text: { en: "The thigh muscle contracts and the leg kicks", fr: "Le muscle de la cuisse se contracte et la jambe se lève", zh: "大腿肌肉收缩，小腿踢起" } }
+    explain: { en: "Sensor, one synapse, the same muscle.", fr: "Capteur, une synapse, le même muscle.", zh: "感受器、一个突触、同一块肌肉。" }
+  - id: q2
+    kind: mc
+    prompt: { en: "Why is the stretch reflex so fast?", fr: "Pourquoi le réflexe myotatique est-il si rapide ?", zh: "牵张反射为什么这么快？" }
+    options:
+      - { id: a, text: { en: "Only one synapse lies between sensor and motor neuron", fr: "Une seule synapse sépare le capteur du motoneurone", zh: "感受器和运动神经元之间只有一个突触" } }
+      - { id: b, text: { en: "The brain plans it in advance", fr: "Le cerveau le planifie à l'avance", zh: "大脑提前计划好了" } }
+      - { id: c, text: { en: "The muscle has no nerve", fr: "Le muscle n'a pas de nerf", zh: "肌肉没有神经" } }
+    answer: a
+    explain: { en: "Each synapse adds delay; this loop has the fewest possible.", fr: "Chaque synapse ajoute un délai ; cette boucle en a le moins possible.", zh: "每个突触都会增加延迟；这个回路的突触最少。" }
+  - id: q3
+    kind: tfwhy
+    statement: { en: "During the knee jerk, the muscle at the back of the thigh contracts too.", fr: "Pendant le réflexe rotulien, le muscle de l'arrière de la cuisse se contracte aussi.", zh: "膝跳反射时，大腿后侧的肌肉也会收缩。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "An interneuron holds back its motor neurons, so it relaxes.", fr: "Un interneurone freine ses motoneurones : il se relâche.", zh: "一个中间神经元抑制它的运动神经元，所以它放松。" } }
+      - { id: r2, text: { en: "Both contract to lock the knee.", fr: "Les deux se contractent pour bloquer le genou.", zh: "两者都收缩来锁住膝盖。" } }
+    answerReason: r1
+    explain: { en: "Relaxing the opposing muscle lets the kick happen.", fr: "Relâcher le muscle opposé laisse le mouvement se faire.", zh: "对抗肌放松，踢腿才能完成。" }
+  - id: q4
+    kind: gap
+    prompt: { en: "Stretch sensors inside a muscle are called muscle ___.", fr: "Les capteurs d'étirement d'un muscle s'appellent des fuseaux ___.", zh: "肌肉里的牵张感受器叫作___。" }
+    options:
+      - { id: a, text: { en: "spindles", fr: "neuromusculaires", zh: "肌梭" } }
+      - { id: b, text: { en: "fibres", fr: "tendineux", zh: "肌纤维" } }
+      - { id: c, text: { en: "tendons", fr: "osseux", zh: "肌腱" } }
+    answer: a
+    explain: { en: "Spindle-shaped, lying alongside the ordinary fibres.", fr: "En forme de fuseau, couchés le long des fibres ordinaires.", zh: "呈梭形，与普通肌纤维平行排列。" }
+  - id: q5
+    kind: mc
+    prompt: { en: "The spindle's sensory fibre connects directly to…", fr: "La fibre sensitive du fuseau se branche directement sur…", zh: "肌梭的感觉纤维直接连接到……" }
+    options:
+      - { id: a, text: { en: "The motor neurons of the same muscle", fr: "Les motoneurones du même muscle", zh: "同一块肌肉的运动神经元" } }
+      - { id: b, text: { en: "The motor strip", fr: "La bande motrice", zh: "运动带" } }
+      - { id: c, text: { en: "The cerebellum only", fr: "Le cervelet seulement", zh: "只连到小脑" } }
+    answer: a
+    explain: { en: "That direct link is the single synapse.", fr: "Ce lien direct, c'est la synapse unique.", zh: "这个直接连接就是那唯一的突触。" }

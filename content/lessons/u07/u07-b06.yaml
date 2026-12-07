@@ -1,0 +1,68 @@
+id: u07-b06
+type: bite
+title: { en: "Exercise and muscle mass", fr: "L'exercice et la masse musculaire", zh: "运动与肌肉量" }
+sources: ["Exercise and Muscle Mass"]
+cards:
+  - id: c1
+    body:
+      en: >-
+        Strength training makes muscles bigger mainly by thickening the fibres you already have, packing in more of
+        the proteins that contract: [[muscle-hypertrophy]]. You don't grow new motor neurons. Early gains in
+        strength come partly from the nervous system learning to recruit units more fully. Endurance training builds
+        stamina instead: the fibres get better at using oxygen, with more blood vessels around them.
+      fr: "L'entraînement de force fait grossir les muscles surtout en épaississant les fibres déjà présentes, garnies de davantage de protéines qui se contractent : c'est l'[[muscle-hypertrophy|hypertrophie musculaire]]. Il ne pousse pas de nouveaux motoneurones. Les premiers gains de force viennent en partie du système nerveux, qui apprend à recruter les unités plus complètement. L'entraînement d'endurance construit plutôt la résistance : les fibres utilisent mieux l'oxygène, entourées de plus de vaisseaux sanguins."
+      zh: "力量训练让肌肉变大，主要靠加粗已有的纤维，在里面装进更多负责收缩的蛋白质：这就是[[muscle-hypertrophy|肌肉肥大]]。你并不会长出新的运动神经元。力量最初的增长，部分来自神经系统学会了更充分地募集运动单位。耐力训练则提高持久力：纤维更善于利用氧气，周围的血管也更多。"
+    verify: true
+  - id: c2
+    body:
+      en: >-
+        Muscle that isn't used shrinks: [[muscle-atrophy]], as in a leg after weeks in a cast. A muscle that loses its
+        nerve wastes away far more, because the motor neuron keeps the muscle healthy as well as moving it. So marked
+        wasting is a sign of damage to the lower motor neuron or its nerve, not to the brain.
+      fr: "Un muscle qui ne sert pas fond : c'est l'[[muscle-atrophy|atrophie musculaire]], comme pour une jambe après des semaines dans le plâtre. Un muscle qui perd son nerf fond bien davantage, car le motoneurone garde le muscle en bonne santé en plus de le faire bouger. Une fonte marquée signale donc une atteinte du motoneurone périphérique ou de son nerf, pas du cerveau."
+      zh: "不用的肌肉会萎缩：这就是[[muscle-atrophy|肌肉萎缩]]，比如腿打了几周石膏之后。失去神经支配的肌肉萎缩得严重得多，因为运动神经元不仅让肌肉动起来，还维持肌肉的健康。所以明显的肌肉萎缩提示下运动神经元或其神经受损，而不是大脑受损。"
+questions:
+  - id: q1
+    kind: mc
+    prompt: { en: "How does strength training mainly make a muscle bigger?", fr: "Comment l'entraînement de force fait-il surtout grossir un muscle ?", zh: "力量训练主要靠什么让肌肉变大？" }
+    options:
+      - { id: a, text: { en: "By thickening the fibres it already has", fr: "En épaississant les fibres déjà présentes", zh: "加粗已有的纤维" } }
+      - { id: b, text: { en: "By growing new motor neurons", fr: "En faisant pousser de nouveaux motoneurones", zh: "长出新的运动神经元" } }
+      - { id: c, text: { en: "By filling the muscle with water", fr: "En remplissant le muscle d'eau", zh: "让肌肉充满水" } }
+    answer: a
+    explain: { en: "More contracting proteins in each fibre.", fr: "Plus de protéines contractiles dans chaque fibre.", zh: "每根纤维里有更多负责收缩的蛋白质。" }
+  - id: q2
+    kind: tfwhy
+    statement: { en: "Weight training grows new motor neurons.", fr: "La musculation fait pousser de nouveaux motoneurones.", zh: "举重训练会长出新的运动神经元。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "It thickens fibres and trains recruitment; the motor neurons stay the same in number.", fr: "Elle épaissit les fibres et entraîne le recrutement ; le nombre de motoneurones ne change pas.", zh: "它加粗纤维并训练募集；运动神经元的数量不变。" } }
+      - { id: r2, text: { en: "Every workout adds a few hundred.", fr: "Chaque séance en ajoute quelques centaines.", zh: "每次训练都会增加几百个。" } }
+    answerReason: r1
+    explain: { en: "Early strength gains are partly the nervous system recruiting better.", fr: "Les premiers gains viennent en partie d'un meilleur recrutement.", zh: "最初的力量增长部分来自更好的募集。" }
+  - id: q3
+    kind: mc
+    prompt: { en: "A muscle wastes away the most when…", fr: "Un muscle fond le plus quand…", zh: "肌肉在什么情况下萎缩得最严重？" }
+    options:
+      - { id: a, text: { en: "Its nerve is cut", fr: "Son nerf est coupé", zh: "支配它的神经被切断" } }
+      - { id: b, text: { en: "You sleep in", fr: "On fait la grasse matinée", zh: "你睡了个懒觉" } }
+      - { id: c, text: { en: "You train it for endurance", fr: "On l'entraîne en endurance", zh: "你对它做耐力训练" } }
+    answer: a
+    explain: { en: "The motor neuron keeps the muscle healthy as well as moving it.", fr: "Le motoneurone garde le muscle en bonne santé en plus de le faire bouger.", zh: "运动神经元既让肌肉动，也维持肌肉的健康。" }
+  - id: q4
+    kind: match
+    prompt: { en: "Match each to its effect on muscle.", fr: "Associez chaque situation à son effet sur le muscle.", zh: "把每种情况和它对肌肉的影响配对。" }
+    pairs:
+      - { id: p1, left: { en: "Strength training", fr: "Entraînement de force", zh: "力量训练" }, right: { en: "Thicker fibres", fr: "Des fibres plus épaisses", zh: "纤维变粗" } }
+      - { id: p2, left: { en: "Endurance training", fr: "Entraînement d'endurance", zh: "耐力训练" }, right: { en: "Better use of oxygen", fr: "Une meilleure utilisation de l'oxygène", zh: "更好地利用氧气" } }
+      - { id: p3, left: { en: "Weeks in a cast", fr: "Des semaines dans le plâtre", zh: "打了几周石膏" }, right: { en: "Shrinking from disuse", fr: "Une fonte par manque d'usage", zh: "因不用而萎缩" } }
+    explain: { en: "Muscle adapts to what it is asked to do.", fr: "Le muscle s'adapte à ce qu'on lui demande.", zh: "肌肉会适应它被要求完成的工作。" }
+  - id: q5
+    kind: gap
+    prompt: { en: "Marked wasting points to damage of the ___ motor neuron or its nerve.", fr: "Une fonte marquée signale une atteinte du motoneurone ___ ou de son nerf.", zh: "明显的萎缩提示___运动神经元或其神经受损。" }
+    options:
+      - { id: a, text: { en: "lower", fr: "périphérique", zh: "下" } }
+      - { id: b, text: { en: "upper", fr: "central", zh: "上" } }
+      - { id: c, text: { en: "eye", fr: "oculaire", zh: "眼" } }
+    answer: a
+    explain: { en: "Keep this for the unit's Case.", fr: "Gardez-le en tête pour le cas de l'unité.", zh: "请记住这一点，本单元的病例会用到。" }

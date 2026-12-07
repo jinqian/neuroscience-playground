@@ -1,0 +1,68 @@
+id: u07-b09
+type: bite
+title: { en: "Movements on autopilot", fr: "Des mouvements en pilote automatique", zh: "自动进行的动作" }
+sources: ["Posture", "Postural Control", "Central Pattern Generator"]
+cards:
+  - id: c1
+    body:
+      en: >-
+        Standing still is constant work. The brainstem and spinal cord keep you upright using your balance organs, your
+        eyes and the sense of where your body is, [[proprioception]]. They also brace you before you move: lift an
+        arm quickly and your leg and back muscles tense a split second earlier, so you don't tip forward.
+      fr: "Rester debout immobile est un travail permanent. Le tronc cérébral et la moelle épinière vous tiennent droit grâce aux organes de l'équilibre, aux yeux et au sens de la position du corps, la [[proprioception]]. Ils vous préparent aussi avant de bouger : levez vite un bras, et les muscles des jambes et du dos se tendent une fraction de seconde avant, pour que vous ne basculiez pas en avant."
+      zh: "静静站着其实一直在工作。脑干和脊髓利用平衡器官、眼睛和感知身体位置的[[proprioception|本体感觉]]让你保持直立。它们还会在你动作之前做好准备：快速抬起一只手臂时，腿部和背部的肌肉会提前一瞬间绷紧，让你不会向前倾倒。"
+    verify: true
+  - id: c2
+    illustration: walking-rhythm
+    body:
+      en: >-
+        The rhythm of walking is made in the spinal cord by [[central-pattern-generator|central pattern generators]]:
+        groups of neurons for each leg that excite their own side and hold the other back, so the legs alternate. In
+        cats whose spinal cord has been cut off from the brain, the legs can still step on a treadmill. In people the
+        evidence is partial. The brain starts, stops and steers the rhythm.
+      fr: "Le rythme de la marche est produit dans la moelle épinière par des [[central-pattern-generator|générateurs centraux de rythme]] : des groupes de neurones pour chaque jambe qui excitent leur propre côté et freinent l'autre, si bien que les jambes alternent. Chez des chats dont la moelle a été séparée du cerveau, les pattes peuvent encore marcher sur un tapis roulant. Chez l'humain, les preuves sont partielles. Le cerveau lance, arrête et oriente le rythme."
+      zh: "走路的节律由脊髓里的[[central-pattern-generator|中枢模式发生器]]产生：每条腿各有一组神经元，它们兴奋本侧、抑制对侧，于是两腿交替运动。脊髓与大脑断开的猫，腿仍能在跑步机上迈步。在人身上，证据还不完整。大脑负责启动、停止和调整这种节律。"
+    verify: true
+questions:
+  - id: q1
+    kind: tap2d
+    prompt: { en: "Tap where the rhythm of walking is generated.", fr: "Touchez l'endroit où naît le rythme de la marche.", zh: "点击产生走路节律的部位。" }
+    figure: cns-pns
+    answer: spinal-cord
+    explain: { en: "Central pattern generators sit in the spinal cord; the brain only starts and steers them.", fr: "Les générateurs centraux de rythme sont dans la moelle épinière ; le cerveau ne fait que les lancer et les orienter.", zh: "中枢模式发生器位于脊髓；大脑只负责启动和调整它们。" }
+  - id: q2
+    kind: tfwhy
+    statement: { en: "When you lift an arm quickly, your back muscles tense only after the arm has moved.", fr: "Quand on lève vite un bras, les muscles du dos ne se tendent qu'après le mouvement du bras.", zh: "快速抬手臂时，背部肌肉在手臂动了之后才绷紧。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "The body braces a split second before, so you don't tip over.", fr: "Le corps se prépare une fraction de seconde avant, pour ne pas basculer.", zh: "身体会提前一瞬间做好准备，免得你失去平衡。" } }
+      - { id: r2, text: { en: "Back muscles never help with arm movements.", fr: "Les muscles du dos n'aident jamais aux mouvements du bras.", zh: "背部肌肉从不参与手臂动作。" } }
+    answerReason: r1
+    explain: { en: "Posture is adjusted ahead of the movement, not just after it.", fr: "La posture s'ajuste avant le mouvement, pas seulement après.", zh: "姿势在动作之前就已调整，而不只是在之后。" }
+  - id: q3
+    kind: mc
+    prompt: { en: "What keeps the two legs alternating?", fr: "Qu'est-ce qui fait alterner les deux jambes ?", zh: "是什么让两条腿交替运动？" }
+    options:
+      - { id: a, text: { en: "Each side's group of neurons holds the other side back", fr: "Le groupe de neurones de chaque côté freine l'autre côté", zh: "每侧的神经元群抑制对侧" } }
+      - { id: b, text: { en: "The motor strip decides each step", fr: "La bande motrice décide de chaque pas", zh: "运动带决定每一步" } }
+      - { id: c, text: { en: "The legs take turns resting", fr: "Les jambes se reposent à tour de rôle", zh: "两条腿轮流休息" } }
+    answer: a
+    explain: { en: "While one side is active, it silences the other.", fr: "Pendant qu'un côté est actif, il fait taire l'autre.", zh: "一侧活跃时，就让另一侧安静下来。" }
+  - id: q4
+    kind: mc
+    prompt: { en: "Which senses does posture rely on?", fr: "Sur quels sens repose la posture ?", zh: "维持姿势依靠哪些感觉？" }
+    options:
+      - { id: a, text: { en: "Balance organs, eyes and the sense of body position", fr: "Les organes de l'équilibre, les yeux et le sens de la position du corps", zh: "平衡器官、眼睛和身体位置感" } }
+      - { id: b, text: { en: "Only the eyes", fr: "Seulement les yeux", zh: "只有眼睛" } }
+      - { id: c, text: { en: "Only hearing", fr: "Seulement l'ouïe", zh: "只有听觉" } }
+    answer: a
+    explain: { en: "Close your eyes on one foot and feel the other two work harder.", fr: "Fermez les yeux sur un pied et sentez les deux autres travailler davantage.", zh: "闭上眼单脚站立，就能感到另外两种感觉更加吃力。" }
+  - id: q5
+    kind: gap
+    prompt: { en: "Spinal circuits that make the walking rhythm are called central pattern ___.", fr: "Les circuits de la moelle qui produisent le rythme de la marche s'appellent des générateurs centraux de ___.", zh: "产生走路节律的脊髓回路叫作中枢模式___。" }
+    options:
+      - { id: a, text: { en: "generators", fr: "rythme", zh: "发生器" } }
+      - { id: b, text: { en: "sensors", fr: "capteurs", zh: "感受器" } }
+      - { id: c, text: { en: "reflexes", fr: "réflexes", zh: "反射" } }
+    answer: a
+    explain: { en: "They generate a pattern without needing one from the brain.", fr: "Ils produisent un motif sans qu'il vienne du cerveau.", zh: "它们自己产生模式，不需要大脑提供。" }

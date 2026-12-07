@@ -1,0 +1,67 @@
+id: u07-b05
+type: bite
+title: { en: "Smallest first", fr: "Les plus petites d'abord", zh: "小的先上" }
+sources: ["Orderly Recruitment"]
+cards:
+  - id: c1
+    body:
+      en: >-
+        As you grip harder, the nervous system adds motor units in a fixed order: smallest first, biggest last. This
+        is the [[size-principle]]. It needs no planning: a small motor neuron reaches its firing threshold with less
+        input, so as the drive from above grows, the small ones start firing first.
+      fr: "Quand vous serrez plus fort, le système nerveux ajoute des unités motrices dans un ordre fixe : les plus petites d'abord, les plus grandes en dernier. C'est le [[size-principle|principe de taille]]. Il ne demande aucune planification : un petit motoneurone atteint son seuil de décharge avec moins d'entrée, donc quand la commande venue d'en haut augmente, les petits commencent à décharger en premier."
+      zh: "当你越握越紧时，神经系统会按固定顺序增加运动单位：最小的先上，最大的最后上。这就是[[size-principle|大小原则]]。它不需要任何计划：小的运动神经元只需较少的输入就能达到放电阈值，所以当上方传来的驱动增强时，小的会先开始放电。"
+  - id: c2
+    body:
+      en: >-
+        Smallest first gives fine control where you need it. At low forces each new unit adds only a tiny step, so you
+        can hold an egg; at high forces, big steps hardly matter. Force grows a second way too: each active unit fires
+        faster and faster, adding force until it reaches its full strength.
+      fr: "Les plus petites d'abord, c'est un contrôle fin là où il en faut. Aux faibles forces, chaque nouvelle unité n'ajoute qu'un tout petit pas : on peut tenir un œuf ; aux fortes forces, les grands pas ne gênent guère. La force augmente aussi d'une deuxième façon : chaque unité active décharge de plus en plus vite, et ajoute de la force jusqu'à sa pleine puissance."
+      zh: "小的先上，能在需要的地方实现精细控制。用力很小时，每加入一个新单位只增加一点点力量，所以你能握住一个鸡蛋；用力很大时，每一步大一些也无妨。力量还有第二种增长方式：每个已激活的单位放电越来越快，不断增加力量，直到达到它的全部力量。"
+questions:
+  - id: q1
+    kind: order
+    prompt: { en: "Put the steps of a grip getting harder in order.", fr: "Remettez dans l'ordre les étapes d'une prise de plus en plus forte.", zh: "把握力逐渐增大的步骤按顺序排列。" }
+    steps:
+      - { id: s1, text: { en: "Small, slow units start firing", fr: "Les petites unités lentes commencent à décharger", zh: "小的慢单位开始放电" } }
+      - { id: s2, text: { en: "Medium units join", fr: "Les unités moyennes s'ajoutent", zh: "中等单位加入" } }
+      - { id: s3, text: { en: "Big, fast units join", fr: "Les grandes unités rapides s'ajoutent", zh: "大的快单位加入" } }
+      - { id: s4, text: { en: "All units fire at their fastest", fr: "Toutes les unités déchargent au plus vite", zh: "所有单位都以最快速度放电" } }
+    explain: { en: "Recruitment by size, then everyone at full rate.", fr: "Un recrutement par taille, puis toutes à plein régime.", zh: "先按大小依次募集，最后全部以最高频率放电。" }
+  - id: q2
+    kind: mc
+    prompt: { en: "Why do small motor units join first?", fr: "Pourquoi les petites unités motrices s'ajoutent-elles en premier ?", zh: "为什么小的运动单位先加入？" }
+    options:
+      - { id: a, text: { en: "Small motor neurons reach threshold with less input", fr: "Les petits motoneurones atteignent leur seuil avec moins d'entrée", zh: "小的运动神经元需要较少输入就能达到阈值" } }
+      - { id: b, text: { en: "They are closer to the brain", fr: "Ils sont plus près du cerveau", zh: "它们离大脑更近" } }
+      - { id: c, text: { en: "The brain chooses them one by one", fr: "Le cerveau les choisit une par une", zh: "大脑逐个挑选它们" } }
+    answer: a
+    explain: { en: "The order comes from the neurons themselves, not from a plan.", fr: "L'ordre vient des neurones eux-mêmes, pas d'un plan.", zh: "这个顺序来自神经元自身，而不是来自计划。" }
+  - id: q3
+    kind: tfwhy
+    statement: { en: "Picking up a pencil uses your biggest motor units.", fr: "Prendre un crayon utilise vos plus grandes unités motrices.", zh: "拿起一支铅笔要用到最大的运动单位。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "Light forces only need the small units, which join first.", fr: "Les forces légères n'ont besoin que des petites unités, qui s'ajoutent en premier.", zh: "小的力量只需要先加入的小单位。" } }
+      - { id: r2, text: { en: "Big units always fire first.", fr: "Les grandes unités déchargent toujours en premier.", zh: "大单位总是先放电。" } }
+    answerReason: r1
+    explain: { en: "The big units wait for a real effort.", fr: "Les grandes unités attendent un vrai effort.", zh: "大单位要等到真正用力时才加入。" }
+  - id: q4
+    kind: mc
+    prompt: { en: "Which two ways make a muscle's force grow?", fr: "Quelles sont les deux façons d'augmenter la force d'un muscle ?", zh: "肌肉力量通过哪两种方式增长？" }
+    options:
+      - { id: a, text: { en: "Adding more units, and each firing faster", fr: "Ajouter des unités, et que chacune décharge plus vite", zh: "加入更多单位，以及每个单位放电更快" } }
+      - { id: b, text: { en: "Growing new fibres, and longer tendons", fr: "Faire pousser des fibres, et allonger les tendons", zh: "长出新纤维，以及肌腱变长" } }
+      - { id: c, text: { en: "Turning slow fibres into fast ones within seconds", fr: "Changer des fibres lentes en rapides en quelques secondes", zh: "几秒内把慢肌纤维变成快肌纤维" } }
+    answer: a
+    explain: { en: "Recruitment and firing rate work together.", fr: "Le recrutement et la fréquence de décharge travaillent ensemble.", zh: "募集和放电频率共同起作用。" }
+  - id: q5
+    kind: gap
+    prompt: { en: "The rule that motor units join smallest first is the ___ principle.", fr: "La règle selon laquelle les unités motrices s'ajoutent des plus petites aux plus grandes est le principe de ___.", zh: "运动单位从小到大依次加入的规律叫___原则。" }
+    options:
+      - { id: a, text: { en: "size", fr: "taille", zh: "大小" } }
+      - { id: b, text: { en: "all-or-none", fr: "tout ou rien", zh: "全或无" } }
+      - { id: c, text: { en: "crossing", fr: "croisement", zh: "交叉" } }
+    answer: a
+    explain: { en: "Named after the size of the motor neurons.", fr: "Nommé d'après la taille des motoneurones.", zh: "因运动神经元的大小而得名。" }

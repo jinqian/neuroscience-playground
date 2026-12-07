@@ -1,0 +1,70 @@
+id: u07-b03
+type: bite
+title: { en: "Slow and fast fibres", fr: "Fibres lentes et rapides", zh: "慢肌纤维与快肌纤维" }
+sources: ["Fast and Slow Fibers"]
+cards:
+  - id: c1
+    illustration: fibre-types
+    body:
+      en: >-
+        Muscles are bundles of long cells called fibres, of two broad kinds. [[slow-twitch-fibre|Slow fibres]] are red
+        with [[myoglobin]], which holds oxygen. They burn fuel with oxygen, contract gently and barely tire, so they
+        hold your posture all day. [[fast-twitch-fibre|Fast fibres]] are paler, thicker and stronger, but tire within
+        seconds: for sprints, jumps and lifting. Strictly, only the fastest kind is truly pale.
+      fr: "Les muscles sont des faisceaux de longues cellules appelées fibres, de deux grandes sortes. Les [[slow-twitch-fibre|fibres lentes]] sont rouges de [[myoglobin|myoglobine]], qui retient l'oxygène. Elles brûlent leur carburant avec de l'oxygène, se contractent doucement et se fatiguent à peine : elles tiennent la posture toute la journée. Les [[fast-twitch-fibre|fibres rapides]] sont plus pâles, plus épaisses et plus fortes, mais se fatiguent en quelques secondes : pour les sprints, les sauts et les charges. À vrai dire, seule la sorte la plus rapide est vraiment pâle."
+      zh: "肌肉是由叫作纤维的长细胞组成的束，纤维大致有两种。[[slow-twitch-fibre|慢肌纤维]]含有大量能储存氧气的[[myoglobin|肌红蛋白]]，因而呈红色。它们利用氧气燃烧能量，收缩温和，几乎不会疲劳，所以能整天维持姿势。[[fast-twitch-fibre|快肌纤维]]颜色较浅，更粗、更有力，但几秒钟就会疲劳，适合冲刺、跳跃和举重。严格来说，只有最快的那一类才真正呈苍白色。"
+    verify: true
+  - id: c2
+    body:
+      en: >-
+        Most muscles mix both, in proportions that suit their job. The deep calf muscle that keeps you upright is
+        mostly slow fibres; the muscles that move the eyes are mostly fast. Think of a chicken: dark leg meat, built
+        for standing all day, and white breast meat, used only for brief bursts of flapping.
+      fr: "La plupart des muscles mélangent les deux, dans des proportions adaptées à leur travail. Le muscle profond du mollet qui vous tient debout est surtout fait de fibres lentes ; les muscles qui bougent les yeux, surtout de fibres rapides. Pensez au poulet : la viande brune des cuisses, faite pour rester debout toute la journée, et le blanc, qui ne sert qu'à de brèves séries de battements d'ailes."
+      zh: "大多数肌肉两种纤维都有，比例与各自的工作相适应。让你站稳的小腿深层肌肉主要是慢肌纤维；转动眼睛的肌肉则主要是快肌纤维。想想鸡肉：深色的腿肉用来整天站立，白色的胸肉只用于短暂地扑腾翅膀。"
+    verify: true
+questions:
+  - id: q1
+    kind: match
+    prompt: { en: "Match each to its description.", fr: "Associez chaque terme à sa description.", zh: "把每一项和它的描述配对。" }
+    pairs:
+      - { id: p1, left: { en: "Slow fibre", fr: "Fibre lente", zh: "慢肌纤维" }, right: { en: "Red, tires slowly", fr: "Rouge, se fatigue lentement", zh: "红色，不易疲劳" } }
+      - { id: p2, left: { en: "Fast fibre", fr: "Fibre rapide", zh: "快肌纤维" }, right: { en: "Pale, strong, tires fast", fr: "Pâle, forte, se fatigue vite", zh: "苍白，有力，易疲劳" } }
+      - { id: p3, left: { en: "Myoglobin", fr: "Myoglobine", zh: "肌红蛋白" }, right: { en: "Holds oxygen in the fibre", fr: "Retient l'oxygène dans la fibre", zh: "在纤维里储存氧气" } }
+    explain: { en: "Colour, stamina and strength go together.", fr: "Couleur, endurance et force vont ensemble.", zh: "颜色、耐力和力量是相互关联的。" }
+  - id: q2
+    kind: mc
+    prompt: { en: "A sprinter's leg muscles rely most on…", fr: "Les muscles des jambes d'un sprinteur comptent surtout sur…", zh: "短跑运动员的腿部肌肉主要依靠……" }
+    options:
+      - { id: a, text: { en: "Fast fibres", fr: "Les fibres rapides", zh: "快肌纤维" } }
+      - { id: b, text: { en: "Slow fibres", fr: "Les fibres lentes", zh: "慢肌纤维" } }
+      - { id: c, text: { en: "Neither: sprinting uses no fibres", fr: "Aucune : le sprint n'utilise pas de fibres", zh: "都不是：冲刺不用肌纤维" } }
+    answer: a
+    explain: { en: "Ten seconds of maximum power is what fast fibres are for.", fr: "Dix secondes de puissance maximale : c'est le rôle des fibres rapides.", zh: "十秒钟的最大爆发力，正是快肌纤维的用武之地。" }
+  - id: q3
+    kind: tfwhy
+    statement: { en: "A chicken's leg meat is dark because it is full of slow fibres.", fr: "La viande des cuisses de poulet est brune parce qu'elle est pleine de fibres lentes.", zh: "鸡腿肉颜色深，是因为里面有大量慢肌纤维。" }
+    isTrue: true
+    reasons:
+      - { id: r1, text: { en: "Leg muscles hold the bird up all day, so they are rich in slow, myoglobin-red fibres.", fr: "Les muscles des pattes portent l'oiseau toute la journée : ils sont riches en fibres lentes, rouges de myoglobine.", zh: "腿部肌肉整天支撑着鸡的身体，所以富含因肌红蛋白而呈红色的慢肌纤维。" } }
+      - { id: r2, text: { en: "Leg meat is cooked for longer.", fr: "La viande des cuisses cuit plus longtemps.", zh: "腿肉煮得更久。" } }
+    answerReason: r1
+    explain: { en: "Breast muscles only flap briefly, so they are mostly fast, pale fibres.", fr: "Les muscles du blanc ne battent que brièvement : ils sont surtout faits de fibres rapides et pâles.", zh: "胸肌只用于短暂扑翅，所以主要是苍白的快肌纤维。" }
+  - id: q4
+    kind: gap
+    prompt: { en: "Slow fibres are red because they are rich in ___.", fr: "Les fibres lentes sont rouges parce qu'elles sont riches en ___.", zh: "慢肌纤维呈红色，是因为富含___。" }
+    options:
+      - { id: a, text: { en: "myoglobin", fr: "myoglobine", zh: "肌红蛋白" } }
+      - { id: b, text: { en: "calcium", fr: "calcium", zh: "钙" } }
+      - { id: c, text: { en: "fat", fr: "graisse", zh: "脂肪" } }
+    answer: a
+    explain: { en: "It holds oxygen, which slow fibres use to keep going.", fr: "Elle retient l'oxygène, dont les fibres lentes se servent pour durer.", zh: "它储存氧气，慢肌纤维靠氧气持续工作。" }
+  - id: q5
+    kind: mc
+    prompt: { en: "Which muscle is mostly slow fibres?", fr: "Quel muscle est surtout fait de fibres lentes ?", zh: "哪块肌肉主要由慢肌纤维组成？" }
+    options:
+      - { id: a, text: { en: "The deep calf muscle that keeps you upright", fr: "Le muscle profond du mollet qui vous tient debout", zh: "让你站稳的小腿深层肌肉" } }
+      - { id: b, text: { en: "The muscles that move the eyes", fr: "Les muscles qui bougent les yeux", zh: "转动眼睛的肌肉" } }
+      - { id: c, text: { en: "A chicken's breast", fr: "Le blanc de poulet", zh: "鸡胸肉" } }
+    answer: a
+    explain: { en: "Holding you up is a job that never stops.", fr: "Vous tenir debout est un travail qui ne s'arrête jamais.", zh: "支撑你站立是一项从不停歇的工作。" }
