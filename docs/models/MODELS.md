@@ -36,8 +36,11 @@ All come from `BodyParts3D_3.0_obj_99`, one body, so no alignment was needed. To
 | inferior-colliculus_L / _R | left / right inferior colliculus (FMA73435 / FMA73434), split out of the brainstem node |
 | mgn_L / _R | left / right medial geniculate body (FMA73310 / FMA73309) |
 | superior-colliculus_L / _R | left / right superior colliculus (FMA73423 / FMA73422), split out of the brainstem node |
+| caudate_L / _R | left / right caudate nucleus (FMA72827 / FMA72826) |
+| putamen_L / _R | left / right putamen (FMA72829 / FMA72828) |
+| globus-pallidus_L / _R | left / right globus pallidus (FMA72831 / FMA72830) |
 
-The visual-pathway nodes and the pituitary are built with `bounds: false`: they're left out of the centring and scaling, so adding them didn't move or resize any other node (checked node by node to 1e-4). The medial geniculate nodes are built the same way. The inferior colliculi were already counted inside `brainstem`; moving them into their own nodes left every node's box, including the brainstem's, unchanged.
+The visual-pathway nodes and the pituitary are built with `bounds: false`: they're left out of the centring and scaling, so adding them didn't move or resize any other node (checked node by node to 1e-4). The medial geniculate nodes, and the caudate, putamen and globus pallidus nodes, are built the same way. The inferior colliculi were already counted inside `brainstem`; moving them into their own nodes left every node's box, including the brainstem's, unchanged.
 
 ## Known gaps
 

@@ -285,3 +285,36 @@
   units: [u06]
   meshNodes: [superior-colliculus_L, superior-colliculus_R]
   partOf: brainstem
+- id: caudate
+  name:
+    en: "Caudate nucleus"
+    fr: "Noyau caudé"
+    zh: "尾状核"
+  note:
+    en: "A C-shaped part of the basal ganglia that curls along the wall of each lateral ventricle. With the putamen it forms the striatum, the basal ganglia's main input. It shrinks early in Huntington's disease."
+    fr: "Une partie des ganglions de la base en forme de C, qui s'enroule le long de la paroi de chaque ventricule latéral. Avec le putamen, il forme le striatum, la principale entrée des ganglions de la base. Il rétrécit tôt dans la maladie de Huntington."
+    zh: "基底神经节中呈 C 形的部分，沿着每个侧脑室的壁弯曲。它和壳核一起组成纹状体，即基底神经节的主要输入部分。亨廷顿病早期它就会萎缩。"
+  units: [u08]
+  meshNodes: [caudate_L, caudate_R]
+- id: putamen
+  name:
+    en: "Putamen"
+    fr: "Putamen"
+    zh: "壳核"
+  note:
+    en: "A rounded part of the basal ganglia on the outer side, under the insula. With the caudate it forms the striatum, which receives the cortex's plans and the dopamine from the substantia nigra."
+    fr: "Une partie arrondie des ganglions de la base, du côté externe, sous l'insula. Avec le noyau caudé, il forme le striatum, qui reçoit les plans du cortex et la dopamine de la substance noire."
+    zh: "基底神经节中靠外侧、位于脑岛下方的圆形部分。它和尾状核一起组成纹状体，接收来自皮层的计划和来自黑质的多巴胺。"
+  units: [u08]
+  meshNodes: [putamen_L, putamen_R]
+- id: globus-pallidus
+  name:
+    en: "Globus pallidus"
+    fr: "Globus pallidus"
+    zh: "苍白球"
+  note:
+    en: "A pale wedge of the basal ganglia tucked inside the curve of the putamen. Its inner part is the main output: it holds actions on a brake by inhibiting the thalamus."
+    fr: "Un coin pâle des ganglions de la base, logé dans la courbe du putamen. Sa partie interne est la principale sortie : elle tient les actions sous frein en inhibant le thalamus."
+    zh: "基底神经节中一块颜色较浅的楔形结构，藏在壳核的弯曲之内。它的内侧部是主要输出部分：通过抑制丘脑，让各种动作处于“刹车”状态。"
+  units: [u08]
+  meshNodes: [globus-pallidus_L, globus-pallidus_R]

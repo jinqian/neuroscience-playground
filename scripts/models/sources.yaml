@@ -43,3 +43,9 @@ nodes:
   pituitary: { files: [FMA13889], bounds: false }
   mgn_L: { files: [FMA73310], bounds: false }
   mgn_R: { files: [FMA73309], bounds: false }
+  caudate_L: { files: [FMA72827], bounds: false }
+  caudate_R: { files: [FMA72826], bounds: false }
+  putamen_L: { files: [FMA72829], bounds: false }
+  putamen_R: { files: [FMA72828], bounds: false }
+  globus-pallidus_L: { files: [FMA72831], bounds: false }
+  globus-pallidus_R: { files: [FMA72830], bounds: false }
