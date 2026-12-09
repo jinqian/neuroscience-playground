@@ -32,4 +32,13 @@ describe('the switchboard', () => {
       for (const v of Object.values(brakes(s))) { expect(Number.isFinite(v)).toBe(true); expect(v).toBeGreaterThanOrEqual(0); expect(v).toBeLessThanOrEqual(1) }
     }
   })
+  test('with the no-go cells lost, an unwanted action is never released more than the wanted one', () => {
+    for (let d = 0; d <= 1.0001; d += 0.05) {
+      const b = brakes(at(d, true))
+      expect(b.nose).toBeGreaterThanOrEqual(b.cup)
+    }
+  })
+  test('with the no-go cells lost and no dopamine, nothing gets through', () => {
+    expect(through(at(0, true))).toEqual([])
+  })
 })

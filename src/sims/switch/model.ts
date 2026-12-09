@@ -7,7 +7,7 @@ export type Action = 'cup' | 'nose' | 'foot'
 export const ACTIONS: Action[] = ['cup', 'nose', 'foot']
 export type SwitchState = { wanted: Action; dopamine: number; noGoLost: boolean }
 
-/** How strongly the cortex drives the wanted action, and the weak pull it puts on the others. */
+/** How strongly the cortex drives the wanted action, and the weaker pull it puts on the others; both pass through the go cells. */
 const WANT_DRIVE = 0.9
 const OTHER_DRIVE = 0.7
 /** An action gets through when its brake falls to this level or below. */
@@ -25,7 +25,7 @@ export function brakes(s: SwitchState): Record<Action, number> {
   for (const a of ACTIONS) {
     out[a] = a === s.wanted
       ? clamp(1 - WANT_DRIVE * go(s.dopamine))
-      : clamp(1 - OTHER_DRIVE + (s.noGoLost ? 0 : OTHER_DRIVE * noGo(s.dopamine)))
+      : clamp(1 - OTHER_DRIVE * go(s.dopamine) + (s.noGoLost ? 0 : OTHER_DRIVE * noGo(s.dopamine)))
   }
   return out
 }

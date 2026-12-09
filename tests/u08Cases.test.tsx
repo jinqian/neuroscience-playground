@@ -24,7 +24,8 @@ test('case 2\'s answer is the caudate and every candidate is explained', () => {
   const f = finalOf('u08-case-dance')
   expect(f.kind).toBe('tap3d')
   expect(f.answer).toBe('caudate')
-  expect([...(f.candidates ?? [])].sort()).toEqual(['caudate', 'cerebellum', 'globus-pallidus', 'putamen', 'thalamus'])
+  // The globus pallidus is hidden inside the putamen in 3D, so it isn't offered as a 3D candidate.
+  expect([...(f.candidates ?? [])].sort()).toEqual(['caudate', 'cerebellum', 'putamen', 'thalamus'])
   expect(Object.keys(f.explanations).sort()).toEqual([...(f.candidates ?? [])].sort())
 })
 

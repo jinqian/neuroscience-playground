@@ -54,12 +54,11 @@ clues:
 final:
   prompt: { en: "Which part of Daniel's brain is shrinking first? Tap it.", fr: "Quelle partie du cerveau de Daniel rétrécit en premier ? Touchez-la.", zh: "丹尼尔大脑的哪个部分最先萎缩？点击它。" }
   kind: tap3d
-  candidates: [caudate, putamen, globus-pallidus, thalamus, cerebellum]
+  candidates: [caudate, putamen, thalamus, cerebellum]
   answer: caudate
   explanations:
     caudate: { en: "Yes. The caudate, part of the striatum, shrinks early in Huntington's disease, and the no-go cells are among the first lost, so unwanted movements slip through.", fr: "Oui. Le noyau caudé, une partie du striatum, rétrécit tôt dans la maladie de Huntington, et les cellules du « non » sont parmi les premières perdues : des mouvements non voulus passent.", zh: "对。尾状核是纹状体的一部分，在亨廷顿病早期就会萎缩，而“不行”细胞是最早丢失的细胞之一，所以不想要的动作溜了出来。" }
     putamen: { en: "The putamen is also part of the striatum and is affected too, but the scan shows the caudate shrinking beside the ventricles.", fr: "Le putamen fait aussi partie du striatum et il est touché lui aussi, mais l'imagerie montre le noyau caudé qui rétrécit à côté des ventricules.", zh: "壳核也是纹状体的一部分，同样会受影响，但扫描显示的是脑室旁边的尾状核在萎缩。" }
-    globus-pallidus: { en: "The globus pallidus is the output, downstream of the cells being lost. It is not where the damage starts.", fr: "Le globus pallidus est la sortie, en aval des cellules qui disparaissent. Ce n'est pas là que la lésion commence.", zh: "苍白球是输出部分，位于正在丢失的细胞的下游。损伤不是从这里开始的。" }
     thalamus: { en: "The thalamus passes on the go-ahead; on its own it would not cause chorea or shrink in this pattern.", fr: "Le thalamus transmet le feu vert ; à lui seul, il ne causerait pas de chorée et ne rétrécirait pas ainsi.", zh: "丘脑负责传递“放行”信号；它本身不会引起舞蹈症，也不会以这种方式萎缩。" }
     cerebellum: { en: "Cerebellar damage makes movement clumsy, with misses near the target, not extra dance-like movements.", fr: "Une lésion du cervelet rend les gestes maladroits, avec des ratés près de la cible, pas des mouvements dansants en trop.", zh: "小脑受损会让动作笨拙、接近目标时够不准，而不是出现像跳舞一样的多余动作。" }
 solved:
