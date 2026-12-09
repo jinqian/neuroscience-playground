@@ -1,0 +1,86 @@
+id: u08-case-tremor
+type: case
+title: { en: "The trembling hand", fr: "La main qui tremble", zh: "颤抖的手" }
+sources: ["Parkinson's Disease", "Cerebellum and BG Cooperation"]
+story:
+  en: >-
+    Ruth, 68, has noticed her right hand trembling for about a year when it rests in her lap; it stops when she
+    reaches for her cup. Her handwriting has become small and cramped, she walks with short steps, and friends say
+    her face looks less expressive than it used to.
+  fr: "Ruth, 68 ans, remarque depuis environ un an que sa main droite tremble quand elle repose sur ses genoux ; le tremblement cesse quand elle tend la main vers sa tasse. Son écriture est devenue petite et serrée, elle marche à petits pas, et ses amis trouvent son visage moins expressif qu'avant."
+  zh: "68岁的露丝发现，大约一年来，她的右手放在腿上时会发抖；她伸手去拿杯子时就不抖了。她的字变得又小又挤，走路步子很小，朋友们说她的脸不像以前那么有表情了。"
+clues:
+  - id: k1
+    text: { en: "The tremor is at rest and fades when she moves. Finger to nose is accurate on both sides.", fr: "Le tremblement survient au repos et s'atténue quand elle bouge. Le doigt-nez est précis des deux côtés.", zh: "震颤出现在静止时，一动就减轻。两侧指鼻试验都很准确。" }
+    unlock:
+      id: q1
+      kind: tfwhy
+      statement: { en: "This is a cerebellar tremor.", fr: "C'est un tremblement d'origine cérébelleuse.", zh: "这是小脑性震颤。" }
+      isTrue: false
+      reasons:
+        - { id: r1, text: { en: "A cerebellar tremor grows near a target; hers is at rest and her reaching is accurate.", fr: "Un tremblement cérébelleux augmente près d'une cible ; le sien survient au repos et ses gestes sont précis.", zh: "小脑性震颤在接近目标时加重；她的震颤出现在静止时，而且伸手很准。" } }
+        - { id: r2, text: { en: "Every tremor comes from the cerebellum.", fr: "Tout tremblement vient du cervelet.", zh: "所有震颤都来自小脑。" } }
+      answerReason: r1
+      explain: { en: "Remember the damaged reach in the finger-to-nose Lab: hers looks nothing like it.", fr: "Rappelez-vous le geste avec lésion du Lab du doigt sur le nez : le sien n'y ressemble pas du tout.", zh: "回想一下指鼻试验 Lab 里受损的伸手：她的情况完全不一样。" }
+  - id: k2
+    text: { en: "Her movements are slow, and tapping her fingers gets smaller and smaller. Her right arm feels stiff when the doctor moves it for her. Strength and reflexes are normal.", fr: "Ses mouvements sont lents, et quand elle tapote des doigts, le geste rapetisse de plus en plus. Son bras droit est raide quand le médecin le bouge pour elle. La force et les réflexes sont normaux.", zh: "她的动作很慢，手指轻敲时幅度越来越小。医生帮她活动右臂时，感觉右臂很僵硬。力量和反射都正常。" }
+    unlock:
+      id: q2
+      kind: mc
+      prompt: { en: "What is the main problem here?", fr: "Quel est le problème principal ici ?", zh: "这里的主要问题是什么？" }
+      options:
+        - { id: a, text: { en: "Too little movement, not weakness", fr: "Trop peu de mouvement, pas de la faiblesse", zh: "动作太少，而不是无力" } }
+        - { id: b, text: { en: "Weak muscles", fr: "Des muscles faibles", zh: "肌肉无力" } }
+        - { id: c, text: { en: "Too much movement", fr: "Trop de mouvement", zh: "动作太多" } }
+      answer: a
+      explain: { en: "Slow, shrinking movements with normal strength: the brake stays on.", fr: "Des mouvements lents qui rapetissent, avec une force normale : le frein reste serré.", zh: "动作缓慢、越来越小，而力量正常：刹车一直踩着。" }
+  - id: k3
+    text: { en: "The signs began on her right side and are still worse there.", fr: "Les signes ont commencé du côté droit et y sont toujours plus marqués.", zh: "症状从她的右侧开始，现在仍然是右侧更重。" }
+    verify: true
+    unlock:
+      id: q3
+      kind: mc
+      prompt: { en: "Is a one-sided start usual in this illness?", fr: "Un début d'un seul côté est-il habituel dans cette maladie ?", zh: "这种病从一侧开始常见吗？" }
+      options:
+        - { id: a, text: { en: "Yes: it often starts on one side and stays worse there", fr: "Oui : elle commence souvent d'un côté et y reste plus marquée", zh: "常见：它常常从一侧开始，并一直在那侧更重" } }
+        - { id: b, text: { en: "No: it always starts on both sides equally", fr: "Non : elle commence toujours des deux côtés à égalité", zh: "不常见：它总是两侧同时开始" } }
+        - { id: c, text: { en: "Only after a stroke", fr: "Seulement après un AVC", zh: "只有在中风后才会" } }
+      answer: a
+      explain: { en: "The cell loss is uneven at first.", fr: "La perte de cellules est inégale au début.", zh: "一开始细胞的丢失并不均匀。" }
+      verify: true
+  - id: k4
+    text: { en: "A scan of dopamine function shows less dopamine reaching the striatum, worse on the left.", fr: "Une imagerie de la dopamine montre moins de dopamine atteignant le striatum, surtout à gauche.", zh: "多巴胺功能扫描显示，到达纹状体的多巴胺减少，左侧更明显。" }
+    verify: true
+    unlock:
+      id: q4
+      kind: mc
+      prompt: { en: "Her signs are on the right, but the dopamine loss is worse on the left. Why?", fr: "Ses signes sont à droite, mais la perte de dopamine est plus marquée à gauche. Pourquoi ?", zh: "她的症状在右侧，但多巴胺减少在左侧更明显。为什么？" }
+      options:
+        - { id: a, text: { en: "Each side's basal ganglia work with the cortex on that side, which moves the opposite body", fr: "Les ganglions de la base de chaque côté travaillent avec le cortex du même côté, qui fait bouger le côté opposé du corps", zh: "每侧基底神经节与同侧皮层一起工作，而这侧皮层控制对侧身体" } }
+        - { id: b, text: { en: "The scan was printed back to front", fr: "L'image a été imprimée à l'envers", zh: "扫描图印反了" } }
+        - { id: c, text: { en: "Dopamine flows from left to right", fr: "La dopamine coule de gauche à droite", zh: "多巴胺从左向右流动" } }
+      answer: a
+      explain: { en: "The left basal ganglia and left motor cortex move the right side of the body.", fr: "Les ganglions de la base gauches et le cortex moteur gauche font bouger le côté droit du corps.", zh: "左侧基底神经节和左侧运动皮层控制身体右侧。" }
+final:
+  prompt: { en: "Where have the cells been lost? Tap it.", fr: "Où les cellules ont-elles disparu ? Touchez l'endroit.", zh: "细胞在哪里丢失了？点击它。" }
+  kind: tap2d
+  figure: bg-circuit
+  answer: substantia-nigra-left
+  explanations:
+    substantia-nigra-left: { en: "Yes. The dopamine cells of the left substantia nigra have been lost, starving the left striatum of dopamine, so the right side of her body moves slowly, stiffly and with a tremor at rest.", fr: "Oui. Les cellules à dopamine de la substance noire gauche ont disparu, privant le striatum gauche de dopamine : le côté droit de son corps bouge lentement, avec raideur et un tremblement de repos.", zh: "对。左侧黑质的多巴胺细胞丢失了，左侧纹状体缺少多巴胺，所以她身体右侧的动作缓慢、僵硬，并有静止性震颤。" }
+    substantia-nigra-right: { en: "The right substantia nigra would go with signs on the left side of the body. Hers are worse on the right.", fr: "La substance noire droite irait avec des signes du côté gauche du corps. Les siens sont plus marqués à droite.", zh: "右侧黑质对应的是身体左侧的症状。而她的症状右侧更重。" }
+    striatum: { en: "The striatum is where the dopamine is missing, but its own cells are working. The loss is in the cells that send the dopamine.", fr: "Le striatum est l'endroit où la dopamine manque, mais ses propres cellules fonctionnent. La perte concerne les cellules qui envoient la dopamine.", zh: "纹状体是缺少多巴胺的地方，但它自己的细胞在正常工作。丢失的是输送多巴胺的细胞。" }
+    globus-pallidus: { en: "The globus pallidus holds the brake on too hard because dopamine is missing, but its cells are not the ones being lost.", fr: "Le globus pallidus serre trop le frein parce que la dopamine manque, mais ce ne sont pas ses cellules qui disparaissent.", zh: "因为缺少多巴胺，苍白球把刹车踩得太紧，但丢失的不是它的细胞。" }
+    subthalamic-nucleus: { en: "The subthalamic nucleus becomes overactive in Parkinson's disease, and deep brain stimulation often targets it, but its cells are not the ones being lost.", fr: "Le noyau subthalamique devient trop actif dans la maladie de Parkinson, et la stimulation cérébrale profonde le cible souvent, mais ce ne sont pas ses cellules qui disparaissent.", zh: "帕金森病中丘脑底核会过度活跃，脑深部电刺激也常以它为目标，但丢失的不是它的细胞。" }
+    thalamus: { en: "The thalamus passes on the go-ahead. Damage here would not cause a tremor at rest with low dopamine in the striatum.", fr: "Le thalamus transmet le feu vert. Une lésion ici ne causerait pas un tremblement de repos avec peu de dopamine dans le striatum.", zh: "丘脑负责传递“放行”信号。这里受损不会造成静止性震颤和纹状体多巴胺减少。" }
+    motor-strip: { en: "Damage to the motor strip would weaken the opposite side, with brisk reflexes. Her strength and reflexes are normal.", fr: "Une lésion de la bande motrice affaiblirait le côté opposé, avec des réflexes vifs. Sa force et ses réflexes sont normaux.", zh: "运动带受损会让对侧无力，反射亢进。而她的力量和反射都正常。" }
+    cerebellum: { en: "Cerebellar damage gives a tremor that grows near a target and inaccurate reaching. Her tremor is at rest, and her reaching is accurate.", fr: "Une lésion du cervelet donne un tremblement qui augmente près d'une cible et des gestes imprécis. Son tremblement survient au repos, et ses gestes sont précis.", zh: "小脑受损会出现接近目标时加重的震颤和伸手不准。她的震颤出现在静止时，伸手也很准。" }
+solved:
+  en: >-
+    Ruth has [[parkinsons-disease|Parkinson's disease]]. Dopamine cells in her left [[substantia-nigra|substantia
+    nigra]] have died, so on that side the go pathway is weak and the no-go pathway too strong. Her right side shows
+    it: a tremor at rest, [[bradykinesia|slowness]], stiffness and [[micrographia|small handwriting]]. Treatments
+    include [[levodopa]], which the brain turns into dopamine, and later sometimes
+    [[deep-brain-stimulation|deep brain stimulation]].
+  fr: "Ruth a la [[parkinsons-disease|maladie de Parkinson]]. Des cellules à dopamine de sa [[substantia-nigra|substance noire]] gauche sont mortes : de ce côté, la voie du « go » est faible et celle du « non » trop forte. Son côté droit le montre : un tremblement de repos, de la [[bradykinesia|lenteur]], de la raideur et une [[micrographia|écriture petite]]. Parmi les traitements : la [[levodopa|lévodopa]], que le cerveau transforme en dopamine, et plus tard parfois la [[deep-brain-stimulation|stimulation cérébrale profonde]]."
+  zh: "露丝患的是[[parkinsons-disease|帕金森病]]。她左侧[[substantia-nigra|黑质]]的多巴胺细胞死亡了，所以这一侧“行”通路变弱，“不行”通路太强。她的右侧表现了出来：静止性震颤、[[bradykinesia|动作缓慢]]、僵硬和[[micrographia|写字变小]]。治疗方法包括[[levodopa|左旋多巴]]（大脑会把它转化为多巴胺），以后有时还会用到[[deep-brain-stimulation|脑深部电刺激]]。"

@@ -38,11 +38,11 @@ export function BgCircuitArt(art: ArtProps) {
       <rect x="254" y="300" width="92" height="64" rx="18" fill="#ffe1c7" stroke={INK} strokeWidth="2" />
       <rect x="276" y="364" width="48" height="60" rx="16" fill="#ffe1c7" stroke={INK} strokeWidth="2" />
       <Region id="substantia-nigra-left" label="Left substantia nigra" art={art}>
-        <ellipse cx="278" cy="326" rx="20" ry="12" fill="transparent" />
+        <ellipse cx="278" cy="326" rx="22" ry="22" fill="transparent" />
         <path d="M262 330 C 268 318, 284 316, 294 322" fill="none" stroke="#3a2a40" strokeWidth="8" strokeLinecap="round" />
       </Region>
       <Region id="substantia-nigra-right" label="Right substantia nigra" art={art}>
-        <ellipse cx="322" cy="326" rx="20" ry="12" fill="transparent" />
+        <ellipse cx="322" cy="326" rx="22" ry="22" fill="transparent" />
         <path d="M338 330 C 332 318, 316 316, 306 322" fill="none" stroke="#3a2a40" strokeWidth="8" strokeLinecap="round" />
       </Region>
       <Region id="cerebellum" label="Cerebellum" art={art}>
