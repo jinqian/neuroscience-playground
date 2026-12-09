@@ -1,0 +1,72 @@
+id: u08-case-dance
+type: case
+title: { en: "The dance", fr: "La danse", zh: "舞蹈" }
+sources: ["Pathways"]
+story:
+  en: >-
+    Daniel, 41, has become fidgety over the past two years. His hands and face make sudden small jerks and twists
+    that look almost like dancing, and he often turns them into a deliberate gesture, like smoothing his hair. His
+    family has noticed he is more irritable and finds planning harder. His mother had something similar.
+  fr: "Daniel, 41 ans, est devenu agité ces deux dernières années. Ses mains et son visage font de petits mouvements brusques et des torsions soudaines qui ressemblent presque à une danse, et il les transforme souvent en geste volontaire, comme lisser ses cheveux. Sa famille le trouve plus irritable, et il a plus de mal à s'organiser. Sa mère avait quelque chose de semblable."
+  zh: "41岁的丹尼尔这两年变得坐立不安。他的手和脸会突然出现小小的抽动和扭动，看起来几乎像在跳舞；他常常把这些动作顺势变成有意的手势，比如捋一捋头发。家人注意到他更容易发脾气，也更难做计划。他的母亲以前也有过类似的情况。"
+clues:
+  - id: k1
+    text: { en: "The movements are unwanted, brief and irregular, and flow from one part of the body to another. Doctors call this chorea.", fr: "Les mouvements sont involontaires, brefs et irréguliers, et passent d'une partie du corps à une autre. Les médecins parlent de chorée.", zh: "这些动作是不由自主的、短暂而不规则，会从身体的一个部位转到另一个部位。医生称之为舞蹈症。" }
+    unlock:
+      id: q1
+      kind: mc
+      prompt: { en: "Too much movement is getting through. Which pathway's loss would let that happen?", fr: "Trop de mouvement passe. La perte de quelle voie le permettrait-elle ?", zh: "太多动作通过了。失去哪条通路会导致这种情况？" }
+      options:
+        - { id: a, text: { en: "The no-go pathway, which keeps unwanted actions braked", fr: "La voie du « non », qui maintient les actions non voulues sous frein", zh: "“不行”通路，它让不想要的动作保持刹住" } }
+        - { id: b, text: { en: "The go pathway", fr: "La voie du « go »", zh: "“行”通路" } }
+        - { id: c, text: { en: "The stretch reflex", fr: "Le réflexe myotatique", zh: "牵张反射" } }
+      answer: a
+      explain: { en: "Just like removing the no-go cells in the switchboard Lab.", fr: "Exactement comme quand on retire les cellules du « non » dans le Lab du standard.", zh: "就像在总开关台 Lab 里去掉“不行”细胞一样。" }
+  - id: k2
+    text: { en: "His strength and reflexes are normal, and finger to nose reaches the target, apart from the extra movements.", fr: "Sa force et ses réflexes sont normaux, et le doigt-nez atteint la cible, à part les mouvements en trop.", zh: "他的力量和反射都正常，指鼻试验也能碰到目标，只是多了些额外的动作。" }
+    unlock:
+      id: q2
+      kind: tfwhy
+      statement: { en: "These findings point to the motor path or the cerebellum.", fr: "Ces signes orientent vers la voie motrice ou le cervelet.", zh: "这些表现提示问题在运动通路或小脑。" }
+      isTrue: false
+      reasons:
+        - { id: r1, text: { en: "Strength and reflexes rule out the motor path, and accurate reaching argues against the cerebellum.", fr: "La force et les réflexes écartent la voie motrice, et des gestes précis plaident contre le cervelet.", zh: "力量和反射正常排除了运动通路，伸手准确也不支持小脑问题。" } }
+        - { id: r2, text: { en: "Extra movements always come from weak muscles.", fr: "Les mouvements en trop viennent toujours de muscles faibles.", zh: "多余的动作总是来自无力的肌肉。" } }
+      answerReason: r1
+      explain: { en: "That leaves the basal ganglia.", fr: "Il reste les ganglions de la base.", zh: "那就只剩下基底神经节了。" }
+  - id: k3
+    text: { en: "His mother had the same illness. A blood test shows an expanded repeat in his huntingtin gene.", fr: "Sa mère avait la même maladie. Une prise de sang montre une répétition allongée dans son gène de la huntingtine.", zh: "他的母亲患有同样的病。血液检测显示他的亨廷顿蛋白基因中有一段重复序列变长了。" }
+    verify: true
+    unlock:
+      id: q3
+      kind: mc
+      prompt: { en: "The illness passes from a parent with one changed copy of the gene. What chance does each of that parent's children have of inheriting it?", fr: "La maladie se transmet par un parent porteur d'une copie modifiée du gène. Quelle chance chaque enfant de ce parent a-t-il d'en hériter ?", zh: "这种病由带有一份变异基因的父母遗传。这位父母的每个孩子遗传到它的几率是多少？" }
+      options:
+        - { id: a, text: { en: "One in two", fr: "Une sur deux", zh: "二分之一" } }
+        - { id: b, text: { en: "One in four", fr: "Une sur quatre", zh: "四分之一" } }
+        - { id: c, text: { en: "Every child inherits it", fr: "Tous les enfants en héritent", zh: "每个孩子都会遗传" } }
+      answer: a
+      explain: { en: "Each child receives one of the parent's two copies, so it is like a coin toss.", fr: "Chaque enfant reçoit l'une des deux copies du parent : c'est comme pile ou face.", zh: "每个孩子会从这位父母的两份基因中得到一份，所以就像抛硬币一样。" }
+      verify: true
+  - id: k4
+    text: { en: "A brain scan shows the caudate shrunken on both sides, with the ventricles beside it enlarged.", fr: "Une imagerie cérébrale montre le noyau caudé rétréci des deux côtés, avec les ventricules voisins élargis.", zh: "脑部扫描显示两侧尾状核都萎缩了，旁边的脑室随之扩大。" }
+    verify: true
+final:
+  prompt: { en: "Which part of Daniel's brain is shrinking first? Tap it.", fr: "Quelle partie du cerveau de Daniel rétrécit en premier ? Touchez-la.", zh: "丹尼尔大脑的哪个部分最先萎缩？点击它。" }
+  kind: tap3d
+  candidates: [caudate, putamen, globus-pallidus, thalamus, cerebellum]
+  answer: caudate
+  explanations:
+    caudate: { en: "Yes. The caudate, part of the striatum, shrinks early in Huntington's disease, and the no-go cells are among the first lost, so unwanted movements slip through.", fr: "Oui. Le noyau caudé, une partie du striatum, rétrécit tôt dans la maladie de Huntington, et les cellules du « non » sont parmi les premières perdues : des mouvements non voulus passent.", zh: "对。尾状核是纹状体的一部分，在亨廷顿病早期就会萎缩，而“不行”细胞是最早丢失的细胞之一，所以不想要的动作溜了出来。" }
+    putamen: { en: "The putamen is also part of the striatum and is affected too, but the scan shows the caudate shrinking beside the ventricles.", fr: "Le putamen fait aussi partie du striatum et il est touché lui aussi, mais l'imagerie montre le noyau caudé qui rétrécit à côté des ventricules.", zh: "壳核也是纹状体的一部分，同样会受影响，但扫描显示的是脑室旁边的尾状核在萎缩。" }
+    globus-pallidus: { en: "The globus pallidus is the output, downstream of the cells being lost. It is not where the damage starts.", fr: "Le globus pallidus est la sortie, en aval des cellules qui disparaissent. Ce n'est pas là que la lésion commence.", zh: "苍白球是输出部分，位于正在丢失的细胞的下游。损伤不是从这里开始的。" }
+    thalamus: { en: "The thalamus passes on the go-ahead; on its own it would not cause chorea or shrink in this pattern.", fr: "Le thalamus transmet le feu vert ; à lui seul, il ne causerait pas de chorée et ne rétrécirait pas ainsi.", zh: "丘脑负责传递“放行”信号；它本身不会引起舞蹈症，也不会以这种方式萎缩。" }
+    cerebellum: { en: "Cerebellar damage makes movement clumsy, with misses near the target, not extra dance-like movements.", fr: "Une lésion du cervelet rend les gestes maladroits, avec des ratés près de la cible, pas des mouvements dansants en trop.", zh: "小脑受损会让动作笨拙、接近目标时够不准，而不是出现像跳舞一样的多余动作。" }
+solved:
+  en: >-
+    Daniel has [[huntingtons-disease|Huntington's disease]]. A change in the [[huntingtin]] gene slowly damages the
+    [[striatum]], starting with the caudate. The no-go cells are lost early, so unwanted movements, [[chorea]], slip
+    through; mood and planning change too. There is no cure yet. Medicines can calm the movements, and doctors and
+    genetic counsellors support the whole family.
+  fr: "Daniel a la [[huntingtons-disease|maladie de Huntington]]. Une modification du gène de la [[huntingtin|huntingtine]] abîme lentement le [[striatum]], en commençant par le noyau caudé. Les cellules du « non » disparaissent tôt : des mouvements non voulus, la [[chorea|chorée]], passent ; l'humeur et l'organisation changent aussi. Il n'existe pas encore de guérison. Des médicaments peuvent calmer les mouvements, et médecins et conseillers en génétique accompagnent toute la famille."
+  zh: "丹尼尔患的是[[huntingtons-disease|亨廷顿病]]。[[huntingtin|亨廷顿蛋白]]基因的变化会慢慢损伤[[striatum|纹状体]]，从尾状核开始。“不行”细胞很早就丢失，所以不想要的动作，也就是[[chorea|舞蹈症]]，溜了出来；情绪和计划能力也会改变。目前还无法治愈。药物可以让这些动作平静一些，医生和遗传咨询师会帮助整个家庭。"
