@@ -1,0 +1,48 @@
+id: u08-lab-reach
+type: lab
+title: { en: "Finger to nose", fr: "Le doigt sur le nez", zh: "指鼻试验" }
+sources: ["Cerebellar Functions"]
+intro:
+  - id: c1
+    body:
+      en: >-
+        Doctors test the [[cerebellum]] by asking someone to touch their nose, then the doctor's finger, and back. A
+        healthy reach slows down smoothly and stops on the target, because the cerebellum predicts where the arm is
+        going and brakes in time.
+      fr: "Les médecins testent le [[cerebellum|cervelet]] en demandant à la personne de toucher son nez, puis le doigt du médecin, et de revenir. Un geste sain ralentit en douceur et s'arrête sur la cible, car le cervelet prédit où va le bras et freine à temps."
+      zh: "医生检查[[cerebellum|小脑]]时，会让被检查者先摸自己的鼻子，再摸医生的手指，然后再回来。健康的伸手会平稳减速、停在目标上，因为小脑预测手臂要到哪里，能及时刹住。"
+  - id: c2
+    body:
+      en: >-
+        Here, switch the cerebellum to damaged and watch what happens to the same reach, then find a way to land
+        anyway. Tick Calm view to see each reach as a finished path instead of a moving finger.
+      fr: "Ici, passez le cervelet en « lésé » et observez ce que devient le même geste, puis trouvez un moyen d'atteindre quand même la cible. Cochez Vue calme pour voir chaque geste comme un trajet terminé plutôt qu'un doigt en mouvement."
+      zh: "在这里把小脑切换为“受损”，看看同样的伸手会变成什么样，再想办法仍然落到目标上。勾选“平静视图”，每次伸手都会显示为完整的轨迹，而不是移动的手指。"
+sim: reach
+goal: { en: "Finish all three steps: a healthy reach, a damaged one, and a damaged reach that still lands.", fr: "Terminez les trois étapes : un geste sain, un geste avec lésion, et un geste avec lésion qui atteint quand même la cible.", zh: "完成全部三步：一次健康的伸手、一次受损的伸手，以及一次受损但仍落在目标上的伸手。" }
+simplified:
+  en: >-
+    Here the only difference is that the damaged arm steers on news that arrives late, about a tenth of a second.
+    Real cerebellar damage has many causes and patterns, and people also use their eyes to guide a reach. The
+    sideways wobble is drawn larger than life so you can see it.
+  fr: "Ici, la seule différence est que le bras lésé se guide sur des nouvelles qui arrivent en retard, d'environ un dixième de seconde. Une vraie lésion du cervelet a bien des causes et des formes, et l'on se sert aussi de ses yeux pour guider un geste. Le tremblement latéral est dessiné plus grand que nature pour qu'on le voie."
+  zh: "这里唯一的区别是：受损的手臂依据滞后约十分之一秒的信息来调整。真实的小脑损伤有很多原因和表现，人们伸手时也会用眼睛来引导。侧向的晃动画得比实际大，方便你看清。"
+reflection:
+  - id: q1
+    kind: mc
+    prompt: { en: "Why does the damaged reach overshoot?", fr: "Pourquoi le geste avec lésion dépasse-t-il la cible ?", zh: "为什么受损的伸手会冲过头？" }
+    options:
+      - { id: a, text: { en: "It brakes on late news, so it brakes too late", fr: "Il freine sur des nouvelles en retard, donc trop tard", zh: "它依据滞后的信息刹车，所以刹得太晚" } }
+      - { id: b, text: { en: "The arm muscles are weak", fr: "Les muscles du bras sont faibles", zh: "手臂肌肉无力" } }
+      - { id: c, text: { en: "The eyes can't see the target", fr: "Les yeux ne voient pas la cible", zh: "眼睛看不见目标" } }
+    answer: a
+    explain: { en: "Strength is fine; what's missing is the prediction of where the arm is going.", fr: "La force est intacte ; ce qui manque, c'est la prédiction de l'endroit où va le bras.", zh: "力量是正常的；缺少的是对手臂去向的预测。" }
+  - id: q2
+    kind: tfwhy
+    statement: { en: "A tremor that grows as the finger nears the target points to the cerebellum.", fr: "Un tremblement qui augmente à l'approche de la cible oriente vers le cervelet.", zh: "手指越接近目标抖得越厉害，提示问题在小脑。" }
+    isTrue: true
+    reasons:
+      - { id: r1, text: { en: "Near the target the corrections are busiest, and each one comes too late.", fr: "Près de la cible, les corrections sont les plus nombreuses, et chacune arrive trop tard.", zh: "靠近目标时纠正最频繁，而每次纠正都来得太晚。" } }
+      - { id: r2, text: { en: "Any tremor at all means the cerebellum is damaged.", fr: "N'importe quel tremblement signifie que le cervelet est lésé.", zh: "任何震颤都意味着小脑受损。" } }
+    answerReason: r1
+    explain: { en: "A tremor at rest is a different sign, which you'll meet with the basal ganglia.", fr: "Un tremblement au repos est un autre signe, que vous rencontrerez avec les ganglions de la base.", zh: "静止时的震颤是另一种体征，你会在基底神经节部分遇到。" }

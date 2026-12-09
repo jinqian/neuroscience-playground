@@ -636,3 +636,14 @@ button { font: inherit; color: inherit; }
 @media (prefers-reduced-motion: reduce) {
   .hammer__leg g { transition: none; }
 }
+
+/* Finger to nose */
+.reach__view { width: 100%; max-width: 560px; height: auto; display: block; margin: 0 auto; }
+.reach__head { fill: #f2c9a0; stroke: #0d0b1a; stroke-width: 2; }
+.reach__nose { fill: #e0ad80; stroke: #0d0b1a; stroke-width: 1.5; }
+.reach__target { fill: none; stroke: #f5d77a; stroke-width: 3; stroke-dasharray: 4 3; }
+.reach__label { fill: #a49dc2; font-size: 13px; font-weight: 800; }
+.reach__path { fill: none; stroke: #ff5fa8; stroke-width: 3; stroke-linejoin: round; }
+.reach__ghost { fill: none; stroke: #9ff0b6; stroke-width: 2; opacity: .45; }
+.reach__arm { stroke: #f2c9a0; stroke-width: 12; stroke-linecap: round; opacity: .85; }
+.reach__tip { fill: #f2c9a0; stroke: #0d0b1a; stroke-width: 2; }
