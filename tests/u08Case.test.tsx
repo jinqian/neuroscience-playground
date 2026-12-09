@@ -1,7 +1,6 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { load } from 'js-yaml'
-import { createElement } from 'react'
 import { renderToStaticMarkup } from 'react-dom/server'
 import { expect, test } from 'vitest'
 import { LanguageProvider } from '../src/i18n/LanguageProvider'
@@ -20,7 +19,7 @@ test('the wobble Case\'s answer is the right cerebellar hemisphere and every reg
 })
 
 test('the figure puts their right on our right', () => {
-  const html = renderToStaticMarkup(createElement(LanguageProvider, { lang: 'en', children: createElement(CerebellumBackArt, { onTap: () => {} }) }))
+  const html = renderToStaticMarkup(<LanguageProvider lang="en"><CerebellumBackArt onTap={() => {}} /></LanguageProvider>)
   const meanX = (label: string) => {
     const group = html.split(`aria-label="${label}"`)[1].split('</g>')[0]
     const d = / d="([^"]+)"/.exec(group)![1]
