@@ -10,6 +10,11 @@ import { LABYRINTH_REGIONS, LabyrinthArt } from './labyrinth'
 import { HairCellArt } from './hairCell'
 import { MotorHierarchyArt } from './motorHierarchy'
 import { MOTOR_PATH_REGIONS, MotorPathArt } from './motorPath'
+import { CerebellumPartsArt } from './cerebellumParts'
+import { PurkinjeCircuitArt } from './purkinjeCircuit'
+import { DoubleCrossingArt } from './doubleCrossing'
+import { EfferenceCopyArt } from './efferenceCopy'
+import { CEREBELLUM_BACK_REGIONS, CerebellumBackArt } from './cerebellumBack'
 import { FibreTypesArt } from './fibreTypes'
 import { MotorUnitsArt } from './motorUnits'
 import { StretchReflexArt } from './stretchReflex'
@@ -102,6 +107,11 @@ export const ILLUSTRATIONS: Record<string, FC> = {
   'eye-movements': EyeMovementsArt,
   'motor-hierarchy': MotorHierarchyArt,
   'motor-path': () => <MotorPathArt labels />,
+  'cerebellum-parts': () => <CerebellumPartsArt labels />,
+  'purkinje-circuit': () => <PurkinjeCircuitArt labels />,
+  'double-crossing': () => <DoubleCrossingArt labels />,
+  'efference-copy': () => <EfferenceCopyArt labels />,
+  'cerebellum-back': () => <CerebellumBackArt labels />,
   'fibre-types': FibreTypesArt,
   'motor-units': MotorUnitsArt,
   'stretch-reflex': StretchReflexArt,
@@ -128,4 +138,5 @@ export const FIGURES: Record<string, { Component: FC<FigureProps>; regions: stri
   'ear-pathway': { Component: (p) => <EarPathwayArt onTap={p.onTap} picked={p.picked} sideLabels />, regions: EAR_PATHWAY_REGIONS },
   labyrinth: { Component: (p) => <LabyrinthArt onTap={p.onTap} picked={p.picked} />, regions: LABYRINTH_REGIONS },
   'motor-path': { Component: (p) => <MotorPathArt onTap={p.onTap} picked={p.picked} />, regions: MOTOR_PATH_REGIONS },
+  'cerebellum-back': { Component: (p) => <CerebellumBackArt onTap={p.onTap} picked={p.picked} />, regions: CEREBELLUM_BACK_REGIONS },
 }
