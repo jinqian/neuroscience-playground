@@ -696,3 +696,23 @@ button { font: inherit; color: inherit; }
 .prism__dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #9ff0b6; }
 .prism__dot.prism__bar--on { background: #4cc9f0; }
 .prism__dot.prism__bar--damaged { background: #ff5fa8; }
+
+/* The switchboard */
+.switch__board { width: 100%; max-width: 560px; height: auto; display: block; margin: 0 auto; }
+.switch__label { fill: #a49dc2; font-size: 12px; font-weight: 800; }
+.switch__label--wanted { fill: #fff; }
+.switch__label--small { font-size: 11px; }
+.switch__label--dark { fill: #0d0b1a; }
+.switch__lamp { fill: #2e2850; stroke: #4a4370; stroke-width: 2; }
+.switch__lamp--on { fill: #f5d77a; stroke: #fff3c4; filter: drop-shadow(0 0 6px #f5d77a); }
+.switch__path { stroke: #4a4370; stroke-width: 4; }
+.switch__brake-slot { fill: #1a1530; stroke: #4a4370; stroke-width: 1.5; }
+.switch__brake { fill: #ff5fa8; }
+.switch__mark { stroke: #f5d77a; stroke-width: 2; stroke-dasharray: 4 3; }
+.switch__thalamus { fill: #9ad1ff; }
+.switch__go { fill: #9ff0b6; stroke: #0d0b1a; stroke-width: 1.5; }
+.switch__nogo { fill: #ff5fa8; stroke: #0d0b1a; stroke-width: 1.5; }
+.switch__nogo--lost { opacity: .3; }
+.switch__cross { stroke: #fff; stroke-width: 3; stroke-linecap: round; }
+.switch__da { fill: #c77dff; }
+.switch__da-track { fill: none; stroke: #4a4370; stroke-width: 1.5; }

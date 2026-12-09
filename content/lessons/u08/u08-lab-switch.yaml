@@ -1,0 +1,47 @@
+id: u08-lab-switch
+type: lab
+title: { en: "The switchboard", fr: "Le standard", zh: "总开关台" }
+sources: ["Action Selection", "Pathways"]
+intro:
+  - id: c1
+    body:
+      en: >-
+        At any moment the cortex has several ideas for movement. The [[basal-ganglia|basal ganglia]] keep every one
+        of them on a brake. To let one go ahead, their go cells release its brake, while their no-go cells press
+        harder on the rest. Dopamine helps both: it strengthens go and quiets no-go.
+      fr: "À tout moment, le cortex a plusieurs idées de mouvement. Les [[basal-ganglia|ganglions de la base]] les tiennent toutes sous frein. Pour en laisser passer une, leurs cellules du « go » relâchent son frein, tandis que leurs cellules du « non » appuient plus fort sur les autres. La dopamine aide les deux : elle renforce le « go » et calme le « non »."
+      zh: "任何时候，皮层都有好几个动作的念头。[[basal-ganglia|基底神经节]]把它们全都刹住。要让其中一个执行，它们的“行”细胞会松开这个动作的刹车，同时“不行”细胞把其他动作刹得更紧。多巴胺对两者都有帮助：它增强“行”，抑制“不行”。"
+  - id: c2
+    body:
+      en: >-
+        Here you run the switchboard: pick a movement, press Go, and watch the brakes. Then see what happens with too
+        little dopamine, and without the no-go cells. Tick Calm view to see each round as a finished picture.
+      fr: "Ici, c'est vous qui tenez le standard : choisissez un mouvement, appuyez sur Go et regardez les freins. Voyez ensuite ce qui se passe avec trop peu de dopamine, puis sans les cellules du « non ». Cochez Vue calme pour voir chaque tour comme une image terminée."
+      zh: "在这里由你来操作总开关台：选一个动作，按“开始”，看着刹车的变化。然后看看多巴胺太少时、以及没有“不行”细胞时会发生什么。勾选“平静视图”，每一轮都会显示为完成后的画面。"
+sim: switch
+goal: { en: "Finish all three steps: release one movement, slow it with low dopamine, and let extra movements through without the no-go cells.", fr: "Terminez les trois étapes : libérez un mouvement, ralentissez-le avec peu de dopamine, et laissez passer des mouvements en trop sans les cellules du « non ».", zh: "完成全部三步：放行一个动作，用低多巴胺让它变慢，再在没有“不行”细胞时让多余的动作通过。" }
+simplified:
+  en: >-
+    Real basal ganglia loops have more parts than this, and the go and no-go pathways work on each other.
+    Dopamine's effects are more complicated than a single dial, and in real disease many other cells change too.
+  fr: "Les vraies boucles des ganglions de la base ont plus de parties que cela, et les voies du « go » et du « non » agissent l'une sur l'autre. Les effets de la dopamine sont plus complexes qu'un simple bouton, et dans une vraie maladie, bien d'autres cellules changent aussi."
+  zh: "真实的基底神经节回路比这复杂得多，“行”和“不行”两条通路也会相互影响。多巴胺的作用不止一个旋钮那么简单，而在真实的疾病中，还有很多其他细胞也会发生变化。"
+reflection:
+  - id: q1
+    kind: mc
+    prompt: { en: "Why did the wanted movement start late with low dopamine?", fr: "Pourquoi le mouvement voulu a-t-il démarré tard avec peu de dopamine ?", zh: "为什么多巴胺低时，想做的动作启动得晚？" }
+    options:
+      - { id: a, text: { en: "The go cells were too weak to release its brake fully", fr: "Les cellules du « go » étaient trop faibles pour relâcher complètement son frein", zh: "“行”细胞太弱，无法完全松开它的刹车" } }
+      - { id: b, text: { en: "The muscles were tired", fr: "Les muscles étaient fatigués", zh: "肌肉累了" } }
+      - { id: c, text: { en: "The cortex forgot the movement", fr: "Le cortex a oublié le mouvement", zh: "皮层忘记了这个动作" } }
+    answer: a
+    explain: { en: "The command was there; the brake stayed partly on.", fr: "L'ordre était là ; le frein est resté en partie serré.", zh: "指令是有的；只是刹车还有一部分没松开。" }
+  - id: q2
+    kind: tfwhy
+    statement: { en: "Losing the no-go cells causes too little movement.", fr: "Perdre les cellules du « non » cause trop peu de mouvement.", zh: "失去“不行”细胞会导致动作太少。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "Without no-go, the brakes on unwanted movements aren't pressed, so extra movements slip through.", fr: "Sans le « non », les freins des mouvements non voulus ne sont plus serrés : des mouvements en trop passent.", zh: "没有“不行”，不想要的动作就没有被刹紧，多余的动作就溜了出来。" } }
+      - { id: r2, text: { en: "No-go cells make muscles stronger.", fr: "Les cellules du « non » rendent les muscles plus forts.", zh: "“不行”细胞让肌肉更有力。" } }
+    answerReason: r1
+    explain: { en: "Too much movement: the pattern of Huntington's disease, which you'll meet next.", fr: "Trop de mouvement : le tableau de la maladie de Huntington, que vous allez rencontrer ensuite.", zh: "动作太多：这正是亨廷顿病的表现，你接下来就会遇到。" }
