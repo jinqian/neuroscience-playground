@@ -14,8 +14,9 @@ type Game = { stage: number; asking: boolean; feedback: { ok: boolean; key: UiKe
 function judgeStroke(g: Game, s: Stroke): Game {
   const step = TICKLE_STEPS[g.stage]
   if (step === 'self') {
-    if (s.who === 'self' && s.delay === 0 && s.angle === 0) return { ...g, stage: 1, feedback: { ok: true, key: 'tickleDone1' } }
-    return g
+    if (s.who !== 'self') return { ...g, feedback: { ok: false, key: 'tickleNeedSelf' } }
+    if (s.delay === 0 && s.angle === 0) return { ...g, stage: 1, feedback: { ok: true, key: 'tickleDone1' } }
+    return { ...g, feedback: { ok: false, key: 'tickleNeedZero' } }
   }
   if (step === 'delay') {
     if (s.who !== 'self') return { ...g, feedback: { ok: false, key: 'tickleNeedSelf' } }

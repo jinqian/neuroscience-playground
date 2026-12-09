@@ -515,7 +515,7 @@ export const uiFr: Record<keyof typeof uiEn, string> = {
   reachDone1: "Un geste fluide qui ralentit et s'arrête sur la cible. Le cervelet prédit où va le bras, il peut donc freiner à temps.",
   reachRightWhen: "Exact : près de la cible. En se guidant sur des nouvelles en retard, chaque correction arrive trop tard et dépasse dans l'autre sens. C'est un tremblement intentionnel.",
   reachWrongWhen: "Regardez de nouveau le trajet : où zigzague-t-il le plus ?",
-  reachDone3: "Lentement, le retard des nouvelles compte moins, et le doigt se pose. Les personnes atteintes au cervelet apprennent souvent à bouger lentement et prudemment.",
+  reachDone3: "Lentement, le retard des nouvelles compte moins, et le doigt se pose. Bouger lentement est une façon de compenser un cervelet lésé.",
   reachSlowMissed: "Pas encore tout à fait sur la cible. Vérifiez que la vitesse est réglée sur lente.",
   reachAllDone: "Terminé ! Un cervelet lésé fait dépasser le geste et trembler près de la cible, même si la force est intacte.",
   reachGo: "Tendre le bras",
@@ -599,4 +599,6 @@ export const uiFr: Record<keyof typeof uiEn, string> = {
   prismKeyOn: "lunettes mises",
   prismKeyOff: "lunettes retirées",
   prismKeyDamaged: "cervelet lésé",
+  reachNeedQuick: "Pour cette étape, réglez la vitesse sur Rapide.",
+  tickleNeedZero: "Pour cette étape, remettez le délai et l'angle à zéro.",
 }

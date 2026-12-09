@@ -18,4 +18,7 @@ describe('tickle yourself', () => {
     expect(tickle('self', 0, 0)).toBeLessThan(TICKLES_AT)
     expect(tickle('self', 200, 0)).toBeGreaterThanOrEqual(TICKLES_AT)
   })
+  test('a 90° angle alone is enough to tickle', () => {
+    expect(tickle('self', 0, 90)).toBeGreaterThanOrEqual(TICKLES_AT)
+  })
 })

@@ -28,8 +28,14 @@ const line = (pts: ReachPoint[]) => pts.map((p) => `${px(p).toFixed(1)},${py(p).
 /** Moves the Lab on when a finished reach meets the current step. */
 function judgeReach(g: Game, c: Cerebellum, s: Speed, path: ReachPoint[]): Game {
   const step = REACH_STEPS[g.stage]
-  if (step === 'healthy' && c === 'healthy' && s === 'quick' && landed(path)) return { ...g, stage: 1, feedback: { ok: true, key: 'reachDone1' } }
-  if (step === 'damaged' && !g.asking && c === 'damaged' && s === 'quick') return { ...g, asking: true, feedback: null }
+  if (step === 'healthy' && c === 'healthy') {
+    if (s === 'quick' && landed(path)) return { ...g, stage: 1, feedback: { ok: true, key: 'reachDone1' } }
+    return { ...g, feedback: { ok: false, key: 'reachNeedQuick' } }
+  }
+  if (step === 'damaged' && !g.asking && c === 'damaged') {
+    if (s === 'quick') return { ...g, asking: true, feedback: null }
+    return { ...g, feedback: { ok: false, key: 'reachNeedQuick' } }
+  }
   if (step === 'slow' && c === 'damaged') {
     if (s === 'slow' && landed(path)) return { ...g, stage: 3, feedback: { ok: true, key: 'reachDone3' } }
     return { ...g, feedback: { ok: false, key: 'reachSlowMissed' } }
@@ -107,6 +113,15 @@ export function ReachSim({ onGoalMet, goalMet: reached }: SimProps) {
     setRun(r)
     if (calm) finish(r)
   }
+  /** Turning Calm view on mid-reach shows the whole reach at once and judges it. */
+  const changeCalm = (on: boolean) => {
+    setCalm(on)
+    if (on && run && run.shown < path.length) {
+      const r = { ...run, shown: Number.POSITIVE_INFINITY }
+      setRun(r)
+      finish(r)
+    }
+  }
   const chooseCerebellum = (c: Cerebellum) => { if (c !== cerebellum) { setCerebellum(c); setRun(null) } }
   const chooseSpeed = (s: Speed) => { if (s !== speed) { setSpeed(s); setRun(null) } }
   const answer = (w: When) => setG((x) => (w === 'target'
@@ -131,7 +146,7 @@ export function ReachSim({ onGoalMet, goalMet: reached }: SimProps) {
         </div>
       )}
 
-      <div className="chair__top"><CalmSwitch calm={calm} onChange={setCalm} /></div>
+      <div className="chair__top"><CalmSwitch calm={calm} onChange={changeCalm} /></div>
 
       <svg viewBox="0 0 400 200" className="reach__view" role="img" aria-label={t('reachView', lang)}>
         <circle cx="40" cy={MID_Y} r="30" className="reach__head" />

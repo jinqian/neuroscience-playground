@@ -8,7 +8,7 @@ export type Who = 'self' | 'other'
 
 const BASE = 0.15
 const DELAY_PART = 0.55
-const ANGLE_PART = 0.3
+const ANGLE_PART = 0.4
 const DELAY_FULL_MS = 200
 const ANGLE_FULL_DEG = 90
 /** Your own stroke never tickles quite as much as someone else's. */

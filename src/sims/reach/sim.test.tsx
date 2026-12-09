@@ -67,6 +67,30 @@ describe('finger to nose', () => {
     expect(readout()).toContain(t('reachMissed', 'en'))
   })
 
+  test('turning Calm view on mid-reach finishes the reach', () => {
+    vi.useFakeTimers()
+    reduceMotion(false)
+    const { click, readout } = setup()
+    click('reachGo')
+    act(() => { vi.advanceTimersByTime(200) })
+    fireEvent.click(screen.getByRole('checkbox', { name: t('calmView', 'en') }))
+    expect(readout()).toContain(t('reachLanded', 'en'))
+    expect(screen.getByRole('status')).toHaveTextContent(t('reachDone1', 'en'))
+  })
+
+  test('a slow reach in steps 1 and 2 says to reach quickly', () => {
+    const { click } = setup()
+    click('reachSlow')
+    click('reachGo')
+    expect(screen.getByRole('status')).toHaveTextContent(t('reachNeedQuick', 'en'))
+    click('reachQuick')
+    click('reachGo')
+    click('reachDamaged')
+    click('reachSlow')
+    click('reachGo')
+    expect(screen.getByRole('status')).toHaveTextContent(t('reachNeedQuick', 'en'))
+  })
+
   test('goalMet mounts finished', () => {
     setup(true)
     expect(screen.getByText(t('reachAllDone', 'en'))).toBeInTheDocument()

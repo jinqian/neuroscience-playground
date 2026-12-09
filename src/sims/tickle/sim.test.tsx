@@ -60,6 +60,13 @@ describe('tickle yourself', () => {
     expect(vi.getTimerCount()).toBe(0)
   })
 
+  test('step 1 with a delay set says to set it back to zero', () => {
+    const { click, slide } = setup()
+    slide('tickleDelayLabel', 100)
+    click('tickleStroke')
+    expect(screen.getByRole('status')).toHaveTextContent(t('tickleNeedZero', 'en'))
+  })
+
   test('goalMet mounts finished', () => {
     setup(true)
     expect(screen.getByText(t('tickleAllDone', 'en'))).toBeInTheDocument()

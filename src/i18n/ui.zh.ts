@@ -515,7 +515,7 @@ export const uiZh: Record<keyof typeof uiEn, string> = {
   reachDone1: "动作流畅，减速后正好停在目标上。小脑预测手臂要到哪里，所以能及时刹住。",
   reachRightWhen: "对：靠近目标时。依据滞后的信息来调整，每次纠正都来得太晚，又冲过了另一边。这就是意向性震颤。",
   reachWrongWhen: "再看看轨迹：哪里来回摆动得最多？",
-  reachDone3: "慢下来后，信息的滞后影响就小了，手指能落到目标上。小脑受损的人常常学会缓慢而小心地移动。",
+  reachDone3: "慢下来后，信息的滞后影响就小了，手指能落到目标上。放慢动作是弥补小脑受损的一种办法。",
   reachSlowMissed: "还没完全对准目标。请确认速度设为“慢”。",
   reachAllDone: "完成！小脑受损会让伸手冲过头、在靠近目标时发抖，尽管力量是正常的。",
   reachGo: "伸手",
@@ -599,4 +599,6 @@ export const uiZh: Record<keyof typeof uiEn, string> = {
   prismKeyOn: "戴眼镜",
   prismKeyOff: "不戴眼镜",
   prismKeyDamaged: "小脑受损",
+  reachNeedQuick: "这一步请把速度设为“快”。",
+  tickleNeedZero: "这一步请把延迟和角度都调回零。",
 }
