@@ -1,0 +1,66 @@
+id: u08-b05
+type: bite
+title: { en: "The same side", fr: "Du même côté", zh: "同侧" }
+sources: ["Laterality"]
+cards:
+  - id: c1
+    illustration: double-crossing
+    body:
+      en: >-
+        The motor strip moves the opposite side of the body. The cerebellum is different: each half works on its
+        [[ipsilateral|own side]]. Its pathways cross twice. The right cerebellum talks to the left
+        [[thalamus]] and left motor strip; their commands then cross back in the lower brainstem, down the
+        [[corticospinal-tract|corticospinal tract]], to the right arm.
+      fr: "La bande motrice fait bouger le côté opposé du corps. Le cervelet est différent : chaque moitié agit sur son [[ipsilateral|propre côté]]. Ses voies croisent deux fois. Le cervelet droit s'adresse au [[thalamus]] gauche et à la bande motrice gauche ; leurs ordres repassent ensuite de l'autre côté dans le bas du tronc cérébral, par le [[corticospinal-tract|faisceau corticospinal]], jusqu'au bras droit."
+      zh: "运动带控制身体的对侧。小脑则不同：每一半都作用于[[ipsilateral|同侧]]。它的通路交叉了两次。右侧小脑与左侧[[thalamus|丘脑]]和左侧运动带联系；它们发出的指令再沿着[[corticospinal-tract|皮质脊髓束]]，在脑干下部交叉回来，到达右臂。"
+  - id: c2
+    body:
+      en: >-
+        Two crossings bring you back where you started. So damage to the right half of the cerebellum makes the right
+        hand clumsy, while a stroke in the right motor strip weakens the left hand. Doctors use this to tell the two
+        apart: which side, and is it weakness or clumsiness?
+      fr: "Deux croisements vous ramènent au point de départ. Une lésion de la moitié droite du cervelet rend donc la main droite maladroite, alors qu'un AVC dans la bande motrice droite affaiblit la main gauche. Les médecins s'en servent pour les distinguer : de quel côté, et s'agit-il de faiblesse ou de maladresse ?"
+      zh: "交叉两次，就回到了起点。所以右半小脑受损会让右手变笨拙，而右侧运动带的中风会让左手无力。医生用这一点来区分两者：在哪一侧？是无力还是笨拙？"
+questions:
+  - id: q1
+    kind: tap3d
+    prompt: { en: "Find the cerebellum, which works on its own side of the body.", fr: "Trouvez le cervelet, qui agit sur son propre côté du corps.", zh: "找到小脑，它作用于身体的同侧。" }
+    structure: cerebellum
+    explain: { en: "It sits below the back of the brain, on both sides of the midline.", fr: "Il se trouve sous l'arrière du cerveau, des deux côtés de la ligne médiane.", zh: "它位于大脑后部的下方，横跨中线两侧。" }
+  - id: q2
+    kind: mc
+    prompt: { en: "The right half of someone's cerebellum is damaged. Which hand is clumsy?", fr: "La moitié droite du cervelet d'une personne est lésée. Quelle main est maladroite ?", zh: "某人右半小脑受损。哪只手会笨拙？" }
+    options:
+      - { id: a, text: { en: "The right hand", fr: "La main droite", zh: "右手" } }
+      - { id: b, text: { en: "The left hand", fr: "La main gauche", zh: "左手" } }
+      - { id: c, text: { en: "Both hands equally", fr: "Les deux mains à égalité", zh: "两只手一样" } }
+    answer: a
+    explain: { en: "Two crossings: the cerebellum works on its own side.", fr: "Deux croisements : le cervelet agit sur son propre côté.", zh: "交叉两次：小脑作用于同侧。" }
+  - id: q3
+    kind: tfwhy
+    statement: { en: "The cerebellum and the motor strip both work on the opposite side of the body.", fr: "Le cervelet et la bande motrice agissent tous deux sur le côté opposé du corps.", zh: "小脑和运动带都作用于身体的对侧。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "The cerebellum's pathways cross twice, so it works on its own side.", fr: "Les voies du cervelet croisent deux fois : il agit sur son propre côté.", zh: "小脑的通路交叉两次，所以它作用于同侧。" } }
+      - { id: r2, text: { en: "Neither of them crosses at all.", fr: "Aucun des deux ne croise.", zh: "两者都完全不交叉。" } }
+    answerReason: r1
+    explain: { en: "The motor strip crosses once; the cerebellum's loop crosses twice.", fr: "La bande motrice croise une fois ; la boucle du cervelet croise deux fois.", zh: "运动带交叉一次；小脑的回路交叉两次。" }
+  - id: q4
+    kind: order
+    prompt: { en: "Put the right cerebellum's path to the right arm in order.", fr: "Remettez dans l'ordre le trajet du cervelet droit jusqu'au bras droit.", zh: "把右侧小脑到右臂的通路按顺序排列。" }
+    steps:
+      - { id: s1, text: { en: "Right cerebellum", fr: "Cervelet droit", zh: "右侧小脑" } }
+      - { id: s2, text: { en: "Left thalamus", fr: "Thalamus gauche", zh: "左侧丘脑" } }
+      - { id: s3, text: { en: "Left motor strip", fr: "Bande motrice gauche", zh: "左侧运动带" } }
+      - { id: s4, text: { en: "Crossing in the lower brainstem", fr: "Croisement dans le bas du tronc cérébral", zh: "在脑干下部交叉" } }
+      - { id: s5, text: { en: "Right arm", fr: "Bras droit", zh: "右臂" } }
+    explain: { en: "Over to the left, then back to the right.", fr: "Vers la gauche, puis retour à droite.", zh: "先到左边，再回到右边。" }
+  - id: q5
+    kind: mc
+    prompt: { en: "A left hand is weak but well coordinated. Where would you look first?", fr: "Une main gauche est faible mais bien coordonnée. Où chercheriez-vous d'abord ?", zh: "左手无力但协调良好。你会先往哪里找？" }
+    options:
+      - { id: a, text: { en: "The right motor strip or its path", fr: "La bande motrice droite ou sa voie", zh: "右侧运动带或它的通路" } }
+      - { id: b, text: { en: "The left half of the cerebellum", fr: "La moitié gauche du cervelet", zh: "左半小脑" } }
+      - { id: c, text: { en: "The right half of the cerebellum", fr: "La moitié droite du cervelet", zh: "右半小脑" } }
+    answer: a
+    explain: { en: "Weakness points to the motor path, which crosses once.", fr: "La faiblesse oriente vers la voie motrice, qui croise une fois.", zh: "无力提示问题在运动通路，而它只交叉一次。" }

@@ -1,0 +1,68 @@
+id: u08-b07
+type: bite
+title: { en: "How the cerebellum learns", fr: "Comment le cervelet apprend", zh: "小脑如何学习" }
+sources: ["Cerebellar Learning and the VOR"]
+cards:
+  - id: c1
+    illustration: purkinje-circuit
+    body:
+      en: >-
+        Remember the new glasses in Unit 6: the image slips, and the [[vestibulo-ocular-reflex|VOR]] is slowly
+        retuned. The slip is an error, and it reaches the cerebellum through the climbing fibres. The climbing fibre
+        is a teacher: it fires when the movement went wrong.
+      fr: "Souvenez-vous des nouvelles lunettes de l'unité 6 : l'image glisse, et le [[vestibulo-ocular-reflex|RVO]] est peu à peu réajusté. Ce glissement est une erreur, et il parvient au cervelet par les fibres grimpantes. La fibre grimpante est un professeur : elle décharge quand le mouvement a raté."
+      zh: "还记得第6单元的新眼镜吗：图像会滑动，[[vestibulo-ocular-reflex|前庭眼反射]]被慢慢重新调节。这种滑动就是误差，它通过攀缘纤维传到小脑。攀缘纤维是一位老师：动作出错时它就放电。"
+  - id: c2
+    body:
+      en: >-
+        When the climbing fibre fires together with some parallel fibres, those parallel fibre synapses onto the
+        Purkinje cell weaken for a long time, called [[long-term-depression|long-term depression]]. Next time, the
+        same input gets a different answer. For the VOR this happens in the [[flocculonodular-lobe|flocculus]], and
+        the corrected gain is stored partly in the brainstem.
+      fr: "Quand la fibre grimpante décharge en même temps que certaines fibres parallèles, les synapses de ces fibres parallèles sur la cellule de Purkinje s'affaiblissent durablement : c'est la [[long-term-depression|dépression à long terme]]. La fois suivante, la même entrée reçoit une autre réponse. Pour le RVO, cela se passe dans le [[flocculonodular-lobe|flocculus]], et le gain corrigé est en partie stocké dans le tronc cérébral."
+      zh: "当攀缘纤维和某些平行纤维同时放电时，这些平行纤维与浦肯野细胞之间的突触会长时间减弱，这叫[[long-term-depression|长时程抑制]]。下一次，同样的输入就会得到不同的回应。对前庭眼反射来说，这发生在[[flocculonodular-lobe|绒球]]，而修正后的增益有一部分存储在脑干里。"
+    verify: true
+questions:
+  - id: q1
+    kind: mc
+    prompt: { en: "Which input tells the Purkinje cell that a movement went wrong?", fr: "Quelle entrée indique à la cellule de Purkinje qu'un mouvement a raté ?", zh: "哪种输入告诉浦肯野细胞动作出错了？" }
+    options:
+      - { id: a, text: { en: "The climbing fibre", fr: "La fibre grimpante", zh: "攀缘纤维" } }
+      - { id: b, text: { en: "The parallel fibres", fr: "Les fibres parallèles", zh: "平行纤维" } }
+      - { id: c, text: { en: "The deep nuclei", fr: "Les noyaux profonds", zh: "深部核团" } }
+    answer: a
+    explain: { en: "Its strong, rare firing marks an error.", fr: "Sa décharge forte et rare signale une erreur.", zh: "它强烈而少见的放电标志着误差。" }
+  - id: q2
+    kind: tfwhy
+    statement: { en: "In cerebellar learning, parallel fibre synapses that fire with the climbing fibre get stronger.", fr: "Dans l'apprentissage du cervelet, les synapses des fibres parallèles qui déchargent avec la fibre grimpante se renforcent.", zh: "在小脑学习中，与攀缘纤维同时放电的平行纤维突触会增强。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "They weaken: long-term depression.", fr: "Elles s'affaiblissent : c'est la dépression à long terme.", zh: "它们会减弱：这就是长时程抑制。" } }
+      - { id: r2, text: { en: "Nothing changes; the cerebellum cannot learn.", fr: "Rien ne change ; le cervelet ne peut pas apprendre.", zh: "什么都不变；小脑不能学习。" } }
+    answerReason: r1
+    explain: { en: "Weakening the inputs that led to an error changes the answer next time.", fr: "Affaiblir les entrées qui ont mené à l'erreur change la réponse la fois suivante.", zh: "减弱导致错误的输入，下一次的回应就会改变。" }
+    verify: true
+  - id: q3
+    kind: gap
+    prompt: { en: "For the eye reflex in Unit 6, the error signal is the image ___ on the retina.", fr: "Pour le réflexe oculaire de l'unité 6, le signal d'erreur est l'image qui ___ sur la rétine.", zh: "对第6单元的眼反射来说，误差信号是图像在视网膜上___。" }
+    options:
+      - { id: a, text: { en: "slipping", fr: "glisse", zh: "滑动" } }
+      - { id: b, text: { en: "brightening", fr: "s'éclaircit", zh: "变亮" } }
+      - { id: c, text: { en: "turning red", fr: "rougit", zh: "变红" } }
+    answer: a
+    explain: { en: "If the eyes turned the right amount, the image would stay still.", fr: "Si les yeux tournaient de la bonne quantité, l'image resterait immobile.", zh: "如果眼睛转动的幅度正确，图像就会保持静止。" }
+  - id: q4
+    kind: termmatch
+    terms: [climbing-fibre, parallel-fibre, long-term-depression]
+    from: en
+    to: zh
+    explain: { en: "The teacher, the inputs it adjusts, and the change itself.", fr: "Le professeur, les entrées qu'il ajuste, et le changement lui-même.", zh: "老师、它调整的输入，以及这种变化本身。" }
+  - id: q5
+    kind: mc
+    prompt: { en: "Which part of the cerebellum retunes the eye reflex?", fr: "Quelle partie du cervelet réajuste le réflexe oculaire ?", zh: "小脑的哪个部分重新调节眼反射？" }
+    options:
+      - { id: a, text: { en: "The flocculus", fr: "Le flocculus", zh: "绒球" } }
+      - { id: b, text: { en: "The vermis", fr: "Le vermis", zh: "蚓部" } }
+      - { id: c, text: { en: "The inferior olive", fr: "L'olive inférieure", zh: "下橄榄核" } }
+    answer: a
+    explain: { en: "It belongs to the small lobe that handles balance and the eyes.", fr: "Il fait partie du petit lobe qui gère l'équilibre et les yeux.", zh: "它属于负责平衡和眼球的那个小叶。" }

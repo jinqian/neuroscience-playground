@@ -1,0 +1,69 @@
+id: u08-b04
+type: bite
+title: { en: "A map of the cerebellum", fr: "Une carte du cervelet", zh: "小脑的分区" }
+sources: ["Topography"]
+cards:
+  - id: c1
+    illustration: cerebellum-parts
+    body:
+      en: >-
+        The cerebellum is laid out from the middle outwards. The [[vermis]], its narrow midline, handles the trunk:
+        posture and walking. The strips beside it handle the arms and legs. The large outer hemispheres work with the
+        cortex on planning and timing skilled movements. The small [[flocculonodular-lobe|flocculonodular lobe]]
+        underneath handles balance and the eyes, as you saw in Unit 6.
+      fr: "Le cervelet est organisé du milieu vers l'extérieur. Le [[vermis]], sa fine ligne médiane, s'occupe du tronc : la posture et la marche. Les bandes à côté s'occupent des bras et des jambes. Les grands hémisphères extérieurs travaillent avec le cortex à planifier et cadencer les gestes habiles. Le petit [[flocculonodular-lobe|lobe flocculonodulaire]], en dessous, s'occupe de l'équilibre et des yeux, comme à l'unité 6."
+      zh: "小脑从中间向两侧分区。[[vermis|蚓部]]是它狭窄的中线部分，负责躯干：姿势和行走。旁边的条带负责手臂和腿。外侧大的半球和皮层一起，负责熟练动作的计划和时机。下方小小的[[flocculonodular-lobe|绒球小结叶]]负责平衡和眼球，就像你在第6单元看到的那样。"
+  - id: c2
+    body:
+      en: >-
+        So where the damage lies shapes what you see. Damage to the midline makes walking and standing unsteady, while
+        the hands work almost normally: this pattern is common after years of heavy drinking. Damage to one hemisphere
+        makes the arm and hand on that side clumsy, with misses and an intention tremor.
+      fr: "L'endroit de la lésion façonne donc ce que l'on observe. Une lésion de la ligne médiane rend la marche et la station debout instables, alors que les mains fonctionnent presque normalement : ce tableau est fréquent après des années de forte consommation d'alcool. Une lésion d'un hémisphère rend maladroits le bras et la main de ce côté, avec des gestes ratés et un tremblement intentionnel."
+      zh: "所以损伤的位置决定了你看到的表现。中线受损会让走路和站立不稳，而双手几乎正常：这种情况常见于多年大量饮酒之后。一侧半球受损会让那一侧的手臂和手变得笨拙，伸手够不准，并出现意向性震颤。"
+    verify: true
+questions:
+  - id: q1
+    kind: match
+    prompt: { en: "Match each part to what it handles.", fr: "Associez chaque partie à son rôle.", zh: "把每个部分和它负责的内容配对。" }
+    pairs:
+      - { id: p1, left: { en: "Vermis", fr: "Vermis", zh: "蚓部" }, right: { en: "Trunk, posture and walking", fr: "Tronc, posture et marche", zh: "躯干、姿势和行走" } }
+      - { id: p2, left: { en: "Hemispheres", fr: "Hémisphères", zh: "半球" }, right: { en: "Planning skilled movements", fr: "Planifier les gestes habiles", zh: "计划熟练的动作" } }
+      - { id: p3, left: { en: "Flocculonodular lobe", fr: "Lobe flocculonodulaire", zh: "绒球小结叶" }, right: { en: "Balance and the eyes", fr: "Équilibre et yeux", zh: "平衡和眼球" } }
+    explain: { en: "From the midline outwards: trunk, limbs, then planning.", fr: "Du milieu vers l'extérieur : tronc, membres, puis planification.", zh: "从中线向外：躯干、四肢，再到计划。" }
+  - id: q2
+    kind: mc
+    prompt: { en: "Someone sways and staggers when walking, but can thread a needle. Where is the damage most likely?", fr: "Une personne titube en marchant, mais peut enfiler une aiguille. Où la lésion est-elle le plus probablement ?", zh: "有人走路摇摇晃晃，却能穿针引线。损伤最可能在哪里？" }
+    options:
+      - { id: a, text: { en: "The vermis, in the midline", fr: "Le vermis, sur la ligne médiane", zh: "中线的蚓部" } }
+      - { id: b, text: { en: "One cerebellar hemisphere", fr: "Un hémisphère du cervelet", zh: "一侧小脑半球" } }
+      - { id: c, text: { en: "The motor strip", fr: "La bande motrice", zh: "运动带" } }
+    answer: a
+    explain: { en: "The midline handles the trunk and walking; the hands depend on the hemispheres.", fr: "La ligne médiane gère le tronc et la marche ; les mains dépendent des hémisphères.", zh: "中线负责躯干和行走；手的动作依赖两侧半球。" }
+  - id: q3
+    kind: tfwhy
+    statement: { en: "Damage to one cerebellar hemisphere makes walking unsteady but leaves the arm on that side fine.", fr: "Une lésion d'un hémisphère du cervelet rend la marche instable mais épargne le bras de ce côté.", zh: "一侧小脑半球受损会让走路不稳，但那一侧的手臂没事。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "The hemispheres handle the limbs, so that arm becomes clumsy.", fr: "Les hémisphères gèrent les membres : ce bras devient maladroit.", zh: "半球负责四肢，所以那一侧手臂会变得笨拙。" } }
+      - { id: r2, text: { en: "The hemispheres only handle the eyes.", fr: "Les hémisphères ne gèrent que les yeux.", zh: "半球只负责眼睛。" } }
+    answerReason: r1
+    explain: { en: "It's midline damage that spares the hands.", fr: "C'est une lésion médiane qui épargne les mains.", zh: "中线受损才会让双手基本不受影响。" }
+  - id: q4
+    kind: gap
+    prompt: { en: "The narrow midline of the cerebellum is called the ___.", fr: "La fine ligne médiane du cervelet s'appelle le ___.", zh: "小脑狭窄的中线部分叫作___。" }
+    options:
+      - { id: a, text: { en: "vermis", fr: "vermis", zh: "蚓部" } }
+      - { id: b, text: { en: "cortex", fr: "cortex", zh: "皮层" } }
+      - { id: c, text: { en: "olive", fr: "olive", zh: "橄榄核" } }
+    answer: a
+    explain: { en: "Vermis is Latin for worm, after its ridged look.", fr: "Vermis veut dire « ver » en latin, à cause de son aspect strié.", zh: "vermis 是拉丁语“虫子”的意思，因为它看起来一节一节的。" }
+  - id: q5
+    kind: mc
+    prompt: { en: "Which part works with the eyes and the balance organs, like the reflex in Unit 6?", fr: "Quelle partie travaille avec les yeux et les organes de l'équilibre, comme le réflexe de l'unité 6 ?", zh: "哪个部分和眼睛及平衡器官一起工作，就像第6单元的反射那样？" }
+    options:
+      - { id: a, text: { en: "The flocculonodular lobe", fr: "Le lobe flocculonodulaire", zh: "绒球小结叶" } }
+      - { id: b, text: { en: "The hemispheres", fr: "Les hémisphères", zh: "半球" } }
+      - { id: c, text: { en: "The deep nuclei only", fr: "Les noyaux profonds seulement", zh: "只有深部核团" } }
+    answer: a
+    explain: { en: "It is the oldest part of the cerebellum, tied to the balance system.", fr: "C'est la partie la plus ancienne du cervelet, liée au système de l'équilibre.", zh: "它是小脑最古老的部分，和平衡系统紧密相连。" }

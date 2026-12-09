@@ -1,0 +1,71 @@
+id: u08-b06
+type: bite
+title: { en: "A copy of the command", fr: "Une copie de l'ordre", zh: "指令的副本" }
+sources: ["Efference Copy and Sensory Reafference"]
+cards:
+  - id: c1
+    illustration: efference-copy
+    body:
+      en: >-
+        When the brain sends a command to the muscles, it keeps a copy, the [[efference-copy|efference copy]]. From it
+        the brain predicts what the movement will feel and look like. That prediction is subtracted from what the
+        senses actually report. What you notice is the difference: the part you did not cause yourself.
+      fr: "Quand le cerveau envoie un ordre aux muscles, il en garde une copie, la [[efference-copy|copie d'efférence]]. À partir d'elle, il prédit ce que le mouvement fera ressentir et voir. Cette prédiction est soustraite de ce que rapportent réellement les sens. Ce que vous remarquez, c'est la différence : la part que vous n'avez pas provoquée vous-même."
+      zh: "大脑向肌肉发出指令时，会保留一份副本，即[[efference-copy|传出副本]]。大脑根据它预测这个动作会带来什么感觉、看到什么。再把这个预测从感觉的实际报告中减去。你注意到的就是两者的差别：不是你自己造成的那部分。"
+  - id: c2
+    body:
+      en: >-
+        That is why you can't tickle yourself, and why the world stays still when your eyes dart about. When the eye
+        is pushed gently from the side, the world seems to jump, because no command was sent and nothing was
+        predicted. The cerebellum is thought to make many of these predictions.
+      fr: "C'est pourquoi on ne peut pas se chatouiller, et pourquoi le monde reste immobile quand les yeux bougent vite. Quand l'œil est poussé doucement sur le côté, le monde semble sauter, car aucun ordre n'a été envoyé et rien n'a été prédit. On pense que le cervelet fait une bonne partie de ces prédictions."
+      zh: "这就是为什么你没法给自己挠痒痒，也是为什么眼睛快速转动时世界保持静止。当眼睛从侧面被轻轻推动时，世界看起来会跳动，因为没有发出指令，也就没有预测。人们认为，这类预测中有很多是由小脑完成的。"
+    verify: true
+questions:
+  - id: q1
+    kind: mc
+    prompt: { en: "What is the efference copy?", fr: "Qu'est-ce que la copie d'efférence ?", zh: "什么是传出副本？" }
+    options:
+      - { id: a, text: { en: "A copy of a command, used to predict its result", fr: "Une copie d'un ordre, utilisée pour prédire son résultat", zh: "指令的一份副本，用来预测其结果" } }
+      - { id: b, text: { en: "A memory of a past movement", fr: "Le souvenir d'un mouvement passé", zh: "对过去动作的记忆" } }
+      - { id: c, text: { en: "A second set of muscles", fr: "Un second jeu de muscles", zh: "第二套肌肉" } }
+    answer: a
+    explain: { en: "The brain uses it to know which sensations it caused itself.", fr: "Le cerveau s'en sert pour savoir quelles sensations il a provoquées lui-même.", zh: "大脑用它来分辨哪些感觉是自己造成的。" }
+  - id: q2
+    kind: order
+    prompt: { en: "Put the steps in order.", fr: "Remettez les étapes dans l'ordre.", zh: "把步骤按顺序排列。" }
+    steps:
+      - { id: s1, text: { en: "The brain sends a command and keeps a copy", fr: "Le cerveau envoie un ordre et en garde une copie", zh: "大脑发出指令并保留副本" } }
+      - { id: s2, text: { en: "The copy becomes a prediction", fr: "La copie devient une prédiction", zh: "副本变成预测" } }
+      - { id: s3, text: { en: "The senses report what happened", fr: "Les sens rapportent ce qui s'est passé", zh: "感觉报告实际发生的情况" } }
+      - { id: s4, text: { en: "The prediction is subtracted", fr: "La prédiction est soustraite", zh: "减去预测" } }
+      - { id: s5, text: { en: "Only the difference is noticed", fr: "Seule la différence est remarquée", zh: "只注意到差别" } }
+    explain: { en: "Predict, compare, notice what's left.", fr: "Prédire, comparer, remarquer ce qui reste.", zh: "预测、比较、注意剩下的部分。" }
+  - id: q3
+    kind: tfwhy
+    statement: { en: "When you move your eyes, the world seems to jump.", fr: "Quand vous bougez les yeux, le monde semble sauter.", zh: "你转动眼睛时，世界看起来会跳动。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "The brain predicts the image's slide from the command and sets it aside.", fr: "Le cerveau prédit le glissement de l'image à partir de l'ordre et l'écarte.", zh: "大脑根据指令预测图像的滑动，并把它忽略掉。" } }
+      - { id: r2, text: { en: "The eyes are too slow to see anything move.", fr: "Les yeux sont trop lents pour voir bouger quoi que ce soit.", zh: "眼睛太慢，看不到任何东西在动。" } }
+    answerReason: r1
+    explain: { en: "Without a command, as when the eye is pushed, the world does jump.", fr: "Sans ordre, comme quand on pousse l'œil, le monde saute vraiment.", zh: "没有指令时，比如眼睛被推动，世界就真的会跳动。" }
+  - id: q4
+    kind: gap
+    prompt: { en: "You can't tickle yourself because the touch is ___.", fr: "On ne peut pas se chatouiller parce que le toucher est ___.", zh: "你没法给自己挠痒痒，因为这次触碰是___。" }
+    options:
+      - { id: a, text: { en: "predicted", fr: "prédit", zh: "被预测到的" } }
+      - { id: b, text: { en: "too weak", fr: "trop faible", zh: "太弱的" } }
+      - { id: c, text: { en: "too slow", fr: "trop lent", zh: "太慢的" } }
+    answer: a
+    explain: { en: "A predicted touch is dulled.", fr: "Un toucher prédit est atténué.", zh: "被预测到的触碰会被减弱。" }
+  - id: q5
+    kind: mc
+    prompt: { en: "Which part of the brain is thought to make many of these predictions?", fr: "Quelle partie du cerveau ferait une bonne partie de ces prédictions ?", zh: "人们认为大脑的哪个部分完成了很多这类预测？" }
+    options:
+      - { id: a, text: { en: "The cerebellum", fr: "Le cervelet", zh: "小脑" } }
+      - { id: b, text: { en: "The pituitary", fr: "L'hypophyse", zh: "垂体" } }
+      - { id: c, text: { en: "The optic nerve", fr: "Le nerf optique", zh: "视神经" } }
+    answer: a
+    explain: { en: "It compares what was meant with what happened, the job you met in the first Bite.", fr: "Il compare ce qui était voulu avec ce qui s'est passé, le rôle vu dans la première leçon.", zh: "它比较本来想要的和实际发生的，就是你在第一课里学到的工作。" }
+    verify: true

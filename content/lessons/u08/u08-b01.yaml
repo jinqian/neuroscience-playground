@@ -1,0 +1,66 @@
+id: u08-b01
+type: bite
+title: { en: "The data-driven cerebellum", fr: "Le cervelet, gros consommateur de données", zh: "数据驱动的小脑" }
+sources: ["The Data-Driven Cerebellum"]
+cards:
+  - id: c1
+    explore3d: [cerebellum]
+    body:
+      en: >-
+        The [[cerebellum]] sits under the back of the brain and is about a tenth of its size, yet it holds most of the
+        brain's neurons: roughly 69 billion of 86 billion. Nearly all of them are tiny [[granule-cell|granule cells]].
+        It is packed with neurons because it takes in a flood of information: from the body, the eyes, the balance
+        organs and the cortex.
+      fr: "Le [[cerebellum|cervelet]] se trouve sous l'arrière du cerveau et fait environ un dixième de sa taille, mais il contient la plupart de ses neurones : environ 69 milliards sur 86 milliards. Presque tous sont de minuscules [[granule-cell|cellules en grain]]. Il est bourré de neurones parce qu'il reçoit un flot d'informations : du corps, des yeux, des organes de l'équilibre et du cortex."
+      zh: "[[cerebellum|小脑]]位于大脑后部的下方，大小只有大脑的十分之一左右，却拥有大脑的大部分神经元：860 亿个中约有 690 亿个。其中几乎全是微小的[[granule-cell|颗粒细胞]]。它塞满了神经元，因为它接收大量信息：来自身体、眼睛、平衡器官和皮层。"
+    verify: true
+  - id: c2
+    body:
+      en: >-
+        It takes in far more than it sends out. Its job is to compare: what was the movement meant to do, and what
+        actually happened? From the difference it corrects the movement while it runs, and learns for next time.
+        It commands no muscle itself, so damage leaves strength intact but makes movement clumsy and badly timed.
+      fr: "Il reçoit bien plus qu'il n'envoie. Son travail est de comparer : que devait faire le mouvement, et que s'est-il réellement passé ? À partir de l'écart, il corrige le mouvement en cours et apprend pour la fois suivante. Il ne commande lui-même aucun muscle : une lésion laisse la force intacte mais rend les gestes maladroits et mal synchronisés."
+      zh: "它接收的远远多于它发出的。它的工作是比较：这个动作本来要做什么，实际又发生了什么？根据两者的差别，它在动作进行时加以纠正，并为下一次学习。它自己不指挥任何肌肉，所以受损后力量不变，但动作变得笨拙、时机不准。"
+questions:
+  - id: q1
+    kind: tap3d
+    prompt: { en: "Find the cerebellum.", fr: "Trouvez le cervelet.", zh: "找到小脑。" }
+    structure: cerebellum
+    explain: { en: "It tucks under the back of the brain, behind the brainstem.", fr: "Il se loge sous l'arrière du cerveau, derrière le tronc cérébral.", zh: "它藏在大脑后部的下方，在脑干后面。" }
+  - id: q2
+    kind: mc
+    prompt: { en: "Which cells make up most of the cerebellum's neurons?", fr: "Quelles cellules forment la plupart des neurones du cervelet ?", zh: "小脑的神经元大部分是哪种细胞？" }
+    options:
+      - { id: a, text: { en: "Tiny granule cells", fr: "De minuscules cellules en grain", zh: "微小的颗粒细胞" } }
+      - { id: b, text: { en: "Motor neurons", fr: "Des motoneurones", zh: "运动神经元" } }
+      - { id: c, text: { en: "Purkinje cells", fr: "Des cellules de Purkinje", zh: "浦肯野细胞" } }
+    answer: a
+    explain: { en: "Granule cells are by far the most numerous neurons in the whole brain.", fr: "Les cellules en grain sont de loin les neurones les plus nombreux de tout le cerveau.", zh: "颗粒细胞是整个大脑中数量最多的神经元，远超其他。" }
+  - id: q3
+    kind: tfwhy
+    statement: { en: "Damage to the cerebellum makes the muscles weak.", fr: "Une lésion du cervelet affaiblit les muscles.", zh: "小脑受损会让肌肉无力。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "It commands no muscle; it tunes movement, so damage makes it clumsy.", fr: "Il ne commande aucun muscle ; il règle le mouvement, donc une lésion le rend maladroit.", zh: "它不指挥肌肉，而是调节动作，所以受损后动作变得笨拙。" } }
+      - { id: r2, text: { en: "The cerebellum only handles thinking.", fr: "Le cervelet ne s'occupe que de la pensée.", zh: "小脑只负责思考。" } }
+    answerReason: r1
+    explain: { en: "Strength comes through the motor path you met in Unit 7.", fr: "La force passe par la voie motrice vue à l'unité 7.", zh: "力量来自你在第7单元学过的运动通路。" }
+  - id: q4
+    kind: gap
+    prompt: { en: "The cerebellum compares the movement that was ___ with what actually happened.", fr: "Le cervelet compare le mouvement qui était ___ avec ce qui s'est réellement passé.", zh: "小脑把___的动作和实际发生的情况进行比较。" }
+    options:
+      - { id: a, text: { en: "intended", fr: "voulu", zh: "本来想要" } }
+      - { id: b, text: { en: "remembered", fr: "mémorisé", zh: "记住" } }
+      - { id: c, text: { en: "dreamed", fr: "rêvé", zh: "梦到" } }
+    answer: a
+    explain: { en: "The difference is the error it corrects and learns from.", fr: "L'écart est l'erreur qu'il corrige et dont il apprend.", zh: "两者的差别就是它纠正并从中学习的误差。" }
+  - id: q5
+    kind: mc
+    prompt: { en: "Why does the cerebellum need so many neurons?", fr: "Pourquoi le cervelet a-t-il besoin d'autant de neurones ?", zh: "为什么小脑需要这么多神经元？" }
+    options:
+      - { id: a, text: { en: "It takes in a flood of information from the body, senses and cortex", fr: "Il reçoit un flot d'informations du corps, des sens et du cortex", zh: "它要接收来自身体、感官和皮层的大量信息" } }
+      - { id: b, text: { en: "It drives every muscle directly", fr: "Il commande directement chaque muscle", zh: "它直接驱动每一块肌肉" } }
+      - { id: c, text: { en: "It stores all our memories", fr: "Il stocke tous nos souvenirs", zh: "它储存我们所有的记忆" } }
+    answer: a
+    explain: { en: "Comparing intention with outcome needs a lot of incoming data.", fr: "Comparer l'intention au résultat demande beaucoup de données entrantes.", zh: "比较意图和结果需要大量输入数据。" }

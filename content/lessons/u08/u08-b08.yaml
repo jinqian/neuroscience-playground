@@ -1,0 +1,72 @@
+id: u08-b08
+type: bite
+title: { en: "More cerebellar learning", fr: "Le cervelet apprend encore", zh: "小脑的更多学习" }
+sources: ["More Cerebellar Learning"]
+cards:
+  - id: c1
+    body:
+      en: >-
+        Goggles with prisms shift the view sideways, so your first darts miss to one side. Throw by throw, the
+        cerebellum moves your aim until you hit again. Take the goggles off, and you now miss the other way, the
+        after-effect, until you unlearn it. People with cerebellar damage often adapt little or not at all:
+        [[prism-adaptation|prism adaptation]] needs the cerebellum.
+      fr: "Des lunettes à prismes décalent la vue sur le côté : vos premières fléchettes manquent d'un côté. Lancer après lancer, le cervelet déplace votre visée jusqu'à ce que vous touchiez de nouveau. Retirez les lunettes, et vous manquez maintenant de l'autre côté, l'effet après coup, jusqu'à le désapprendre. Les personnes atteintes au cervelet s'adaptent souvent peu ou pas : l'[[prism-adaptation|adaptation prismatique]] a besoin du cervelet."
+      zh: "棱镜眼镜让视野向一侧偏移，所以你最初投的飞镖会偏到一边。一投接一投，小脑调整你的瞄准，直到你重新投中。摘下眼镜后，你又会偏向另一边，这就是后效应，直到你把它改回来。小脑受损的人往往很难适应，甚至完全不能：[[prism-adaptation|棱镜适应]]需要小脑。"
+    verify: true
+  - id: c2
+    body:
+      en: >-
+        In [[eyeblink-conditioning|eyeblink conditioning]], a tone is followed by a puff of air on the eye. After many
+        pairings, the eye blinks to the tone alone, timed to close just before the puff. Damage to the cerebellum
+        abolishes this learned blink. Learning a skill by practice depends on it too: it is slow, and it is specific
+        to the movement practised.
+      fr: "Dans le [[eyeblink-conditioning|conditionnement du clignement des yeux]], un son est suivi d'un souffle d'air sur l'œil. Après de nombreuses répétitions, l'œil cligne au son seul, juste avant le souffle. Une lésion du cervelet supprime ce clignement appris. Apprendre un geste par la pratique dépend aussi de lui : c'est lent, et propre au geste pratiqué."
+      zh: "在[[eyeblink-conditioning|眨眼条件反射]]中，一个声音之后紧跟着向眼睛吹一口气。重复多次之后，只听到声音眼睛就会眨，而且正好在吹气前闭上。小脑受损会让这种学来的眨眼消失。通过练习学会一项技能也依赖小脑：这个过程很慢，而且只针对练习过的那个动作。"
+    verify: true
+questions:
+  - id: q1
+    kind: mc
+    prompt: { en: "Goggles shift the view to the right. After you adapt and take them off, where do the darts land?", fr: "Des lunettes décalent la vue vers la droite. Après adaptation, vous les retirez : où tombent les fléchettes ?", zh: "眼镜让视野向右偏。适应之后摘下眼镜，飞镖会落在哪里？" }
+    options:
+      - { id: a, text: { en: "To the left", fr: "À gauche", zh: "偏左" } }
+      - { id: b, text: { en: "To the right", fr: "À droite", zh: "偏右" } }
+      - { id: c, text: { en: "Right on target", fr: "En plein dans la cible", zh: "正中目标" } }
+    answer: a
+    explain: { en: "Your aim is still corrected for the goggles: the after-effect.", fr: "Votre visée est encore corrigée pour les lunettes : c'est l'effet après coup.", zh: "你的瞄准仍然按戴眼镜时修正着：这就是后效应。" }
+  - id: q2
+    kind: tfwhy
+    statement: { en: "Someone with cerebellar damage shows a large after-effect.", fr: "Une personne atteinte au cervelet montre un fort effet après coup.", zh: "小脑受损的人会出现很强的后效应。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "They barely adapt, so there is little to undo.", fr: "Elle s'adapte à peine : il y a peu à défaire.", zh: "他们几乎不能适应，所以也没什么需要改回来。" } }
+      - { id: r2, text: { en: "The after-effect comes from the goggles, not the brain.", fr: "L'effet après coup vient des lunettes, pas du cerveau.", zh: "后效应来自眼镜，而不是大脑。" } }
+    answerReason: r1
+    explain: { en: "The after-effect is the trace of learning.", fr: "L'effet après coup est la trace de l'apprentissage.", zh: "后效应是学习留下的痕迹。" }
+    verify: true
+  - id: q3
+    kind: order
+    prompt: { en: "Put the eyeblink experiment in order.", fr: "Remettez l'expérience du clignement dans l'ordre.", zh: "把眨眼实验按顺序排列。" }
+    steps:
+      - { id: s1, text: { en: "A tone plays", fr: "Un son retentit", zh: "响起一个声音" } }
+      - { id: s2, text: { en: "A puff of air hits the eye", fr: "Un souffle d'air touche l'œil", zh: "一口气吹到眼睛上" } }
+      - { id: s3, text: { en: "The pairing repeats many times", fr: "L'association se répète de nombreuses fois", zh: "这样配对重复很多次" } }
+      - { id: s4, text: { en: "The eye blinks to the tone alone", fr: "L'œil cligne au son seul", zh: "只听到声音眼睛就眨" } }
+    explain: { en: "The cerebellum learns the timing of the blink.", fr: "Le cervelet apprend le moment du clignement.", zh: "小脑学会了眨眼的时机。" }
+  - id: q4
+    kind: gap
+    prompt: { en: "The learned blink is timed to close just ___ the puff.", fr: "Le clignement appris se ferme juste ___ le souffle.", zh: "学来的眨眼正好在吹气___闭上。" }
+    options:
+      - { id: a, text: { en: "before", fr: "avant", zh: "之前" } }
+      - { id: b, text: { en: "long after", fr: "bien après", zh: "很久之后" } }
+      - { id: c, text: { en: "instead of", fr: "à la place de", zh: "代替" } }
+    answer: a
+    explain: { en: "Timing is what the cerebellum learns best.", fr: "Le rythme est ce que le cervelet apprend le mieux.", zh: "时机正是小脑最擅长学习的东西。" }
+  - id: q5
+    kind: mc
+    prompt: { en: "What is true of learning a skill through the cerebellum?", fr: "Qu'est-ce qui est vrai de l'apprentissage d'un geste par le cervelet ?", zh: "关于通过小脑学习技能，哪一点是对的？" }
+    options:
+      - { id: a, text: { en: "It is slow and specific to the movement practised", fr: "Il est lent et propre au geste pratiqué", zh: "它很慢，而且只针对练习过的动作" } }
+      - { id: b, text: { en: "It happens in one try and works for every movement", fr: "Il se fait en un essai et vaut pour tous les gestes", zh: "一次就学会，而且对所有动作都有效" } }
+      - { id: c, text: { en: "It needs no practice at all", fr: "Il ne demande aucune pratique", zh: "完全不需要练习" } }
+    answer: a
+    explain: { en: "Practising a backhand doesn't improve your handwriting.", fr: "S'entraîner au revers n'améliore pas votre écriture.", zh: "练习反手击球并不会让你的字写得更好。" }

@@ -1,0 +1,66 @@
+id: u08-b03
+type: bite
+title: { en: "When the cerebellum fails", fr: "Quand le cervelet flanche", zh: "小脑失灵时" }
+sources: ["Cerebellar Functions"]
+cards:
+  - id: c1
+    body:
+      en: >-
+        The cerebellum handles coordination, timing, balance and eye movements. When it is damaged, movement becomes
+        [[ataxia|ataxic]]: clumsy and unsteady, though strength is normal. A reach misses, overshooting or stopping
+        short ([[dysmetria]]), and the hand shakes more as it nears its target, an [[intention-tremor|intention tremor]].
+      fr: "Le cervelet s'occupe de la coordination, du rythme, de l'équilibre et des mouvements des yeux. Quand il est lésé, les gestes deviennent [[ataxia|ataxiques]] : maladroits et instables, alors que la force est normale. Un geste rate sa cible, en la dépassant ou en s'arrêtant trop tôt ([[dysmetria|dysmétrie]]), et la main tremble davantage en approchant du but : c'est un [[intention-tremor|tremblement intentionnel]]."
+      zh: "小脑负责协调、时机、平衡和眼球运动。小脑受损时，动作会出现[[ataxia|共济失调]]：笨拙而不稳，但力量正常。伸手会够不准，要么冲过头，要么停得太早（[[dysmetria|辨距不良]]），而且手越接近目标抖得越厉害，这就是[[intention-tremor|意向性震颤]]。"
+  - id: c2
+    body:
+      en: >-
+        Other signs: quick alternating movements, like turning the hand over and back, become slow and irregular
+        ([[dysdiadochokinesia]]); speech can sound slurred and jerky; and the person walks with feet wide apart and
+        sways. Alcohol affects the cerebellum early, which is why a roadside sobriety test asks for a straight walk
+        and a finger to the nose.
+      fr: "Autres signes : les mouvements rapides alternés, comme retourner la main dans un sens puis dans l'autre, deviennent lents et irréguliers ([[dysdiadochokinesia|adiadococinésie]]) ; la parole peut être pâteuse et saccadée ; et la personne marche les pieds écartés en titubant. L'alcool touche tôt le cervelet : c'est pourquoi les tests de sobriété au bord de la route demandent de marcher droit et de toucher son nez du doigt."
+      zh: "其他体征：快速交替的动作，比如手掌来回翻转，会变得缓慢而不规则（[[dysdiadochokinesia|轮替运动障碍]]）；说话可能含糊、断断续续；走路时两脚分得很开、身体摇晃。酒精很早就会影响小脑，所以路边的清醒测试会要求走直线、用手指碰鼻子。"
+    verify: true
+questions:
+  - id: q1
+    kind: mc
+    prompt: { en: "A tremor that gets worse as the finger nears the nose is called…", fr: "Un tremblement qui s'aggrave quand le doigt approche du nez s'appelle…", zh: "手指越接近鼻子抖得越厉害，这叫作……" }
+    options:
+      - { id: a, text: { en: "An intention tremor", fr: "Un tremblement intentionnel", zh: "意向性震颤" } }
+      - { id: b, text: { en: "A tremor at rest", fr: "Un tremblement de repos", zh: "静止性震颤" } }
+      - { id: c, text: { en: "A reflex", fr: "Un réflexe", zh: "一种反射" } }
+    answer: a
+    explain: { en: "It appears with movement towards a target, unlike a tremor at rest.", fr: "Il apparaît pendant le geste vers une cible, contrairement au tremblement de repos.", zh: "它在朝目标运动时出现，和静止性震颤不同。" }
+  - id: q2
+    kind: termmatch
+    terms: [ataxia, dysmetria, intention-tremor]
+    from: en
+    to: fr
+    explain: { en: "Three names for what goes wrong when the cerebellum fails.", fr: "Trois noms pour ce qui se dérègle quand le cervelet flanche.", zh: "小脑失灵时出现的三种问题。" }
+  - id: q3
+    kind: tfwhy
+    statement: { en: "Someone with cerebellar damage can still squeeze your hand hard.", fr: "Une personne atteinte au cervelet peut encore vous serrer la main fort.", zh: "小脑受损的人仍然能用力握紧你的手。" }
+    isTrue: true
+    reasons:
+      - { id: r1, text: { en: "Strength comes from the motor path, which is intact.", fr: "La force vient de la voie motrice, qui est intacte.", zh: "力量来自运动通路，而它是完好的。" } }
+      - { id: r2, text: { en: "The cerebellum makes muscles stronger when damaged.", fr: "Le cervelet rend les muscles plus forts quand il est lésé.", zh: "小脑受损后会让肌肉更强。" } }
+    answerReason: r1
+    explain: { en: "What suffers is coordination, not power.", fr: "C'est la coordination qui souffre, pas la puissance.", zh: "受影响的是协调，而不是力量。" }
+  - id: q4
+    kind: mc
+    prompt: { en: "Turning the hand over and back quickly is slow and irregular. What is this called?", fr: "Retourner la main rapidement dans un sens puis dans l'autre est lent et irrégulier. Comment l'appelle-t-on ?", zh: "快速来回翻转手掌变得缓慢而不规则。这叫什么？" }
+    options:
+      - { id: a, text: { en: "Dysdiadochokinesia", fr: "Adiadococinésie", zh: "轮替运动障碍" } }
+      - { id: b, text: { en: "Spasticity", fr: "Spasticité", zh: "痉挛" } }
+      - { id: c, text: { en: "Apraxia", fr: "Apraxie", zh: "失用症" } }
+    answer: a
+    explain: { en: "A long name for a simple bedside test of timing.", fr: "Un nom long pour un simple test de rythme au lit du patient.", zh: "名字很长，其实是一个简单的床旁时机测试。" }
+  - id: q5
+    kind: gap
+    prompt: { en: "A person with cerebellar damage often walks with their feet ___.", fr: "Une personne atteinte au cervelet marche souvent les pieds ___.", zh: "小脑受损的人走路时常常两脚___。" }
+    options:
+      - { id: a, text: { en: "wide apart", fr: "écartés", zh: "分得很开" } }
+      - { id: b, text: { en: "crossed", fr: "croisés", zh: "交叉" } }
+      - { id: c, text: { en: "on tiptoe", fr: "sur la pointe", zh: "踮着脚尖" } }
+    answer: a
+    explain: { en: "A wider base makes up for poor balance.", fr: "Une base plus large compense le mauvais équilibre.", zh: "更宽的支撑面弥补了较差的平衡。" }

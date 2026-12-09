@@ -1,0 +1,71 @@
+id: u08-b02
+type: bite
+title: { en: "The Purkinje cell", fr: "La cellule de Purkinje", zh: "浦肯野细胞" }
+sources: ["The Purkinje Cell"]
+cards:
+  - id: c1
+    illustration: purkinje-circuit
+    body:
+      en: >-
+        The [[purkinje-cell|Purkinje cell]] is the only way out of the cerebellum's cortex, and it inhibits. You met
+        its flat fan of dendrites in Unit 1. Its output goes to the [[deep-cerebellar-nuclei|deep cerebellar nuclei]],
+        which pass the result on to the brainstem and, through the thalamus, to the cortex.
+      fr: "La [[purkinje-cell|cellule de Purkinje]] est la seule sortie du cortex du cervelet, et elle inhibe. Vous avez vu son éventail plat de dendrites à l'unité 1. Sa sortie va aux [[deep-cerebellar-nuclei|noyaux profonds du cervelet]], qui transmettent le résultat au tronc cérébral et, par le thalamus, au cortex."
+      zh: "[[purkinje-cell|浦肯野细胞]]是小脑皮层唯一的输出通道，而且它起抑制作用。你在第1单元见过它扁平扇形的树突。它的输出送到[[deep-cerebellar-nuclei|小脑深部核团]]，再由这些核团把结果传给脑干，并经丘脑传到皮层。"
+  - id: c2
+    body:
+      en: >-
+        It has two very different inputs. [[mossy-fibre|Mossy fibres]] bring in information about the body and the
+        plan; they feed granule cells, whose [[parallel-fibre|parallel fibres]] cross the fan by the hundred thousand,
+        each one weak. A single [[climbing-fibre|climbing fibre]] from the [[inferior-olive|inferior olive]] wraps
+        the cell and fires strongly but rarely, when something has gone wrong.
+      fr: "Elle reçoit deux entrées très différentes. Les [[mossy-fibre|fibres moussues]] apportent des informations sur le corps et le plan ; elles alimentent les cellules en grain, dont les [[parallel-fibre|fibres parallèles]] traversent l'éventail par centaines de milliers, chacune faible. Une seule [[climbing-fibre|fibre grimpante]], venue de l'[[inferior-olive|olive inférieure]], enlace la cellule et décharge fortement mais rarement, quand quelque chose a mal tourné."
+      zh: "它有两种截然不同的输入。[[mossy-fibre|苔藓纤维]]带来关于身体和动作计划的信息；它们连接颗粒细胞，颗粒细胞的[[parallel-fibre|平行纤维]]成千上万地穿过扇形树突，每一条都很弱。只有一条来自[[inferior-olive|下橄榄核]]的[[climbing-fibre|攀缘纤维]]缠绕着这个细胞，它放电强烈但很少，在出了差错的时候才发放。"
+    verify: true
+questions:
+  - id: q1
+    kind: mc
+    prompt: { en: "What does the Purkinje cell do to the cells it connects to?", fr: "Que fait la cellule de Purkinje aux cellules auxquelles elle est reliée ?", zh: "浦肯野细胞对它连接的细胞起什么作用？" }
+    options:
+      - { id: a, text: { en: "It inhibits them", fr: "Elle les inhibe", zh: "抑制它们" } }
+      - { id: b, text: { en: "It excites them", fr: "Elle les excite", zh: "兴奋它们" } }
+      - { id: c, text: { en: "It moves muscles directly", fr: "Elle fait bouger les muscles directement", zh: "直接驱动肌肉" } }
+    answer: a
+    explain: { en: "The cerebellum's cortex speaks only through this inhibitory cell.", fr: "Le cortex du cervelet ne s'exprime que par cette cellule inhibitrice.", zh: "小脑皮层只通过这种抑制性细胞向外输出。" }
+  - id: q2
+    kind: match
+    prompt: { en: "Match each input to its description.", fr: "Associez chaque entrée à sa description.", zh: "把每种输入和描述配对。" }
+    pairs:
+      - { id: p1, left: { en: "Parallel fibres", fr: "Fibres parallèles", zh: "平行纤维" }, right: { en: "Many, each weak", fr: "Nombreuses, chacune faible", zh: "数量多，每条都弱" } }
+      - { id: p2, left: { en: "Climbing fibre", fr: "Fibre grimpante", zh: "攀缘纤维" }, right: { en: "One, very strong", fr: "Une seule, très forte", zh: "只有一条，非常强" } }
+      - { id: p3, left: { en: "Mossy fibres", fr: "Fibres moussues", zh: "苔藓纤维" }, right: { en: "Feed the granule cells", fr: "Alimentent les cellules en grain", zh: "连接颗粒细胞" } }
+    explain: { en: "Two inputs: a crowd of weak voices, and one loud one.", fr: "Deux entrées : une foule de voix faibles, et une voix forte.", zh: "两种输入：一大群微弱的声音，和一个响亮的声音。" }
+  - id: q3
+    kind: gap
+    prompt: { en: "The climbing fibre comes from the ___.", fr: "La fibre grimpante vient de l'___.", zh: "攀缘纤维来自___。" }
+    options:
+      - { id: a, text: { en: "inferior olive", fr: "olive inférieure", zh: "下橄榄核" } }
+      - { id: b, text: { en: "motor strip", fr: "bande motrice", zh: "运动带" } }
+      - { id: c, text: { en: "retina", fr: "rétine", zh: "视网膜" } }
+    answer: a
+    explain: { en: "The inferior olive sits in the medulla, at the bottom of the brainstem.", fr: "L'olive inférieure se trouve dans le bulbe, en bas du tronc cérébral.", zh: "下橄榄核位于延髓，在脑干的最下部。" }
+  - id: q4
+    kind: tfwhy
+    statement: { en: "The climbing fibre fires often, carrying the details of the movement.", fr: "La fibre grimpante décharge souvent et transporte les détails du mouvement.", zh: "攀缘纤维经常放电，传递动作的细节。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "It fires rarely, mostly when something has gone wrong.", fr: "Elle décharge rarement, surtout quand quelque chose a mal tourné.", zh: "它很少放电，主要在出了差错的时候。" } }
+      - { id: r2, text: { en: "It never fires at all.", fr: "Elle ne décharge jamais.", zh: "它从不放电。" } }
+    answerReason: r1
+    explain: { en: "The details come in through the mossy and parallel fibres.", fr: "Les détails arrivent par les fibres moussues et parallèles.", zh: "细节是通过苔藓纤维和平行纤维传来的。" }
+    verify: true
+  - id: q5
+    kind: order
+    prompt: { en: "Put the path through the cerebellum in order.", fr: "Remettez dans l'ordre le trajet à travers le cervelet.", zh: "把经过小脑的通路按顺序排列。" }
+    steps:
+      - { id: s1, text: { en: "Mossy fibre", fr: "Fibre moussue", zh: "苔藓纤维" } }
+      - { id: s2, text: { en: "Granule cell", fr: "Cellule en grain", zh: "颗粒细胞" } }
+      - { id: s3, text: { en: "Parallel fibre", fr: "Fibre parallèle", zh: "平行纤维" } }
+      - { id: s4, text: { en: "Purkinje cell", fr: "Cellule de Purkinje", zh: "浦肯野细胞" } }
+      - { id: s5, text: { en: "Deep cerebellar nucleus", fr: "Noyau profond du cervelet", zh: "小脑深部核团" } }
+    explain: { en: "In through the mossy fibres, out through the deep nuclei.", fr: "On entre par les fibres moussues, on sort par les noyaux profonds.", zh: "从苔藓纤维进入，从深部核团输出。" }
