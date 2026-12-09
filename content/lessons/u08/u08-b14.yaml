@@ -1,0 +1,67 @@
+id: u08-b14
+type: bite
+title: { en: "Parkinson's disease", fr: "La maladie de Parkinson", zh: "帕金森病" }
+sources: ["Parkinson's Disease"]
+cards:
+  - id: c1
+    body:
+      en: >-
+        In [[parkinsons-disease|Parkinson's disease]], the dopamine cells of the substantia nigra slowly die. By the
+        time signs appear, many of them are already gone. With too little dopamine, go is weak and no-go too strong,
+        so movements are hard to start and come out slow and small.
+      fr: "Dans la [[parkinsons-disease|maladie de Parkinson]], les cellules à dopamine de la substance noire meurent lentement. Quand les signes apparaissent, beaucoup ont déjà disparu. Avec trop peu de dopamine, le « go » est faible et le « non » trop fort : les mouvements sont difficiles à lancer et sortent lents et petits."
+      zh: "在[[parkinsons-disease|帕金森病]]中，黑质的多巴胺细胞慢慢死亡。等到出现症状时，很多细胞已经没有了。多巴胺太少，“行”就弱，“不行”就太强，所以动作难以启动，而且又慢又小。"
+    verify: true
+  - id: c2
+    body:
+      en: >-
+        The signs: a tremor at rest that fades when the hand moves; slowness ([[bradykinesia]]), with movements
+        shrinking as they repeat; stiffness; small, cramped handwriting ([[micrographia]]); short, shuffling steps; and
+        a face that shows less expression. The signs often start on one side. Treatments include
+        [[levodopa]], which the brain turns into dopamine, and [[deep-brain-stimulation|deep brain stimulation]].
+      fr: "Les signes : un tremblement de repos qui s'atténue quand la main bouge ; une lenteur ([[bradykinesia|bradykinésie]]), avec des mouvements qui rapetissent à force de se répéter ; une raideur ; une écriture petite et serrée ([[micrographia|micrographie]]) ; des petits pas traînants ; et un visage moins expressif. Les signes commencent souvent d'un côté. Parmi les traitements : la [[levodopa|lévodopa]], que le cerveau transforme en dopamine, et la [[deep-brain-stimulation|stimulation cérébrale profonde]]."
+      zh: "症状包括：静止时手抖，手一动就减轻；动作缓慢（[[bradykinesia|运动迟缓]]），重复时动作越来越小；肌肉僵硬；字越写越小、越挤（[[micrographia|写字过小症]]）；小碎步拖着走；面部表情减少。症状常常从一侧开始。治疗方法包括[[levodopa|左旋多巴]]（大脑会把它转化为多巴胺）和[[deep-brain-stimulation|脑深部电刺激]]。"
+    verify: true
+questions:
+  - id: q1
+    kind: mc
+    prompt: { en: "Which cells are lost in Parkinson's disease?", fr: "Quelles cellules disparaissent dans la maladie de Parkinson ?", zh: "帕金森病中丢失的是哪些细胞？" }
+    options:
+      - { id: a, text: { en: "Dopamine cells of the substantia nigra", fr: "Les cellules à dopamine de la substance noire", zh: "黑质的多巴胺细胞" } }
+      - { id: b, text: { en: "Purkinje cells of the cerebellum", fr: "Les cellules de Purkinje du cervelet", zh: "小脑的浦肯野细胞" } }
+      - { id: c, text: { en: "Motor neurons in the spinal cord", fr: "Les motoneurones de la moelle épinière", zh: "脊髓里的运动神经元" } }
+    answer: a
+    explain: { en: "Without them the striatum is starved of dopamine.", fr: "Sans elles, le striatum manque de dopamine.", zh: "没有它们，纹状体就缺少多巴胺。" }
+  - id: q2
+    kind: tfwhy
+    statement: { en: "The tremor of Parkinson's disease gets worse as the hand reaches for a target.", fr: "Le tremblement de la maladie de Parkinson s'aggrave quand la main va vers une cible.", zh: "帕金森病的震颤在手伸向目标时会加重。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "It is a tremor at rest, and it fades when the hand moves.", fr: "C'est un tremblement de repos, qui s'atténue quand la main bouge.", zh: "这是静止性震颤，手一动就减轻。" } }
+      - { id: r2, text: { en: "Parkinson's disease never causes a tremor.", fr: "La maladie de Parkinson ne cause jamais de tremblement.", zh: "帕金森病从不引起震颤。" } }
+    answerReason: r1
+    explain: { en: "A tremor near a target points to the cerebellum instead.", fr: "Un tremblement près d'une cible oriente plutôt vers le cervelet.", zh: "接近目标时的震颤则提示小脑问题。" }
+  - id: q3
+    kind: termmatch
+    terms: [bradykinesia, micrographia, levodopa]
+    from: en
+    to: fr
+    explain: { en: "Slowness, small handwriting, and a treatment.", fr: "La lenteur, la petite écriture, et un traitement.", zh: "缓慢、写字小，以及一种治疗。" }
+  - id: q4
+    kind: mc
+    prompt: { en: "Why does levodopa help?", fr: "Pourquoi la lévodopa aide-t-elle ?", zh: "为什么左旋多巴有帮助？" }
+    options:
+      - { id: a, text: { en: "The brain turns it into dopamine", fr: "Le cerveau la transforme en dopamine", zh: "大脑会把它转化为多巴胺" } }
+      - { id: b, text: { en: "It makes muscles stronger", fr: "Elle renforce les muscles", zh: "它让肌肉更强壮" } }
+      - { id: c, text: { en: "It repairs the cerebellum", fr: "Elle répare le cervelet", zh: "它修复小脑" } }
+    answer: a
+    explain: { en: "It makes up for some of the lost dopamine.", fr: "Elle compense une partie de la dopamine perdue.", zh: "它弥补了一部分丢失的多巴胺。" }
+  - id: q5
+    kind: gap
+    prompt: { en: "In Parkinson's disease, handwriting often becomes ___.", fr: "Dans la maladie de Parkinson, l'écriture devient souvent ___.", zh: "帕金森病患者的字常常变得___。" }
+    options:
+      - { id: a, text: { en: "small and cramped", fr: "petite et serrée", zh: "又小又挤" } }
+      - { id: b, text: { en: "large and sprawling", fr: "grande et étalée", zh: "又大又散" } }
+      - { id: c, text: { en: "mirror-reversed", fr: "en miroir", zh: "左右颠倒" } }
+    answer: a
+    explain: { en: "Movements shrink as they repeat, letters included.", fr: "Les mouvements rapetissent en se répétant, lettres comprises.", zh: "动作重复时会越来越小，写字也一样。" }

@@ -1,0 +1,64 @@
+id: u08-b10
+type: bite
+title: { en: "The parts of the basal ganglia", fr: "Les parties des ganglions de la base", zh: "基底神经节的组成" }
+sources: ["Anatomy"]
+cards:
+  - id: c1
+    illustration: bg-anatomy
+    explore3d: [caudate, putamen, globus-pallidus]
+    body:
+      en: >-
+        The [[caudate-nucleus|caudate]] curls along each lateral ventricle; the [[putamen]] lies further out. Together
+        they form the [[striatum]], the input: it receives plans from the cortex. Tucked inside the putamen's curve is
+        the [[globus-pallidus|globus pallidus]]. Its inner part, with part of the substantia nigra, is the output:
+        the brake on the thalamus.
+      fr: "Le [[caudate-nucleus|noyau caudé]] s'enroule le long de chaque ventricule latéral ; le [[putamen]] se trouve plus en dehors. Ensemble, ils forment le [[striatum]], l'entrée : il reçoit les plans du cortex. Dans la courbe du putamen se loge le [[globus-pallidus|globus pallidus]]. Sa partie interne, avec une partie de la substance noire, est la sortie : le frein sur le thalamus."
+      zh: "[[caudate-nucleus|尾状核]]沿着每个侧脑室弯曲；[[putamen|壳核]]位于更外侧。两者合起来组成[[striatum|纹状体]]，也就是输入部分：它接收来自皮层的计划。藏在壳核弯曲里面的是[[globus-pallidus|苍白球]]。它的内侧部，加上黑质的一部分，是输出部分：也就是对丘脑的刹车。"
+  - id: c2
+    body:
+      en: >-
+        Two smaller parts complete the circuit. The [[subthalamic-nucleus|subthalamic nucleus]] sits just below the
+        thalamus. The [[substantia-nigra|substantia nigra]], "black substance", lies in the midbrain; its dark cells
+        make [[dopamine]] and send it up to the striatum. None of these parts lies on the main path to the muscles.
+      fr: "Deux parties plus petites complètent le circuit. Le [[subthalamic-nucleus|noyau subthalamique]] se trouve juste sous le thalamus. La [[substantia-nigra|substance noire]] se trouve dans le mésencéphale ; ses cellules sombres fabriquent la [[dopamine]] et l'envoient vers le striatum. Aucune de ces parties ne se trouve sur la voie principale vers les muscles."
+      zh: "另外两个较小的部分让回路完整。[[subthalamic-nucleus|丘脑底核]]就在丘脑下方。[[substantia-nigra|黑质]]（意思是“黑色物质”）位于中脑；它颜色深的细胞制造[[dopamine|多巴胺]]，并把它送到纹状体。这些部分都不在通往肌肉的主要通路上。"
+questions:
+  - id: q1
+    kind: tap3d
+    prompt: { en: "Find the caudate, curled along the ventricle.", fr: "Trouvez le noyau caudé, enroulé le long du ventricule.", zh: "找到沿着脑室弯曲的尾状核。" }
+    structure: caudate
+    explain: { en: "A C-shape with a big head at the front and a thin tail curling back.", fr: "Une forme en C, avec une grosse tête à l'avant et une fine queue qui s'enroule vers l'arrière.", zh: "C 形，前面是粗大的头部，后面细长的尾部向后卷。" }
+  - id: q2
+    kind: tap3d
+    prompt: { en: "Find the putamen, on the outer side.", fr: "Trouvez le putamen, du côté externe.", zh: "找到靠外侧的壳核。" }
+    structure: putamen
+    explain: { en: "A rounded shell lying outside the globus pallidus, under the insula.", fr: "Une coque arrondie située en dehors du globus pallidus, sous l'insula.", zh: "一个圆形的“壳”，位于苍白球外侧、脑岛下方。" }
+  - id: q3
+    kind: tap2d
+    prompt: { en: "Tap the globus pallidus, the basal ganglia's output.", fr: "Touchez le globus pallidus, la sortie des ganglions de la base.", zh: "点击苍白球，基底神经节的输出部分。" }
+    figure: bg-circuit
+    answer: globus-pallidus
+    explain: { en: "The pale wedge tucked inside the putamen's curve.", fr: "Le coin pâle logé dans la courbe du putamen.", zh: "藏在壳核弯曲里面的那块浅色楔形。" }
+  - id: q4
+    kind: match
+    prompt: { en: "Match each part to its role.", fr: "Associez chaque partie à son rôle.", zh: "把每个部分和它的作用配对。" }
+    pairs:
+      - { id: p1, left: { en: "Striatum", fr: "Striatum", zh: "纹状体" }, right: { en: "The input, from the cortex", fr: "L'entrée, venue du cortex", zh: "输入，来自皮层" } }
+      - { id: p2, left: { en: "Inner globus pallidus", fr: "Globus pallidus interne", zh: "苍白球内侧部" }, right: { en: "The output: the brake", fr: "La sortie : le frein", zh: "输出：刹车" } }
+      - { id: p3, left: { en: "Substantia nigra", fr: "Substance noire", zh: "黑质" }, right: { en: "Makes dopamine", fr: "Fabrique la dopamine", zh: "制造多巴胺" } }
+    explain: { en: "In through the striatum, out through the globus pallidus, tuned by dopamine.", fr: "On entre par le striatum, on sort par le globus pallidus, avec la dopamine pour régler.", zh: "从纹状体进入，从苍白球输出，由多巴胺调节。" }
+  - id: q5
+    kind: termmatch
+    terms: [striatum, substantia-nigra, putamen]
+    from: en
+    to: zh
+    explain: { en: "Three names you'll meet again in the Cases.", fr: "Trois noms que vous retrouverez dans les cas.", zh: "你会在病例中再次遇到这三个名字。" }
+  - id: q6
+    kind: gap
+    prompt: { en: "The caudate and putamen together are called the ___.", fr: "Le noyau caudé et le putamen forment ensemble le ___.", zh: "尾状核和壳核合称为___。" }
+    options:
+      - { id: a, text: { en: "striatum", fr: "striatum", zh: "纹状体" } }
+      - { id: b, text: { en: "thalamus", fr: "thalamus", zh: "丘脑" } }
+      - { id: c, text: { en: "vermis", fr: "vermis", zh: "蚓部" } }
+    answer: a
+    explain: { en: "\"Striped\": bands of fibres run through it.", fr: "« Strié » : des faisceaux de fibres le traversent.", zh: "意思是“有条纹的”：有纤维束穿过它。" }

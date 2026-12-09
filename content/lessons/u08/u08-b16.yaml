@@ -1,0 +1,67 @@
+id: u08-b16
+type: bite
+title: { en: "Two helpers, side by side", fr: "Deux aides, côte à côte", zh: "并肩的两位帮手" }
+sources: ["Cerebellum and BG Cooperation"]
+cards:
+  - id: c1
+    illustration: two-tremors
+    body:
+      en: >-
+        The cerebellum and the basal ganglia both shape movement from the side and both loop back to the cortex
+        through the thalamus. But they learn differently. The cerebellum learns from errors: how to do a movement
+        well. The basal ganglia learn from reward: whether, and which one, to do.
+      fr: "Le cervelet et les ganglions de la base façonnent tous deux le mouvement de côté, et reviennent tous deux vers le cortex par le thalamus. Mais ils n'apprennent pas de la même façon. Le cervelet apprend des erreurs : comment bien faire un geste. Les ganglions de la base apprennent de la récompense : s'il faut le faire, et lequel."
+      zh: "小脑和基底神经节都从旁边塑造动作，也都经由丘脑绕回皮层。但它们的学习方式不同。小脑从误差中学习：怎样把一个动作做好。基底神经节从奖励中学习：要不要做、做哪一个。"
+  - id: c2
+    body:
+      en: >-
+        Their damage looks different too. Cerebellar damage makes movement clumsy, with misses and a tremor that grows
+        near the target. Basal ganglia damage changes how much movement there is: too little in Parkinson's disease,
+        with a tremor at rest, or too much in [[huntingtons-disease|Huntington's disease]]. Neither weakens the muscles.
+      fr: "Leurs lésions se ressemblent peu, elles aussi. Une lésion du cervelet rend les gestes maladroits, avec des ratés et un tremblement qui augmente près de la cible. Une lésion des ganglions de la base change la quantité de mouvement : trop peu dans la maladie de Parkinson, avec un tremblement de repos, ou trop dans la [[huntingtons-disease|maladie de Huntington]]. Aucune n'affaiblit les muscles."
+      zh: "它们受损后的表现也不同。小脑受损让动作笨拙，够不准，接近目标时抖得更厉害。基底神经节受损改变的是动作的多少：帕金森病时太少，并伴有静止性震颤；[[huntingtons-disease|亨廷顿病]]时太多。两者都不会让肌肉无力。"
+questions:
+  - id: q1
+    kind: match
+    prompt: { en: "Match each structure to how it learns.", fr: "Associez chaque structure à sa façon d'apprendre.", zh: "把每个结构和它的学习方式配对。" }
+    pairs:
+      - { id: p1, left: { en: "Cerebellum", fr: "Cervelet", zh: "小脑" }, right: { en: "From errors: how", fr: "Des erreurs : comment", zh: "从误差中学：怎么做" } }
+      - { id: p2, left: { en: "Basal ganglia", fr: "Ganglions de la base", zh: "基底神经节" }, right: { en: "From reward: whether and which", fr: "De la récompense : si, et lequel", zh: "从奖励中学：要不要、做哪个" } }
+      - { id: p3, left: { en: "Thalamus", fr: "Thalamus", zh: "丘脑" }, right: { en: "Carries both loops back to the cortex", fr: "Ramène les deux boucles vers le cortex", zh: "把两条回路都带回皮层" } }
+    explain: { en: "Two teachers, one relay.", fr: "Deux professeurs, un relais.", zh: "两位老师，一个中转站。" }
+  - id: q2
+    kind: mc
+    prompt: { en: "A hand shakes while resting in the lap and stills when reaching. Which system is most likely affected?", fr: "Une main tremble au repos sur les genoux et s'arrête quand elle se tend. Quel système est le plus probablement touché ?", zh: "手放在腿上时发抖，伸手时就不抖了。最可能是哪个系统出了问题？" }
+    options:
+      - { id: a, text: { en: "The basal ganglia", fr: "Les ganglions de la base", zh: "基底神经节" } }
+      - { id: b, text: { en: "The cerebellum", fr: "Le cervelet", zh: "小脑" } }
+      - { id: c, text: { en: "The motor nerves", fr: "Les nerfs moteurs", zh: "运动神经" } }
+    answer: a
+    explain: { en: "A tremor at rest belongs to the basal ganglia; a tremor near a target, to the cerebellum.", fr: "Un tremblement de repos relève des ganglions de la base ; un tremblement près d'une cible, du cervelet.", zh: "静止性震颤属于基底神经节；接近目标时的震颤属于小脑。" }
+  - id: q3
+    kind: tfwhy
+    statement: { en: "Damage to the basal ganglia or the cerebellum makes the muscles weak.", fr: "Une lésion des ganglions de la base ou du cervelet affaiblit les muscles.", zh: "基底神经节或小脑受损会让肌肉无力。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "Neither commands muscles; strength comes through the motor path.", fr: "Aucun ne commande les muscles ; la force passe par la voie motrice.", zh: "两者都不指挥肌肉；力量来自运动通路。" } }
+      - { id: r2, text: { en: "Only the cerebellum can weaken muscles.", fr: "Seul le cervelet peut affaiblir les muscles.", zh: "只有小脑能让肌肉无力。" } }
+    answerReason: r1
+    explain: { en: "They change how well, or how much, you move, not how strongly.", fr: "Ils changent la qualité ou la quantité du mouvement, pas sa force.", zh: "它们改变的是动作做得好不好、多不多，而不是力量大小。" }
+  - id: q4
+    kind: mc
+    prompt: { en: "Which pattern fits Huntington's disease?", fr: "Quel tableau correspond à la maladie de Huntington ?", zh: "哪种表现符合亨廷顿病？" }
+    options:
+      - { id: a, text: { en: "Too much movement: unwanted movements slip through", fr: "Trop de mouvement : des mouvements non voulus passent", zh: "动作太多：不想要的动作溜了出来" } }
+      - { id: b, text: { en: "Too little movement, with a tremor at rest", fr: "Trop peu de mouvement, avec un tremblement de repos", zh: "动作太少，伴有静止性震颤" } }
+      - { id: c, text: { en: "Misses with a tremor near the target", fr: "Des ratés avec un tremblement près de la cible", zh: "够不准，接近目标时发抖" } }
+    answer: a
+    explain: { en: "The no-go cells are lost early.", fr: "Les cellules du « non » disparaissent tôt.", zh: "“不行”细胞很早就丢失了。" }
+  - id: q5
+    kind: gap
+    prompt: { en: "The cerebellum learns from errors; the basal ganglia learn from ___.", fr: "Le cervelet apprend des erreurs ; les ganglions de la base apprennent de la ___.", zh: "小脑从误差中学习；基底神经节从___中学习。" }
+    options:
+      - { id: a, text: { en: "reward", fr: "récompense", zh: "奖励" } }
+      - { id: b, text: { en: "sleep", fr: "sommeil", zh: "睡眠" } }
+      - { id: c, text: { en: "light", fr: "lumière", zh: "光线" } }
+    answer: a
+    explain: { en: "The dopamine signal is their teacher.", fr: "Le signal de dopamine est leur professeur.", zh: "多巴胺信号就是它们的老师。" }

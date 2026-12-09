@@ -1,0 +1,70 @@
+id: u08-b12
+type: bite
+title: { en: "Learning from reward", fr: "Apprendre de la récompense", zh: "从奖励中学习" }
+sources: ["Operational Learning"]
+cards:
+  - id: c1
+    illustration: dopamine-signal
+    body:
+      en: >-
+        Dopamine is also a teacher. Dopamine cells fire a burst when things turn out better than expected, keep their
+        steady pace when things go as expected, and pause when things turn out worse. The signal is the surprise, the
+        difference between what was predicted and what happened.
+      fr: "La dopamine est aussi un professeur. Les cellules à dopamine déchargent en salve quand les choses tournent mieux que prévu, gardent leur rythme régulier quand tout se passe comme prévu, et marquent une pause quand c'est pire. Le signal, c'est la surprise : l'écart entre ce qui était prévu et ce qui s'est passé."
+      zh: "多巴胺也是一位老师。结果好于预期时，多巴胺细胞会爆发式放电；符合预期时保持平稳的节奏；差于预期时则停顿。这个信号就是“意外”：预测和实际发生之间的差别。"
+    verify: true
+  - id: c2
+    body:
+      en: >-
+        In the striatum, this signal strengthens the connections behind actions that led to something good, so they
+        are chosen more easily next time, and weakens those that led to disappointment. This is learning by
+        consequences, [[operant-conditioning|operant conditioning]]. Once a reward is fully expected, it no longer
+        triggers a burst: there is nothing left to learn.
+      fr: "Dans le striatum, ce signal renforce les connexions derrière les actions qui ont mené à quelque chose de bon, pour qu'elles soient choisies plus facilement la fois suivante, et affaiblit celles qui ont déçu. C'est l'apprentissage par les conséquences, le [[operant-conditioning|conditionnement opérant]]. Une fois qu'une récompense est entièrement attendue, elle ne déclenche plus de salve : il n'y a plus rien à apprendre."
+      zh: "在纹状体里，这个信号会加强那些带来好结果的动作背后的连接，让它们下次更容易被选中；也会减弱那些带来失望的连接。这就是通过后果来学习，即[[operant-conditioning|操作性条件反射]]。一旦奖励完全在预料之中，它就不再引发爆发式放电：已经没有什么可学的了。"
+questions:
+  - id: q1
+    kind: match
+    prompt: { en: "Match each outcome to the dopamine cells' response.", fr: "Associez chaque résultat à la réponse des cellules à dopamine.", zh: "把每种结果和多巴胺细胞的反应配对。" }
+    pairs:
+      - { id: p1, left: { en: "Better than expected", fr: "Mieux que prévu", zh: "好于预期" }, right: { en: "A burst", fr: "Une salve", zh: "爆发式放电" } }
+      - { id: p2, left: { en: "As expected", fr: "Comme prévu", zh: "符合预期" }, right: { en: "No change", fr: "Aucun changement", zh: "没有变化" } }
+      - { id: p3, left: { en: "Worse than expected", fr: "Pire que prévu", zh: "差于预期" }, right: { en: "A pause", fr: "Une pause", zh: "停顿" } }
+    explain: { en: "Dopamine signals the surprise, not the reward itself.", fr: "La dopamine signale la surprise, pas la récompense elle-même.", zh: "多巴胺传递的是意外，而不是奖励本身。" }
+  - id: q2
+    kind: tfwhy
+    statement: { en: "A reward you fully expected still makes dopamine cells burst.", fr: "Une récompense entièrement attendue fait encore décharger les cellules à dopamine en salve.", zh: "完全在预料之中的奖励仍然会让多巴胺细胞爆发式放电。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "No surprise means no burst: there is nothing new to learn.", fr: "Pas de surprise, pas de salve : il n'y a rien de nouveau à apprendre.", zh: "没有意外就没有爆发：没有新东西可学。" } }
+      - { id: r2, text: { en: "Dopamine cells never respond to rewards.", fr: "Les cellules à dopamine ne réagissent jamais aux récompenses.", zh: "多巴胺细胞从不对奖励作出反应。" } }
+    answerReason: r1
+    explain: { en: "The burst moves to whatever first predicts the reward.", fr: "La salve se déplace vers ce qui annonce en premier la récompense.", zh: "爆发会转移到最先预示奖励的东西上。" }
+    verify: true
+  - id: q3
+    kind: mc
+    prompt: { en: "What does the dopamine signal do in the striatum?", fr: "Que fait le signal de dopamine dans le striatum ?", zh: "多巴胺信号在纹状体里起什么作用？" }
+    options:
+      - { id: a, text: { en: "Strengthens the connections behind actions that paid off", fr: "Il renforce les connexions derrière les actions qui ont payé", zh: "加强带来回报的动作背后的连接" } }
+      - { id: b, text: { en: "Moves the muscles directly", fr: "Il fait bouger directement les muscles", zh: "直接驱动肌肉" } }
+      - { id: c, text: { en: "Measures how bright the light is", fr: "Il mesure la luminosité", zh: "测量光线有多亮" } }
+    answer: a
+    explain: { en: "So rewarded actions are chosen more easily next time.", fr: "Les actions récompensées sont ainsi choisies plus facilement la fois suivante.", zh: "这样，得到奖励的动作下次就更容易被选中。" }
+  - id: q4
+    kind: gap
+    prompt: { en: "Learning from the consequences of your actions is called ___ conditioning.", fr: "Apprendre des conséquences de ses actions s'appelle le conditionnement ___.", zh: "从自己行为的后果中学习，叫作___条件反射。" }
+    options:
+      - { id: a, text: { en: "operant", fr: "opérant", zh: "操作性" } }
+      - { id: b, text: { en: "eyeblink", fr: "palpébral", zh: "眨眼" } }
+      - { id: c, text: { en: "prism", fr: "prismatique", zh: "棱镜" } }
+    answer: a
+    explain: { en: "The action operates on the world, and the outcome teaches.", fr: "L'action agit sur le monde, et le résultat enseigne.", zh: "动作作用于外界，结果就是老师。" }
+  - id: q5
+    kind: mc
+    prompt: { en: "A dog's food arrives later than usual, and smaller. What do its dopamine cells do?", fr: "La nourriture d'un chien arrive plus tard que d'habitude, et en moindre quantité. Que font ses cellules à dopamine ?", zh: "一只狗的食物比平时来得晚，而且更少。它的多巴胺细胞会怎样？" }
+    options:
+      - { id: a, text: { en: "Pause: worse than expected", fr: "Une pause : pire que prévu", zh: "停顿：差于预期" } }
+      - { id: b, text: { en: "Burst: food arrived", fr: "Une salve : la nourriture est arrivée", zh: "爆发：食物来了" } }
+      - { id: c, text: { en: "Nothing: dogs have none", fr: "Rien : les chiens n'en ont pas", zh: "没反应：狗没有这种细胞" } }
+    answer: a
+    explain: { en: "What counts is the comparison with what was expected.", fr: "Ce qui compte, c'est la comparaison avec ce qui était attendu.", zh: "关键是和预期的比较。" }

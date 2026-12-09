@@ -1,0 +1,59 @@
+id: u08-b15
+type: bite
+title: { en: "Beyond movement", fr: "Au-delà du mouvement", zh: "运动之外" }
+sources: ["Non-Motor Functions"]
+cards:
+  - id: c1
+    body:
+      en: >-
+        The motor loop is only one of several parallel loops through the basal ganglia. Others run from the front of
+        the cortex and help choose between thoughts and plans, and others again from areas for emotion and
+        motivation. Each loop works the same way: release one option, hold back the rest.
+      fr: "La boucle motrice n'est qu'une des boucles parallèles qui traversent les ganglions de la base. D'autres partent de l'avant du cortex et aident à choisir entre pensées et projets, et d'autres encore partent des aires de l'émotion et de la motivation. Chaque boucle fonctionne de la même façon : libérer une option, retenir les autres."
+      zh: "运动回路只是穿过基底神经节的几条平行回路之一。另一些回路从皮层前部出发，帮助在不同的想法和计划之间作选择；还有一些来自负责情绪和动机的区域。每条回路的工作方式都一样：放行一个选项，抑制其余的。"
+  - id: c2
+    body:
+      en: >-
+        So problems in these loops show up beyond movement. Addictive drugs hijack the dopamine reward signal.
+        [[obsessive-compulsive-disorder|Obsessive-compulsive disorder]] involves thoughts and actions that won't stop.
+        [[tourette-syndrome|Tourette syndrome]] brings sudden movements and sounds, called tics, that slip through.
+        People with Parkinson's disease may also find it harder to get started on tasks.
+      fr: "Les problèmes de ces boucles se manifestent donc au-delà du mouvement. Les drogues addictives détournent le signal de récompense de la dopamine. Le [[obsessive-compulsive-disorder|trouble obsessionnel compulsif]] comporte des pensées et des actes qui ne s'arrêtent pas. Le [[tourette-syndrome|syndrome de Gilles de la Tourette]] fait passer des mouvements et des sons soudains, les tics. Les personnes atteintes de Parkinson peuvent aussi avoir plus de mal à se mettre à une tâche."
+      zh: "所以这些回路出问题时，表现会超出运动范围。成瘾性药物会劫持多巴胺的奖励信号。[[obsessive-compulsive-disorder|强迫症]]表现为停不下来的想法和行为。[[tourette-syndrome|抽动秽语综合征]]会让突然的动作和声音（即抽动）溜出来。帕金森病患者也可能更难开始做一件事。"
+    verify: true
+questions:
+  - id: q1
+    kind: mc
+    prompt: { en: "What do the basal ganglia's other loops help choose between?", fr: "Entre quoi les autres boucles des ganglions de la base aident-elles à choisir ?", zh: "基底神经节的其他回路帮助在什么之间作选择？" }
+    options:
+      - { id: a, text: { en: "Thoughts, plans and motivations", fr: "Des pensées, des projets et des motivations", zh: "想法、计划和动机" } }
+      - { id: b, text: { en: "Colours and sounds", fr: "Des couleurs et des sons", zh: "颜色和声音" } }
+      - { id: c, text: { en: "Hormones in the blood", fr: "Des hormones dans le sang", zh: "血液中的激素" } }
+    answer: a
+    explain: { en: "The same release-one, hold-the-rest pattern.", fr: "Le même schéma : libérer un, retenir les autres.", zh: "同样是“放行一个，抑制其余”的模式。" }
+  - id: q2
+    kind: match
+    prompt: { en: "Match each condition to how it shows.", fr: "Associez chaque trouble à sa manifestation.", zh: "把每种情况和它的表现配对。" }
+    pairs:
+      - { id: p1, left: { en: "Tourette syndrome", fr: "Syndrome de Gilles de la Tourette", zh: "抽动秽语综合征" }, right: { en: "Sudden movements and sounds (tics)", fr: "Des mouvements et des sons soudains (tics)", zh: "突然的动作和声音（抽动）" } }
+      - { id: p2, left: { en: "Obsessive-compulsive disorder", fr: "Trouble obsessionnel compulsif", zh: "强迫症" }, right: { en: "Thoughts and actions that won't stop", fr: "Des pensées et des actes qui ne s'arrêtent pas", zh: "停不下来的想法和行为" } }
+      - { id: p3, left: { en: "Addiction", fr: "Addiction", zh: "成瘾" }, right: { en: "A hijacked reward signal", fr: "Un signal de récompense détourné", zh: "被劫持的奖励信号" } }
+    explain: { en: "Different loops, different problems.", fr: "Des boucles différentes, des problèmes différents.", zh: "不同的回路，不同的问题。" }
+  - id: q3
+    kind: tfwhy
+    statement: { en: "The basal ganglia are involved only in movement.", fr: "Les ganglions de la base ne s'occupent que du mouvement.", zh: "基底神经节只参与运动。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "Parallel loops also help select thoughts, plans and motivations.", fr: "Des boucles parallèles aident aussi à choisir pensées, projets et motivations.", zh: "平行回路也帮助选择想法、计划和动机。" } }
+      - { id: r2, text: { en: "They are involved only in hearing.", fr: "Ils ne s'occupent que de l'audition.", zh: "它们只参与听觉。" } }
+    answerReason: r1
+    explain: { en: "The same circuit design, put to many uses.", fr: "Le même schéma de circuit, au service de bien des usages.", zh: "同一种回路设计，有很多用途。" }
+  - id: q4
+    kind: gap
+    prompt: { en: "In Tourette syndrome, sudden movements and sounds that slip through are called ___.", fr: "Dans le syndrome de Gilles de la Tourette, les mouvements et sons soudains qui échappent s'appellent des ___.", zh: "在抽动秽语综合征中，溜出来的突然动作和声音叫作___。" }
+    options:
+      - { id: a, text: { en: "tics", fr: "tics", zh: "抽动" } }
+      - { id: b, text: { en: "reflexes", fr: "réflexes", zh: "反射" } }
+      - { id: c, text: { en: "tremors", fr: "tremblements", zh: "震颤" } }
+    answer: a
+    explain: { en: "Unwanted actions getting past the brake.", fr: "Des actions non voulues qui passent le frein.", zh: "不想要的动作越过了刹车。" }

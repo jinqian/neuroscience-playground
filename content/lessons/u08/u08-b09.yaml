@@ -1,0 +1,68 @@
+id: u08-b09
+type: bite
+title: { en: "Choosing an action", fr: "Choisir une action", zh: "选择一个动作" }
+sources: ["Action Selection"]
+cards:
+  - id: c1
+    illustration: bg-brake
+    body:
+      en: >-
+        At any moment you could do many things: reach for your cup, scratch your nose, tap your foot. They can't all
+        happen at once. The [[basal-ganglia|basal ganglia]] decide which one goes ahead. Their output holds every
+        possible action on a brake, by inhibiting the [[thalamus]] all the time.
+      fr: "À tout moment, vous pourriez faire bien des choses : prendre votre tasse, vous gratter le nez, taper du pied. Elles ne peuvent pas toutes se produire en même temps. Les [[basal-ganglia|ganglions de la base]] décident laquelle a lieu. Leur sortie tient chaque action possible sous frein, en inhibant le [[thalamus]] en permanence."
+      zh: "任何时候你都可以做很多事：去拿杯子、挠鼻子、用脚打拍子。它们不可能同时发生。由[[basal-ganglia|基底神经节]]决定哪一个执行。它们的输出一直抑制[[thalamus|丘脑]]，把每个可能的动作都刹住。"
+  - id: c2
+    body:
+      en: >-
+        To let one action through, the basal ganglia release its brake, and only that one. The thalamus then passes
+        the go-ahead back to the cortex. So the circuit is a loop: cortex, basal ganglia, thalamus, and back to
+        cortex. Like the cerebellum, the basal ganglia command no muscle themselves.
+      fr: "Pour laisser passer une action, les ganglions de la base relâchent son frein, et seulement le sien. Le thalamus renvoie alors le feu vert au cortex. Le circuit est donc une boucle : cortex, ganglions de la base, thalamus, puis retour au cortex. Comme le cervelet, les ganglions de la base ne commandent eux-mêmes aucun muscle."
+      zh: "要让某个动作通过，基底神经节就松开它的刹车，而且只松开这一个。丘脑再把“放行”信号传回皮层。所以这个回路是一个环：皮层、基底神经节、丘脑，再回到皮层。和小脑一样，基底神经节自己不指挥任何肌肉。"
+questions:
+  - id: q1
+    kind: mc
+    prompt: { en: "What do the basal ganglia do to actions that are not chosen?", fr: "Que font les ganglions de la base aux actions qui ne sont pas choisies ?", zh: "基底神经节对没有被选中的动作做什么？" }
+    options:
+      - { id: a, text: { en: "Keep them on a brake", fr: "Ils les maintiennent sous frein", zh: "让它们保持刹住" } }
+      - { id: b, text: { en: "Send them straight to the muscles", fr: "Ils les envoient directement aux muscles", zh: "把它们直接送到肌肉" } }
+      - { id: c, text: { en: "Store them in memory", fr: "Ils les stockent en mémoire", zh: "把它们存进记忆" } }
+    answer: a
+    explain: { en: "Every action is held back until its brake is released.", fr: "Chaque action est retenue jusqu'à ce que son frein soit relâché.", zh: "每个动作都被抑制着，直到它的刹车被松开。" }
+  - id: q2
+    kind: order
+    prompt: { en: "Put the loop in order.", fr: "Remettez la boucle dans l'ordre.", zh: "把这个回路按顺序排列。" }
+    steps:
+      - { id: s1, text: { en: "Cortex", fr: "Cortex", zh: "皮层" } }
+      - { id: s2, text: { en: "Basal ganglia", fr: "Ganglions de la base", zh: "基底神经节" } }
+      - { id: s3, text: { en: "Thalamus", fr: "Thalamus", zh: "丘脑" } }
+      - { id: s4, text: { en: "Back to the cortex", fr: "Retour au cortex", zh: "回到皮层" } }
+    explain: { en: "A loop, not a one-way street.", fr: "Une boucle, pas une rue à sens unique.", zh: "这是一个环，而不是单行道。" }
+  - id: q3
+    kind: tfwhy
+    statement: { en: "The basal ganglia's output excites the thalamus to start movements.", fr: "La sortie des ganglions de la base excite le thalamus pour lancer les mouvements.", zh: "基底神经节的输出兴奋丘脑来启动动作。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "It inhibits the thalamus all the time; an action starts when that brake is lifted.", fr: "Elle inhibe le thalamus en permanence ; une action démarre quand ce frein est levé.", zh: "它一直在抑制丘脑；刹车被松开时，动作才开始。" } }
+      - { id: r2, text: { en: "The basal ganglia have no connection to the thalamus.", fr: "Les ganglions de la base n'ont aucun lien avec le thalamus.", zh: "基底神经节和丘脑没有联系。" } }
+    answerReason: r1
+    explain: { en: "Releasing a brake, not pressing an accelerator.", fr: "On relâche un frein, on n'appuie pas sur un accélérateur.", zh: "是松开刹车，而不是踩油门。" }
+  - id: q4
+    kind: gap
+    prompt: { en: "An action goes ahead when the basal ganglia ___ its brake.", fr: "Une action a lieu quand les ganglions de la base ___ son frein.", zh: "当基底神经节___它的刹车时，动作就会执行。" }
+    options:
+      - { id: a, text: { en: "release", fr: "relâchent", zh: "松开" } }
+      - { id: b, text: { en: "tighten", fr: "serrent", zh: "踩紧" } }
+      - { id: c, text: { en: "copy", fr: "copient", zh: "复制" } }
+    answer: a
+    explain: { en: "One brake released, the rest kept on.", fr: "Un frein relâché, les autres maintenus.", zh: "松开一个刹车，其余的继续踩着。" }
+  - id: q5
+    kind: mc
+    prompt: { en: "What do the basal ganglia share with the cerebellum?", fr: "Qu'ont en commun les ganglions de la base et le cervelet ?", zh: "基底神经节和小脑有什么共同点？" }
+    options:
+      - { id: a, text: { en: "Neither commands muscles directly; both loop back to the cortex", fr: "Aucun ne commande directement les muscles ; tous deux reviennent vers le cortex", zh: "都不直接指挥肌肉；都绕回皮层" } }
+      - { id: b, text: { en: "Both are made mostly of motor neurons", fr: "Tous deux sont faits surtout de motoneurones", zh: "都主要由运动神经元组成" } }
+      - { id: c, text: { en: "Both sit in the spinal cord", fr: "Tous deux se trouvent dans la moelle épinière", zh: "都位于脊髓" } }
+    answer: a
+    explain: { en: "Both shape movement from the side, through the thalamus.", fr: "Tous deux façonnent le mouvement de côté, par le thalamus.", zh: "两者都从旁边、经由丘脑来塑造动作。" }

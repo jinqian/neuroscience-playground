@@ -1,0 +1,69 @@
+id: u08-b13
+type: bite
+title: { en: "Chunks and habits", fr: "Blocs et habitudes", zh: "组块与习惯" }
+sources: ["Chunking"]
+cards:
+  - id: c1
+    body:
+      en: >-
+        When you first learn to tie your shoelaces, every step takes thought. With practice the steps fuse into one
+        smooth sequence that runs on its own, a process called [[chunking]]. Typing a familiar word, playing a
+        practised tune or driving a familiar route works the same way: you start the chunk, and it unrolls.
+      fr: "Quand on apprend à lacer ses chaussures, chaque étape demande réflexion. Avec la pratique, les étapes se fondent en une seule séquence fluide qui se déroule toute seule : c'est le [[chunking|regroupement en blocs]]. Taper un mot familier, jouer un air bien travaillé ou conduire sur un trajet connu fonctionne de la même façon : on lance le bloc, et il se déroule."
+      zh: "刚学系鞋带时，每一步都要想。练熟以后，这些步骤融合成一个流畅的序列，自己就能完成，这个过程叫作[[chunking|组块化]]。打一个熟悉的单词、弹一首练熟的曲子、开一条熟悉的路线也是这样：你启动这个组块，它就自动展开。"
+  - id: c2
+    body:
+      en: >-
+        The basal ganglia help build these chunks. In animals learning a sequence, striatum cells come to fire mostly
+        at the start and the end of the chunk, as if marking its edges. A [[habit]] is a chunk triggered by a
+        situation rather than chosen each time, which is why habits are quick, efficient and hard to break.
+      fr: "Les ganglions de la base aident à construire ces blocs. Chez des animaux qui apprennent une séquence, des cellules du striatum finissent par décharger surtout au début et à la fin du bloc, comme pour en marquer les bords. Une [[habit|habitude]] est un bloc déclenché par une situation plutôt que choisi à chaque fois : c'est pourquoi les habitudes sont rapides, efficaces et difficiles à perdre."
+      zh: "基底神经节帮助建立这些组块。在学习一个动作序列的动物身上，纹状体细胞后来主要在组块的开始和结束时放电，好像在标记它的边界。[[habit|习惯]]就是由某种情境触发、而不是每次都去选择的组块，所以习惯快速、高效，也很难改掉。"
+    verify: true
+questions:
+  - id: q1
+    kind: mc
+    prompt: { en: "What is chunking?", fr: "Qu'est-ce que le regroupement en blocs ?", zh: "什么是组块化？" }
+    options:
+      - { id: a, text: { en: "Practised steps fusing into one smooth sequence", fr: "Des étapes travaillées qui se fondent en une seule séquence fluide", zh: "练熟的步骤融合成一个流畅的序列" } }
+      - { id: b, text: { en: "Forgetting a movement", fr: "Oublier un mouvement", zh: "忘记一个动作" } }
+      - { id: c, text: { en: "A muscle getting stronger", fr: "Un muscle qui se renforce", zh: "肌肉变得更强" } }
+    answer: a
+    explain: { en: "Start the chunk, and the rest follows.", fr: "On lance le bloc, et le reste suit.", zh: "启动组块，其余的就会跟着来。" }
+  - id: q2
+    kind: tfwhy
+    statement: { en: "A habit is chosen afresh each time, after careful thought.", fr: "Une habitude est choisie de nouveau à chaque fois, après mûre réflexion.", zh: "习惯每次都是经过仔细思考后重新选择的。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "It is triggered by a situation and runs without much thought.", fr: "Elle est déclenchée par une situation et se déroule sans beaucoup de réflexion.", zh: "它由情境触发，几乎不用思考就会进行。" } }
+      - { id: r2, text: { en: "Habits are stored in the muscles.", fr: "Les habitudes sont stockées dans les muscles.", zh: "习惯储存在肌肉里。" } }
+    answerReason: r1
+    explain: { en: "That is what makes habits quick, and hard to break.", fr: "C'est ce qui rend les habitudes rapides, et difficiles à perdre.", zh: "正因为如此，习惯才又快又难改。" }
+  - id: q3
+    kind: gap
+    prompt: { en: "In animals learning a sequence, striatum cells fire mostly at its start and ___.", fr: "Chez des animaux qui apprennent une séquence, les cellules du striatum déchargent surtout à son début et à sa ___.", zh: "在学习动作序列的动物身上，纹状体细胞主要在序列的开始和___放电。" }
+    options:
+      - { id: a, text: { en: "end", fr: "fin", zh: "结束" } }
+      - { id: b, text: { en: "middle", fr: "moitié", zh: "中间" } }
+      - { id: c, text: { en: "sleep", fr: "sieste", zh: "睡眠时" } }
+    answer: a
+    explain: { en: "As if marking the chunk's edges.", fr: "Comme pour marquer les bords du bloc.", zh: "好像在标记组块的边界。" }
+    verify: true
+  - id: q4
+    kind: mc
+    prompt: { en: "Which of these is most like a chunk?", fr: "Lequel ressemble le plus à un bloc ?", zh: "下面哪个最像一个组块？" }
+    options:
+      - { id: a, text: { en: "Typing your own name", fr: "Taper son propre nom", zh: "打出自己的名字" } }
+      - { id: b, text: { en: "Reading a new word for the first time", fr: "Lire un mot nouveau pour la première fois", zh: "第一次读一个生词" } }
+      - { id: c, text: { en: "A knee jerk", fr: "Un réflexe rotulien", zh: "膝跳反射" } }
+    answer: a
+    explain: { en: "Practised so often it runs as one unit.", fr: "Pratiqué si souvent qu'il se déroule comme un tout.", zh: "练得太多，已经作为一个整体自动完成。" }
+  - id: q5
+    kind: order
+    prompt: { en: "Put the learning of a skill in order.", fr: "Remettez dans l'ordre l'apprentissage d'un geste.", zh: "把学习一项技能的过程按顺序排列。" }
+    steps:
+      - { id: s1, text: { en: "Each step needs thought", fr: "Chaque étape demande réflexion", zh: "每一步都要思考" } }
+      - { id: s2, text: { en: "Practice, many times", fr: "La pratique, de nombreuses fois", zh: "反复练习很多次" } }
+      - { id: s3, text: { en: "Steps fuse into a chunk", fr: "Les étapes se fondent en un bloc", zh: "步骤融合成一个组块" } }
+      - { id: s4, text: { en: "The chunk runs on its own", fr: "Le bloc se déroule tout seul", zh: "组块自动完成" } }
+    explain: { en: "From effort to habit.", fr: "De l'effort à l'habitude.", zh: "从费力到习惯。" }

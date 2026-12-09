@@ -1,0 +1,70 @@
+id: u08-b11
+type: bite
+title: { en: "Go and no-go", fr: "Go et non", zh: "“行”与“不行”" }
+sources: ["Pathways"]
+cards:
+  - id: c1
+    illustration: bg-pathways
+    body:
+      en: >-
+        The striatum has two kinds of output cells. In the [[direct-pathway|direct pathway]], "go" cells inhibit the
+        inner globus pallidus, which lifts the brake on the chosen action. In the [[indirect-pathway|indirect
+        pathway]], "no-go" cells take a longer way round, through the outer globus pallidus and the subthalamic
+        nucleus, and the result presses the brake harder on the competing actions.
+      fr: "Le striatum a deux sortes de cellules de sortie. Dans la [[direct-pathway|voie directe]], les cellules du « go » inhibent le globus pallidus interne, ce qui lève le frein sur l'action choisie. Dans la [[indirect-pathway|voie indirecte]], les cellules du « non » font un détour, par le globus pallidus externe et le noyau subthalamique, et le résultat serre plus fort le frein sur les actions concurrentes."
+      zh: "纹状体有两种输出细胞。在[[direct-pathway|直接通路]]中，“行”细胞抑制苍白球内侧部，从而松开所选动作的刹车。在[[indirect-pathway|间接通路]]中，“不行”细胞绕远路，经过苍白球外侧部和丘脑底核，结果是把竞争动作的刹车踩得更紧。"
+  - id: c2
+    body:
+      en: >-
+        [[dopamine|Dopamine]] from the substantia nigra acts on both. It excites the go cells and quiets the no-go
+        cells, so both of its effects push towards movement. The two kinds of cells carry different dopamine
+        receptors, called D1 and D2. With too little dopamine, go is weak and no-go too strong: movement becomes hard
+        to start.
+      fr: "La [[dopamine]] venue de la substance noire agit sur les deux. Elle excite les cellules du « go » et calme celles du « non » : ses deux effets poussent donc vers le mouvement. Les deux sortes de cellules portent des récepteurs à dopamine différents, appelés D1 et D2. Avec trop peu de dopamine, le « go » est faible et le « non » trop fort : le mouvement devient difficile à lancer."
+      zh: "来自黑质的[[dopamine|多巴胺]]对两者都起作用。它兴奋“行”细胞，抑制“不行”细胞，所以两种作用都推动动作的发生。这两种细胞带有不同的多巴胺受体，分别叫 D1 和 D2。多巴胺太少时，“行”太弱，“不行”太强：动作就难以启动。"
+    verify: true
+questions:
+  - id: q1
+    kind: match
+    prompt: { en: "Match each pathway to what it does.", fr: "Associez chaque voie à son effet.", zh: "把每条通路和它的作用配对。" }
+    pairs:
+      - { id: p1, left: { en: "Direct (go)", fr: "Directe (go)", zh: "直接（行）" }, right: { en: "Lifts the brake on the chosen action", fr: "Lève le frein sur l'action choisie", zh: "松开所选动作的刹车" } }
+      - { id: p2, left: { en: "Indirect (no-go)", fr: "Indirecte (non)", zh: "间接（不行）" }, right: { en: "Presses the brake on the others", fr: "Serre le frein sur les autres", zh: "把其他动作刹得更紧" } }
+      - { id: p3, left: { en: "Dopamine", fr: "Dopamine", zh: "多巴胺" }, right: { en: "Boosts go, quiets no-go", fr: "Renforce le go, calme le non", zh: "增强“行”，抑制“不行”" } }
+    explain: { en: "Two pathways, one goal: one action, cleanly.", fr: "Deux voies, un seul but : une action, nette.", zh: "两条通路，一个目标：干净利落地执行一个动作。" }
+  - id: q2
+    kind: tfwhy
+    statement: { en: "Dopamine excites the no-go cells.", fr: "La dopamine excite les cellules du « non ».", zh: "多巴胺兴奋“不行”细胞。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "It quiets them, which also pushes towards movement.", fr: "Elle les calme, ce qui pousse aussi vers le mouvement.", zh: "它抑制它们，这同样推动动作的发生。" } }
+      - { id: r2, text: { en: "Dopamine has no effect on the striatum.", fr: "La dopamine n'a aucun effet sur le striatum.", zh: "多巴胺对纹状体没有作用。" } }
+    answerReason: r1
+    explain: { en: "Both effects of dopamine favour movement.", fr: "Les deux effets de la dopamine favorisent le mouvement.", zh: "多巴胺的两种作用都有利于动作。" }
+  - id: q3
+    kind: mc
+    prompt: { en: "With too little dopamine, what happens to movement?", fr: "Avec trop peu de dopamine, que devient le mouvement ?", zh: "多巴胺太少时，动作会怎样？" }
+    options:
+      - { id: a, text: { en: "It becomes hard to start", fr: "Il devient difficile à lancer", zh: "变得难以启动" } }
+      - { id: b, text: { en: "Extra movements appear", fr: "Des mouvements en trop apparaissent", zh: "出现多余的动作" } }
+      - { id: c, text: { en: "Nothing changes", fr: "Rien ne change", zh: "没有变化" } }
+    answer: a
+    explain: { en: "Go weakens and no-go strengthens: the brake stays on.", fr: "Le go faiblit et le non se renforce : le frein reste serré.", zh: "“行”变弱，“不行”变强：刹车一直踩着。" }
+  - id: q4
+    kind: order
+    prompt: { en: "Put the no-go pathway in order.", fr: "Remettez la voie du « non » dans l'ordre.", zh: "把“不行”通路按顺序排列。" }
+    steps:
+      - { id: s1, text: { en: "No-go cells in the striatum", fr: "Cellules du « non » du striatum", zh: "纹状体里的“不行”细胞" } }
+      - { id: s2, text: { en: "Outer globus pallidus", fr: "Globus pallidus externe", zh: "苍白球外侧部" } }
+      - { id: s3, text: { en: "Subthalamic nucleus", fr: "Noyau subthalamique", zh: "丘脑底核" } }
+      - { id: s4, text: { en: "Inner globus pallidus: brake pressed harder", fr: "Globus pallidus interne : frein plus serré", zh: "苍白球内侧部：刹车更紧" } }
+    explain: { en: "The longer way round ends on the same brake.", fr: "Le chemin le plus long aboutit au même frein.", zh: "绕远路，最终作用在同一个刹车上。" }
+  - id: q5
+    kind: gap
+    prompt: { en: "The go pathway is also called the ___ pathway.", fr: "La voie du « go » s'appelle aussi la voie ___.", zh: "“行”通路也叫___通路。" }
+    options:
+      - { id: a, text: { en: "direct", fr: "directe", zh: "直接" } }
+      - { id: b, text: { en: "indirect", fr: "indirecte", zh: "间接" } }
+      - { id: c, text: { en: "reflex", fr: "réflexe", zh: "反射" } }
+    answer: a
+    explain: { en: "Straight from the striatum to the output.", fr: "Directement du striatum à la sortie.", zh: "从纹状体直接到输出部分。" }
