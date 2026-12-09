@@ -13,6 +13,7 @@ import { ChairSim } from '../sims/chair/ChairSim'
 import { VorSim } from '../sims/vor/VorSim'
 import { RecruitSim } from '../sims/recruit/RecruitSim'
 import { HammerSim } from '../sims/hammer/HammerSim'
+import { PrismSim } from '../sims/prism/PrismSim'
 import { ReachSim } from '../sims/reach/ReachSim'
 import { TickleSim } from '../sims/tickle/TickleSim'
 import { UnfoldingSim } from '../sims/unfolding/UnfoldingSim'
@@ -39,4 +40,5 @@ export const SIMS: Record<string, { Component: FC<SimProps> }> = {
   hammer: { Component: HammerSim },
   reach: { Component: ReachSim },
   tickle: { Component: TickleSim },
+  prism: { Component: PrismSim },
 }

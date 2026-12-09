@@ -673,3 +673,26 @@ button { font: inherit; color: inherit; }
 .tickle__line { position: absolute; top: -4px; bottom: -4px; width: 3px; background: #f5d77a; z-index: 1; }
 .tickle__sliders { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
 @media (prefers-reduced-motion: reduce) { .tickle__brush--go { animation: none; } .tickle__fill { transition: none; } }
+
+/* Prism goggles */
+.prism__board { width: 100%; max-width: 420px; height: auto; display: block; margin: 0 auto; }
+.prism__ring { fill: #2e2850; stroke: #0d0b1a; stroke-width: 2; }
+.prism__ring--1 { fill: #3b3466; }
+.prism__ring--2 { fill: #4a4370; }
+.prism__ring--3 { fill: #f5d77a; }
+.prism__dart line { stroke: #a49dc2; stroke-width: 2.5; stroke-linecap: round; opacity: .5; }
+.prism__dart circle { fill: #a49dc2; opacity: .5; }
+.prism__dart--last line, .prism__dart--last circle { opacity: 1; }
+.prism__dart--last circle { fill: #ff5fa8; stroke: #0d0b1a; stroke-width: 1.5; }
+.prism__goggles rect { fill: rgba(76, 201, 240, .35); stroke: #4cc9f0; stroke-width: 2; }
+.prism__goggles line { stroke: #4cc9f0; stroke-width: 2; }
+.prism__label { fill: #4cc9f0; font-size: 12px; font-weight: 800; }
+.prism__axis { stroke: #4a4370; stroke-width: 2; stroke-dasharray: 4 4; }
+.prism__bar { fill: #9ff0b6; }
+.prism__bar--on { fill: #4cc9f0; }
+.prism__bar--damaged { fill: #ff5fa8; }
+.prism__key { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
+.prism__key span { display: inline-flex; align-items: center; gap: 4px; }
+.prism__dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #9ff0b6; }
+.prism__dot.prism__bar--on { background: #4cc9f0; }
+.prism__dot.prism__bar--damaged { background: #ff5fa8; }

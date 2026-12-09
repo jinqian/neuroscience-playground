@@ -1,0 +1,49 @@
+id: u08-lab-prism
+type: lab
+title: { en: "Prism goggles", fr: "Les lunettes à prismes", zh: "棱镜眼镜" }
+sources: ["More Cerebellar Learning"]
+intro:
+  - id: c1
+    body:
+      en: >-
+        Goggles fitted with prisms shift the whole view sideways. Put them on and throw a dart, and it lands to one
+        side. Keep throwing, and the [[cerebellum]] moves your aim a little after each miss, until you hit the target
+        again.
+      fr: "Des lunettes munies de prismes décalent toute la vue sur le côté. Mettez-les et lancez une fléchette : elle tombe à côté. Continuez à lancer, et le [[cerebellum|cervelet]] corrige un peu votre visée après chaque échec, jusqu'à ce que vous touchiez de nouveau la cible."
+      zh: "装有棱镜的眼镜会让整个视野向一侧偏移。戴上它投一支飞镖，飞镖会落到一边。继续投，[[cerebellum|小脑]]每次失误后都会稍微修正你的瞄准，直到你重新投中目标。"
+  - id: c2
+    body:
+      en: >-
+        Then take the goggles off and see what the learning left behind. Finally, try the same with a damaged
+        cerebellum. Each throw lands at once, without a flight to watch.
+      fr: "Retirez ensuite les lunettes et voyez ce que l'apprentissage a laissé derrière lui. Enfin, essayez la même chose avec un cervelet lésé. Chaque lancer arrive d'un coup, sans vol à suivre des yeux."
+      zh: "然后摘下眼镜，看看学习留下了什么。最后，在小脑受损时再试一次。每一投都会直接落下，没有需要盯着看的飞行过程。"
+sim: prism
+goal: { en: "Finish all three steps: adapt to the goggles, see the after-effect, and throw with a damaged cerebellum.", fr: "Terminez les trois étapes : adaptez-vous aux lunettes, observez l'effet après coup, et lancez avec un cervelet lésé.", zh: "完成全部三步：适应眼镜、观察后效应，再在小脑受损时投掷。" }
+simplified:
+  en: >-
+    Real adaptation also involves the eyes, the arm and other parts of the brain, not just the cerebellum, and
+    people differ in how fast they learn. Studies of people with cerebellar damage found that many adapted little or
+    not at all, as shown here.
+  fr: "La vraie adaptation fait aussi intervenir les yeux, le bras et d'autres parties du cerveau, pas seulement le cervelet, et chacun apprend à son rythme. Des études chez des personnes atteintes au cervelet ont montré que beaucoup s'adaptaient peu ou pas du tout, comme ici."
+  zh: "真实的适应还涉及眼睛、手臂和大脑的其他部分，而不只是小脑，而且每个人学得快慢不同。对小脑受损者的研究发现，很多人几乎不能适应，就像这里所示。"
+reflection:
+  - id: q1
+    kind: mc
+    prompt: { en: "Why do the darts miss the other way when the goggles come off?", fr: "Pourquoi les fléchettes manquent-elles de l'autre côté quand on retire les lunettes ?", zh: "为什么摘下眼镜后，飞镖会偏向另一边？" }
+    options:
+      - { id: a, text: { en: "The aim is still corrected for the goggles", fr: "La visée est encore corrigée pour les lunettes", zh: "瞄准仍然按戴眼镜时修正着" } }
+      - { id: b, text: { en: "The eyes are tired", fr: "Les yeux sont fatigués", zh: "眼睛累了" } }
+      - { id: c, text: { en: "The goggles leave a mark on the eyes", fr: "Les lunettes laissent une trace sur les yeux", zh: "眼镜在眼睛上留下了痕迹" } }
+    answer: a
+    explain: { en: "What was learned stays until it is unlearned, throw by throw.", fr: "Ce qui a été appris reste jusqu'à ce qu'il soit désappris, lancer après lancer.", zh: "学到的东西会一直保留，直到一投一投地被改回来。" }
+  - id: q2
+    kind: tfwhy
+    statement: { en: "A person who shows no after-effect may have a damaged cerebellum.", fr: "Une personne qui ne montre aucun effet après coup peut avoir un cervelet lésé.", zh: "没有出现后效应的人，小脑可能受损了。" }
+    isTrue: true
+    reasons:
+      - { id: r1, text: { en: "No after-effect means nothing was learned while wearing the goggles.", fr: "Pas d'effet après coup signifie que rien n'a été appris avec les lunettes.", zh: "没有后效应说明戴眼镜时什么都没学会。" } }
+      - { id: r2, text: { en: "The after-effect comes from the goggles, not the brain.", fr: "L'effet après coup vient des lunettes, pas du cerveau.", zh: "后效应来自眼镜，而不是大脑。" } }
+    answerReason: r1
+    verify: true
+    explain: { en: "The after-effect is the trace of learning, so its absence is a sign that learning failed.", fr: "L'effet après coup est la trace de l'apprentissage ; son absence signale que l'apprentissage a échoué.", zh: "后效应是学习留下的痕迹，所以没有后效应说明学习失败了。" }
