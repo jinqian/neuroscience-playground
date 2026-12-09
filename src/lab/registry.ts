@@ -14,6 +14,7 @@ import { VorSim } from '../sims/vor/VorSim'
 import { RecruitSim } from '../sims/recruit/RecruitSim'
 import { HammerSim } from '../sims/hammer/HammerSim'
 import { ReachSim } from '../sims/reach/ReachSim'
+import { TickleSim } from '../sims/tickle/TickleSim'
 import { UnfoldingSim } from '../sims/unfolding/UnfoldingSim'
 import type { SimProps } from './types'
 
@@ -37,4 +38,5 @@ export const SIMS: Record<string, { Component: FC<SimProps> }> = {
   recruit: { Component: RecruitSim },
   hammer: { Component: HammerSim },
   reach: { Component: ReachSim },
+  tickle: { Component: TickleSim },
 }

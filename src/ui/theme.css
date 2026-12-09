@@ -647,3 +647,29 @@ button { font: inherit; color: inherit; }
 .reach__ghost { fill: none; stroke: #9ff0b6; stroke-width: 2; opacity: .45; }
 .reach__arm { stroke: #f2c9a0; stroke-width: 12; stroke-linecap: round; opacity: .85; }
 .reach__tip { fill: #f2c9a0; stroke: #0d0b1a; stroke-width: 2; }
+
+/* Tickle yourself */
+.seg--stack { flex-direction: column; }
+.seg--stack button { text-align: left; }
+.seg--stack button + button { border-top: 2px solid var(--bench-line); }
+.tickle__view { width: 100%; max-width: 560px; height: auto; display: block; margin: 0 auto; }
+.tickle__idle { opacity: .35; }
+.tickle__base { fill: #2e2850; }
+.tickle__stick { stroke: #a49dc2; stroke-width: 6; stroke-linecap: round; }
+.tickle__hand { fill: #f2c9a0; stroke: #0d0b1a; stroke-width: 2; }
+.tickle__push { fill: none; stroke: #f5d77a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.tickle__robot { fill: none; stroke: #4a4370; stroke-width: 8; stroke-linecap: round; }
+.tickle__palm { fill: #f2c9a0; stroke: #0d0b1a; stroke-width: 2; }
+.tickle__track { stroke: #e0ad80; stroke-width: 2; stroke-dasharray: 4 4; }
+.tickle__bristles { fill: #ff5fa8; stroke: #0d0b1a; stroke-width: 1.5; }
+.tickle__handle { stroke: #a49dc2; stroke-width: 5; stroke-linecap: round; }
+.tickle__brush { transform: translateX(0); }
+.tickle__brush--go { animation: tickle-brush 1s ease-in-out; }
+@keyframes tickle-brush { 0% { transform: translateX(-40px); } 50% { transform: translateX(40px); } 100% { transform: translateX(0); } }
+.tickle__label { fill: #a49dc2; font-size: 13px; font-weight: 800; }
+.tickle__gauge { display: flex; flex-direction: column; gap: 6px; }
+.tickle__gauge .recruit__force-track { position: relative; }
+.tickle__fill { position: absolute; inset: 0 auto 0 0; background: #ff5fa8; border-radius: inherit; transition: width .4s ease-out; }
+.tickle__line { position: absolute; top: -4px; bottom: -4px; width: 3px; background: #f5d77a; z-index: 1; }
+.tickle__sliders { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+@media (prefers-reduced-motion: reduce) { .tickle__brush--go { animation: none; } .tickle__fill { transition: none; } }

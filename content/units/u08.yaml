@@ -10,4 +10,4 @@ nickname:
   zh: "流畅的动作"
 color: "#C04CD9"
 module: "Motor Modulation"
-lessons: [u08-lab-reach]
+lessons: [u08-lab-reach, u08-lab-tickle]

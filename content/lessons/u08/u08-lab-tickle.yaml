@@ -1,0 +1,49 @@
+id: u08-lab-tickle
+type: lab
+title: { en: "Tickle yourself", fr: "Se chatouiller soi-même", zh: "给自己挠痒痒" }
+sources: ["Efference Copy and Sensory Reafference"]
+intro:
+  - id: c1
+    body:
+      en: >-
+        Try as you might, you can't tickle yourself. When your brain sends a command, it keeps a copy, predicts the
+        touch that will follow, and dulls whatever matches. Researchers tested this with a robot: people moved a
+        stick, and the robot stroked their own palm with a soft brush.
+      fr: "On a beau essayer, on ne peut pas se chatouiller soi-même. Quand votre cerveau envoie un ordre, il en garde une copie, prédit le toucher qui va suivre et atténue tout ce qui correspond. Des chercheurs l'ont testé avec un robot : les gens bougeaient un manche, et le robot caressait leur propre paume avec un pinceau doux."
+      zh: "无论怎么努力，你都没法给自己挠痒痒。大脑发出指令时会保留一份副本，预测随之而来的触碰，并把符合预测的部分减弱。研究者用机器人做过测试：人们推动一根操纵杆，机器人就用软刷划过他们自己的手掌。"
+    verify: true
+  - id: c2
+    body:
+      en: >-
+        Here you can add a delay between your hand and the brush, or make the brush move at an angle to your hand,
+        and see how ticklish the stroke becomes. Then let someone else do it. Tick Calm view to keep the brush still.
+      fr: "Ici, vous pouvez ajouter un délai entre votre main et le pinceau, ou faire bouger le pinceau selon un angle par rapport à votre main, et voir à quel point la caresse chatouille. Laissez ensuite quelqu'un d'autre le faire. Cochez Vue calme pour que le pinceau reste immobile."
+      zh: "在这里，你可以在手和刷子之间加上延迟，或者让刷子以与手不同的角度移动，看看这一下会变得多痒。然后让别人来做。勾选“平静视图”，刷子就不会动。"
+sim: tickle
+goal: { en: "Finish all three steps: stroke yourself, make it tickle with a delay or an angle, and let someone else stroke.", fr: "Terminez les trois étapes : caressez-vous, faites que ça chatouille avec un délai ou un angle, et laissez quelqu'un d'autre caresser.", zh: "完成全部三步：自己划一下，用延迟或角度让它变痒，再让别人来划。" }
+simplified:
+  en: >-
+    Ticklishness is a feeling, and the gauge is only a rough rating like the ones people gave in the experiments.
+    The real ratings rose with delay up to about a fifth of a second and with the angle, but the exact curve here
+    is a simplification.
+  fr: "Le chatouillement est une sensation, et la jauge n'est qu'une note approximative, comme celles que donnaient les participants aux expériences. Les vraies notes augmentaient avec le délai jusqu'à environ un cinquième de seconde et avec l'angle, mais la courbe exacte est ici simplifiée."
+  zh: "痒是一种感觉，这个量表只是粗略的评分，就像实验中参与者给出的那样。真实的评分会随着延迟（最多约五分之一秒）和角度增加而升高，但这里的具体曲线是简化过的。"
+reflection:
+  - id: q1
+    kind: mc
+    prompt: { en: "Why did a delay make your own stroke tickle?", fr: "Pourquoi un délai a-t-il rendu votre propre caresse chatouilleuse ?", zh: "为什么加上延迟后，自己划的那一下就变痒了？" }
+    options:
+      - { id: a, text: { en: "The touch no longer matched the prediction", fr: "Le toucher ne correspondait plus à la prédiction", zh: "触碰和预测对不上了" } }
+      - { id: b, text: { en: "The brush pressed harder", fr: "Le pinceau appuyait plus fort", zh: "刷子压得更重了" } }
+      - { id: c, text: { en: "The robot was out of order", fr: "Le robot était en panne", zh: "机器人坏了" } }
+    answer: a
+    explain: { en: "Only what matches the prediction is dulled; a late touch doesn't match.", fr: "Seul ce qui correspond à la prédiction est atténué ; un toucher en retard ne correspond pas.", zh: "只有符合预测的部分会被减弱；迟到的触碰对不上预测。" }
+  - id: q2
+    kind: tfwhy
+    statement: { en: "The same copy of the command helps keep the world still when your eyes move.", fr: "La même copie de l'ordre aide à garder le monde immobile quand vos yeux bougent.", zh: "同样的指令副本也帮助你在眼睛移动时让世界保持静止。" }
+    isTrue: true
+    reasons:
+      - { id: r1, text: { en: "The brain expects the image to slide and doesn't read it as the world moving.", fr: "Le cerveau s'attend à ce que l'image glisse et ne l'interprète pas comme un mouvement du monde.", zh: "大脑预料到图像会滑动，所以不把它当成世界在动。" } }
+      - { id: r2, text: { en: "The eyes stop seeing while they move, so nothing slides.", fr: "Les yeux cessent de voir pendant qu'ils bougent, donc rien ne glisse.", zh: "眼睛移动时就看不见了，所以没有东西滑动。" } }
+    answerReason: r1
+    explain: { en: "A predicted change is set aside; an unpredicted one, like the world truly moving, is noticed.", fr: "Un changement prévu est mis de côté ; un changement imprévu, comme le monde qui bouge vraiment, est remarqué.", zh: "被预测到的变化会被忽略；没预测到的变化，比如世界真的在动，才会被注意到。" }
