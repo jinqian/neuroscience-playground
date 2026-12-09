@@ -1,0 +1,73 @@
+id: u08-case-wobble
+type: case
+title: { en: "The wobble", fr: "Le vacillement", zh: "摇晃" }
+sources: ["Cerebellar Functions", "Topography", "Laterality"]
+story:
+  en: >-
+    Ana, 63, woke this morning dizzy and was sick twice. Since then her right hand keeps missing when she reaches for
+    her cup, knocking it aside, and when she walks she drifts to the right. Her family says her speech sounds a
+    little slurred.
+  fr: "Ana, 63 ans, s'est réveillée ce matin avec des vertiges et a vomi deux fois. Depuis, sa main droite rate sa tasse quand elle veut la prendre et la renverse, et en marchant elle dévie vers la droite. Sa famille trouve que sa parole est un peu pâteuse."
+  zh: "63岁的安娜今天早上醒来时头晕，吐了两次。从那以后，她伸右手去拿杯子总是够不准，把杯子碰到一边；走路时也会往右偏。家人说她说话有点含糊。"
+clues:
+  - id: k1
+    text: { en: "Strength is full in all four limbs. The knee jerks are normal on both sides, and stroking the soles makes both big toes curl down.", fr: "La force est complète aux quatre membres. Les réflexes rotuliens sont normaux des deux côtés, et frotter la plante des pieds fait replier les deux gros orteils vers le bas.", zh: "四肢力量都完全正常。两侧膝跳反射正常，划两侧足底时，两个大脚趾都向下弯。" }
+    unlock:
+      id: q1
+      kind: mc
+      prompt: { en: "Full strength, normal reflexes, no Babinski sign. What does that tell you?", fr: "Force complète, réflexes normaux, pas de signe de Babinski. Qu'en déduisez-vous ?", zh: "力量完全正常、反射正常、没有巴宾斯基征。这说明什么？" }
+      options:
+        - { id: a, text: { en: "The motor path is working; the problem is coordination", fr: "La voie motrice fonctionne ; le problème est la coordination", zh: "运动通路正常；问题在于协调" } }
+        - { id: b, text: { en: "The upper motor neurons are damaged", fr: "Les motoneurones centraux sont lésés", zh: "上运动神经元受损" } }
+        - { id: c, text: { en: "A nerve to the arm is pinched", fr: "Un nerf du bras est comprimé", zh: "通往手臂的神经被压迫" } }
+      answer: a
+      explain: { en: "Damage on the motor path from Unit 7 would weaken her or change her reflexes.", fr: "Une lésion de la voie motrice vue à l'unité 7 l'affaiblirait ou modifierait ses réflexes.", zh: "如果是第7单元的运动通路受损，她会无力或者反射会改变。" }
+  - id: k2
+    text: { en: "Finger to nose with the right hand overshoots, and the finger shakes more the closer it gets. The left hand is accurate. Tapping fast with the right hand is slow and irregular.", fr: "Le doigt-nez avec la main droite dépasse la cible, et le doigt tremble de plus en plus en approchant. La main gauche est précise. Tapoter vite avec la main droite est lent et irrégulier.", zh: "用右手做指鼻试验时会冲过头，手指越接近鼻子抖得越厉害。左手很准。用右手快速轻敲时又慢又不规则。" }
+    unlock:
+      id: q2
+      kind: tfwhy
+      statement: { en: "This shaking is the same kind of tremor as a tremor at rest.", fr: "Ce tremblement est du même type qu'un tremblement de repos.", zh: "这种抖动和静止性震颤是同一类。" }
+      isTrue: false
+      reasons:
+        - { id: r1, text: { en: "It grows as the hand nears a target: an intention tremor, a cerebellar sign.", fr: "Il augmente quand la main approche d'une cible : un tremblement intentionnel, signe du cervelet.", zh: "它随着手接近目标而加重：这是意向性震颤，属于小脑体征。" } }
+        - { id: r2, text: { en: "All tremors are the same.", fr: "Tous les tremblements se valent.", zh: "所有震颤都一样。" } }
+      answerReason: r1
+      explain: { en: "Just like the damaged reach in the finger-to-nose Lab.", fr: "Exactement comme le geste avec lésion du Lab du doigt sur le nez.", zh: "就像指鼻试验 Lab 里受损的伸手一样。" }
+  - id: k3
+    text: { en: "Both her right arm and her walking are affected: she sways and drifts to the right, with her feet set wide.", fr: "Son bras droit et sa marche sont tous deux touchés : elle titube et dévie vers la droite, les pieds écartés.", zh: "她的右臂和走路都受到影响：她身体摇晃、往右偏，两脚分得很开。" }
+    verify: true
+    unlock:
+      id: q3
+      kind: mc
+      prompt: { en: "The signs are on her right side. Which half of the cerebellum is most likely damaged?", fr: "Les signes sont du côté droit. Quelle moitié du cervelet est le plus probablement lésée ?", zh: "体征都在她的右侧。最可能是哪一半小脑受损？" }
+      options:
+        - { id: a, text: { en: "The right half", fr: "La moitié droite", zh: "右半" } }
+        - { id: b, text: { en: "The left half", fr: "La moitié gauche", zh: "左半" } }
+        - { id: c, text: { en: "Both halves equally", fr: "Les deux moitiés à égalité", zh: "两半一样" } }
+      answer: a
+      explain: { en: "The cerebellum's pathways cross twice, so it works on its own side.", fr: "Les voies du cervelet croisent deux fois : il agit sur son propre côté.", zh: "小脑的通路交叉两次，所以它作用于同侧。" }
+  - id: k4
+    text: { en: "A scan shows a small stroke, the kind caused by a blocked artery, in one half of her cerebellum.", fr: "Un examen d'imagerie montre un petit AVC, du type causé par une artère bouchée, dans une moitié de son cervelet.", zh: "影像检查显示，她的一侧小脑有一个小的中风灶，是动脉堵塞引起的那种。" }
+    verify: true
+final:
+  prompt: { en: "Where is Ana's stroke? Tap it.", fr: "Où se trouve l'AVC d'Ana ? Touchez l'endroit.", zh: "安娜的中风在哪里？点击它。" }
+  kind: tap2d
+  figure: cerebellum-back
+  answer: cerebellum-right
+  explanations:
+    cerebellum-right: { en: "Yes. The right half of the cerebellum works on the right side, so her right hand misses and trembles near the target and she drifts to the right, with full strength.", fr: "Oui. La moitié droite du cervelet agit sur le côté droit : sa main droite rate et tremble près de la cible, et elle dévie vers la droite, avec une force intacte.", zh: "对。右半小脑作用于右侧，所以她的右手够不准、接近目标时发抖，走路往右偏，而力量完全正常。" }
+    cerebellum-left: { en: "The left half works on the left side, which is normal here.", fr: "La moitié gauche agit sur le côté gauche, qui est normal ici.", zh: "左半小脑作用于左侧，而她的左侧是正常的。" }
+    vermis: { en: "Midline damage would mainly upset standing and walking and leave both hands fairly accurate, not one clumsy hand.", fr: "Une lésion médiane troublerait surtout la station debout et la marche, en laissant les deux mains assez précises, pas une seule main maladroite.", zh: "中线受损主要影响站立和行走，双手都还算准确，而不是一只手笨拙。" }
+    motor-strip-left: { en: "A stroke here would weaken her right side, with brisk reflexes and a Babinski sign. Her strength is full.", fr: "Un AVC ici affaiblirait son côté droit, avec des réflexes vifs et un signe de Babinski. Sa force est complète.", zh: "这里中风会让她右侧无力，反射亢进并出现巴宾斯基征。而她的力量完全正常。" }
+    motor-strip-right: { en: "A stroke here would weaken her left side. Her left side is normal, and nothing is weak.", fr: "Un AVC ici affaiblirait son côté gauche. Son côté gauche est normal, et rien n'est faible.", zh: "这里中风会让她左侧无力。而她的左侧正常，也没有任何无力。" }
+    brainstem: { en: "Brainstem strokes often weaken a limb or cause double vision or numbness too. Her signs are pure clumsiness on one side.", fr: "Les AVC du tronc cérébral affaiblissent souvent un membre ou causent aussi une vision double ou un engourdissement. Ses signes sont une simple maladresse d'un côté.", zh: "脑干中风常常还会造成肢体无力、复视或麻木。她的表现只是一侧的笨拙。" }
+solved:
+  en: >-
+    Ana has had a small stroke in the right half of her [[cerebellum]]. Her strength and reflexes are normal, but her
+    right hand overshoots and trembles near its target ([[dysmetria]] and an [[intention-tremor|intention tremor]]),
+    and she sways to the right: [[ataxia]] on the same side as the damage. Doctors treat a stroke like this urgently
+    and watch for swelling in the tight space at the back of the skull. Many people regain much of their
+    coordination over the following months.
+  fr: "Ana a fait un petit AVC dans la moitié droite de son [[cerebellum|cervelet]]. Sa force et ses réflexes sont normaux, mais sa main droite dépasse et tremble près de la cible ([[dysmetria|dysmétrie]] et [[intention-tremor|tremblement intentionnel]]), et elle titube vers la droite : une [[ataxia|ataxie]] du même côté que la lésion. Les médecins traitent ce type d'AVC en urgence et surveillent un gonflement dans l'espace étroit à l'arrière du crâne. Beaucoup de personnes retrouvent une grande partie de leur coordination dans les mois qui suivent."
+  zh: "安娜在右半[[cerebellum|小脑]]发生了一次小中风。她的力量和反射都正常，但右手会冲过头、接近目标时发抖（[[dysmetria|辨距不良]]和[[intention-tremor|意向性震颤]]），走路往右晃：这是和损伤同侧的[[ataxia|共济失调]]。医生会紧急处理这类中风，并留意颅后部狭小空间里的肿胀。很多人在之后几个月里能恢复大部分协调能力。"
