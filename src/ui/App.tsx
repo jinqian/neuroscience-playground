@@ -12,7 +12,7 @@ type Loaded = { bundle?: ContentBundle; errors: ContentError[] }
 export default function App({ loaded }: { loaded?: Loaded }) {
   const [content] = useState<Loaded>(() => loaded ?? loadBrowserContent())
   useEffect(() => {
-    if (content.bundle) progressStore.getState().setUnits(content.bundle.units)
+    if (content.bundle) progressStore.getState().setUnits(content.bundle.units, Object.values(content.bundle.lessons).filter((l) => l.type === 'case').map((l) => l.id))
   }, [content.bundle])
 
   if (content.errors.length || !content.bundle) return <ErrorScreen errors={content.errors} />

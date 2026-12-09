@@ -169,8 +169,8 @@ describe('validator rules (one error each)', () => {
       { file: B, path: 'questions[0].options[0].text.en', msg: 'plain text' }],
     ['14 structure part of an unknown structure', (f) => { f['content/structures.yaml'][0].partOf = 'brian' },
       { file: 'content/structures.yaml', path: '[0].partOf', msg: '"brian"' }],
-    ['13 case is not last', (f) => { f[U].lessons = ['u01-case-x', 'u01-b01', 'u01-lab-x'] },
-      { file: U, path: 'lessons[0]', msg: 'last' }],
+    ['13 a unit with a Case must end with a Case', (f) => { f[U].lessons = ['u01-case-x', 'u01-b01', 'u01-lab-x'] },
+      { file: U, path: 'lessons', msg: 'end with a Case' }],
   ]
   test.each(cases)('rule %s', (_name, mutate, want, enabled) => {
     const errors = run(mutate, enabled ?? ['en'])
@@ -178,6 +178,17 @@ describe('validator rules (one error each)', () => {
     expect(errors[0].file).toBe(want.file)
     expect(errors[0].path).toBe(want.path)
     expect(errors[0].message).toContain(want.msg)
+  })
+})
+
+describe('several Cases per unit', () => {
+  test('a Case in the middle is allowed when the unit ends with a Case', () => {
+    const errors = run((f) => {
+      const C2 = 'content/lessons/u01/u01-case-y.yaml'
+      f[C2] = { ...structuredClone(f[C]), id: 'u01-case-y' }
+      f[U].lessons = ['u01-b01', 'u01-case-x', 'u01-lab-x', 'u01-case-y']
+    })
+    expect(errors).toEqual([])
   })
 })
 

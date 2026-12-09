@@ -70,6 +70,32 @@ describe('nodeStates', () => {
   })
 })
 
+describe('several Cases per unit', () => {
+  const twoCases: Record<string, Lesson> = { ...lessons, case2: { ...(lessons.case as Case), id: 'case2' } }
+  const unit2: Unit = { ...unit, id: 'u08', lessons: ['b1', 'case', 'lab1', 'b2', 'case2'] }
+  test('a case in the middle waits only for the bites before it', () => {
+    expect(nodeStates(unit2, twoCases, new Set(['b1']))).toEqual({ b1: 'done', case: 'current', lab1: 'open', b2: 'open', case2: 'locked' })
+    expect(nodeStates(unit2, twoCases, new Set(['b1', 'b2']))).toMatchObject({ case2: 'open' })
+  })
+  test('the badge waits for every case in the unit', () => {
+    const store = createProgressStore(null, [unit2])
+    store.getState().setUnits([unit2], ['case', 'case2'])
+    store.getState().completeLesson(twoCases.case, [], new Date())
+    expect(store.getState().badges).toEqual([])
+    store.getState().completeLesson(twoCases.case2, [], new Date())
+    expect(store.getState().badges).toEqual(['u08'])
+  })
+  test('a badge already earned stays when a unit gains a case', () => {
+    const store = createProgressStore(null, [{ ...unit2, lessons: ['b1', 'case'] }])
+    store.getState().setUnits([{ ...unit2, lessons: ['b1', 'case'] }], ['case'])
+    store.getState().completeLesson(twoCases.case, [], new Date())
+    expect(store.getState().badges).toEqual(['u08'])
+    store.getState().setUnits([unit2], ['case', 'case2'])
+    store.getState().completeLesson(twoCases.b1, [], new Date())
+    expect(store.getState().badges).toEqual(['u08'])
+  })
+})
+
 describe('discovery', () => {
   test('structures come from explore3d, tap3d and a tap3d case final', () => {
     expect(lessonStructures(lessons.b1)).toEqual(['spinal-cord'])

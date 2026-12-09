@@ -14,8 +14,8 @@ export type ProgressActions = {
   addXp(n: number): void
   completeLesson(lesson: Lesson, missedQuestionIds: string[], now: Date): void
   recordStructureQuiz(structureId: string, correct: boolean, now: Date): void
-  /** Tells the store which units exist, so a solved Case can award its unit badge. */
-  setUnits(units: Unit[]): void
+  /** Tells the store which units exist and which lessons are Cases, so solving a unit's last Case awards its badge. */
+  setUnits(units: Unit[], caseIds?: string[]): void
   /** Remembers the learner's place inside an unfinished lesson. */
   saveLessonState(key: string, state: unknown): void
   reset(): void
@@ -27,12 +27,13 @@ const union = (a: string[], b: string[]) => [...new Set([...a, ...b])]
 
 export function createProgressStore(storage: ProgressStorage | null, initialUnits: Unit[] = []) {
   let units = initialUnits
+  let caseIds = new Set<string>()
   const store = createStore<ProgressState>()((set, get) => ({
     ...loadProgress(storage),
     setLang: (lang) => set({ lang }),
     setSound: (sound) => set({ sound }),
     addXp: (n) => set({ xp: get().xp + n }),
-    setUnits: (u) => { units = u },
+    setUnits: (u, ids = []) => { units = u; caseIds = new Set(ids) },
     reset: () => set(defaultProgress()),
     saveLessonState: (key, state) => set({ lessonState: { ...get().lessonState, [key]: state } }),
     completeLesson: (lesson, missed, now) => {
@@ -47,7 +48,9 @@ export function createProgressStore(storage: ProgressStorage | null, initialUnit
         discovered: union(s.discovered, lessonStructures(lesson)),
         metTerms: union(s.metTerms, lessonTerms(lesson)),
         review,
-        badges: lesson.type === 'case' && unit ? union(s.badges, [unit.id]) : s.badges,
+        badges: lesson.type === 'case' && unit && unit.lessons.every((id) => id === lesson.id || !caseIds.has(id) || s.completed[id])
+          ? union(s.badges, [unit.id])
+          : s.badges,
         lessonState: Object.fromEntries(Object.entries(s.lessonState).filter(([k]) => k !== lesson.id && !k.startsWith(`${lesson.id}:`))),
       })
     },

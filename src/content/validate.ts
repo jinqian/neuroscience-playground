@@ -75,8 +75,10 @@ export function validateContent(bundle: ContentBundle, opts: ValidateOptions): C
       listed.add(lid)
       const lesson = bundle.lessons[lid]
       if (!lesson) err(file, `lessons[${i}]`, `unknown lesson "${lid}"`)
-      else if (lesson.type === 'case' && i !== u.lessons.length - 1) err(file, `lessons[${i}]`, 'a Case must be the last lesson of its unit')
     })
+    const hasCase = u.lessons.some((lid) => bundle.lessons[lid]?.type === 'case')
+    const last = bundle.lessons[u.lessons[u.lessons.length - 1]]
+    if (hasCase && last && last.type !== 'case') err(file, 'lessons', 'a unit with a Case must end with a Case')
   }
 
   // ---- glossary ----
