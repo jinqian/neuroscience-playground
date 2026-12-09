@@ -20,7 +20,7 @@ test('the wobble Case\'s answer is the right cerebellar hemisphere and every reg
 })
 
 test('the figure puts their right on our right', () => {
-  const html = renderToStaticMarkup(createElement(LanguageProvider, { lang: 'en' }, createElement(CerebellumBackArt, { onTap: () => {} })))
+  const html = renderToStaticMarkup(createElement(LanguageProvider, { lang: 'en', children: createElement(CerebellumBackArt, { onTap: () => {} }) }))
   const meanX = (label: string) => {
     const group = html.split(`aria-label="${label}"`)[1].split('</g>')[0]
     const d = / d="([^"]+)"/.exec(group)![1]
