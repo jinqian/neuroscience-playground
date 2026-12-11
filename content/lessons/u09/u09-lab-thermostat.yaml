@@ -1,0 +1,57 @@
+id: u09-lab-thermostat
+type: lab
+title: { en: "The thermostat", fr: "Le thermostat", zh: "恒温器" }
+sources: ["Thermoregulation", "Hyperthermia", "Fever and Hot Flashes"]
+intro:
+  - id: c1
+    body:
+      en: >-
+        The [[hypothalamus]] keeps the body's core near a target, normally about 37 °C. When the core drops below
+        it, the skin's vessels narrow to keep heat in, and then the muscles shiver to make more. When the core rises
+        above it, the vessels widen and the body sweats.
+      fr: "L'[[hypothalamus]] garde le centre du corps près d'une consigne, normalement environ 37 °C. Quand la température centrale passe en dessous, les vaisseaux de la peau se resserrent pour garder la chaleur, puis les muscles frissonnent pour en produire. Quand elle passe au-dessus, les vaisseaux s'élargissent et le corps transpire."
+      zh: "[[hypothalamus|下丘脑]]让身体核心温度保持在一个目标附近，通常约为37 °C。核心温度低于目标时，皮肤血管收缩以留住热量，接着肌肉发抖来产生更多热量。高于目标时，血管扩张，身体出汗。"
+  - id: c2
+    body:
+      en: >-
+        Here you set the room, the effort and the hypothalamus's target, then run an hour and watch the core
+        temperature. You'll hold 37 °C, then give the body a fever, then push it into heatstroke. Tick Calm view to
+        see each hour as a finished picture.
+      fr: "Ici, vous réglez la pièce, l'effort et la consigne de l'hypothalamus, puis vous lancez une heure et regardez la température centrale. Vous allez tenir 37 °C, puis donner de la fièvre au corps, puis le pousser jusqu'au coup de chaleur. Cochez Vue calme pour voir chaque heure comme une image terminée."
+      zh: "在这里，你来设置室温、活动强度和下丘脑的目标温度，然后运行一小时，观察核心体温。你要先保持37 °C，再让身体发烧，最后把它推向中暑。勾选“平静视图”，每一小时都会显示为完成后的画面。"
+sim: thermostat
+goal: { en: "Finish all three steps: hold 37 °C in the cold and the heat, give the body a fever, and push it into heatstroke.", fr: "Terminez les trois étapes : tenir 37 °C au froid et à la chaleur, donner de la fièvre au corps, et le pousser jusqu'au coup de chaleur.", zh: "完成全部三步：在冷热环境中都保持37 °C，让身体发烧，再把它推向中暑。" }
+simplified:
+  en: >-
+    Real temperature control uses many sensors in the skin and the body's core, and more than one target. Humidity,
+    wind, clothing and drinking matter a great deal, and the numbers here are only for illustration.
+  fr: "Le vrai contrôle de la température utilise de nombreux capteurs dans la peau et au centre du corps, et plus d'une consigne. L'humidité, le vent, les vêtements et le fait de boire comptent beaucoup, et les chiffres ici ne servent qu'à illustrer."
+  zh: "真实的体温调节使用皮肤和身体核心里的许多感受器，目标也不止一个。湿度、风、衣着和饮水的影响都很大，这里的数字只是示意。"
+reflection:
+  - id: q1
+    kind: mc
+    prompt: { en: "In a fever, why does a person shiver while their temperature is already above normal?", fr: "Dans la fièvre, pourquoi une personne frissonne-t-elle alors que sa température est déjà au-dessus de la normale ?", zh: "发烧时，为什么体温已经高于正常了，人还会发抖？" }
+    options:
+      - { id: a, text: { en: "The target has risen, so the body is still below it", fr: "La consigne a monté : le corps est encore en dessous", zh: "目标温度升高了，身体仍低于目标" } }
+      - { id: b, text: { en: "The room must be cold", fr: "La pièce doit être froide", zh: "房间一定很冷" } }
+      - { id: c, text: { en: "Shivering cools the body", fr: "Les frissons refroidissent le corps", zh: "发抖能让身体降温" } }
+    answer: a
+    explain: { en: "The hypothalamus compares the core with its target, not with 37 °C.", fr: "L'hypothalamus compare la température centrale avec sa consigne, pas avec 37 °C.", zh: "下丘脑是把核心体温和它的目标比较，而不是和37 °C比较。" }
+  - id: q2
+    kind: tfwhy
+    statement: { en: "In heatstroke, the hypothalamus has raised its target.", fr: "Dans le coup de chaleur, l'hypothalamus a monté sa consigne.", zh: "中暑时，下丘脑把目标温度调高了。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "The target stays near 37 °C; heat simply comes in faster than sweating can remove it.", fr: "La consigne reste vers 37 °C ; la chaleur entre simplement plus vite que la transpiration ne peut l'évacuer.", zh: "目标仍在37 °C左右；只是热量进来的速度比出汗散热还快。" } }
+      - { id: r2, text: { en: "In heatstroke the body stops having a target at all.", fr: "Dans le coup de chaleur, le corps n'a plus de consigne du tout.", zh: "中暑时身体就完全没有目标温度了。" } }
+    answerReason: r1
+    explain: { en: "That's the difference from a fever: the body is overwhelmed, not reset.", fr: "C'est la différence avec la fièvre : le corps est débordé, pas réglé autrement.", zh: "这就是和发烧的区别：身体是被压垮了，而不是被重新设定。" }
+  - id: q3
+    kind: mc
+    prompt: { en: "A hot flash brought flushing and sweating at a normal temperature. What changed?", fr: "Une bouffée de chaleur a provoqué rougeur et transpiration à une température normale. Qu'est-ce qui a changé ?", zh: "潮热在体温正常时引起了脸红和出汗。是什么变了？" }
+    options:
+      - { id: a, text: { en: "The comfortable band around the target narrowed, so a tiny rise set off cooling", fr: "La zone de confort autour de la consigne s'est rétrécie : une infime hausse a déclenché le refroidissement", zh: "目标周围的舒适区变窄了，一点点升高就触发了降温" } }
+      - { id: b, text: { en: "The core reached 40 °C", fr: "La température centrale a atteint 40 °C", zh: "核心体温达到了40 °C" } }
+      - { id: c, text: { en: "The room became hotter", fr: "La pièce est devenue plus chaude", zh: "房间变热了" } }
+    answer: a
+    explain: { en: "The target stayed at 37 °C; the hypothalamus became much less tolerant around it.", fr: "La consigne est restée à 37 °C ; l'hypothalamus est devenu beaucoup moins tolérant autour.", zh: "目标仍是37 °C；只是下丘脑对它周围的容忍度变得低得多。" }

@@ -716,3 +716,19 @@ button { font: inherit; color: inherit; }
 .switch__cross { stroke: #fff; stroke-width: 3; stroke-linecap: round; }
 .switch__da { fill: #c77dff; }
 .switch__da-track { fill: none; stroke: #4a4370; stroke-width: 1.5; }
+
+/* The thermostat */
+.thermo__board { width: 100%; max-width: 560px; height: auto; display: block; margin: 0 auto; }
+.thermo__label { fill: #a49dc2; font-size: 12px; font-weight: 800; }
+.thermo__label--small { font-size: 11px; }
+.thermo__label--feel { fill: #fff; font-size: 13px; }
+.thermo__label--core { fill: #ff8a8a; }
+.thermo__tube { fill: #1a1530; stroke: #4a4370; stroke-width: 1.5; }
+.thermo__mercury { fill: #ff5f6d; }
+.thermo__target { stroke: #f5d77a; stroke-width: 2; stroke-dasharray: 4 3; }
+.thermo__chart { fill: #1a1530; stroke: #4a4370; stroke-width: 1.5; }
+.thermo__line { fill: none; stroke: #ff8a8a; stroke-width: 2.5; stroke-linejoin: round; }
+.thermo__drop { fill: #9ad1ff; }
+.thermo__body--shiver { animation: thermo-shiver 0.12s linear infinite alternate; }
+@keyframes thermo-shiver { from { transform: translateX(-1.5px); } to { transform: translateX(1.5px); } }
+@media (prefers-reduced-motion: reduce) { .thermo__body--shiver { animation: none; } }

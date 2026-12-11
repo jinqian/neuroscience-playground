@@ -10,4 +10,4 @@ nickname:
   zh: "内在平衡"
 color: "#2F80ED"
 module: "Homeostasis"
-lessons: []
+lessons: [u09-lab-thermostat]

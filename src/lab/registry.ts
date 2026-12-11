@@ -16,6 +16,7 @@ import { HammerSim } from '../sims/hammer/HammerSim'
 import { PrismSim } from '../sims/prism/PrismSim'
 import { ReachSim } from '../sims/reach/ReachSim'
 import { SwitchSim } from '../sims/switch/SwitchSim'
+import { ThermostatSim } from '../sims/thermostat/ThermostatSim'
 import { TickleSim } from '../sims/tickle/TickleSim'
 import { UnfoldingSim } from '../sims/unfolding/UnfoldingSim'
 import type { SimProps } from './types'
@@ -43,4 +44,5 @@ export const SIMS: Record<string, { Component: FC<SimProps> }> = {
   tickle: { Component: TickleSim },
   prism: { Component: PrismSim },
   switch: { Component: SwitchSim },
+  thermostat: { Component: ThermostatSim },
 }
