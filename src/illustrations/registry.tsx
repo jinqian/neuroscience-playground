@@ -1,3 +1,11 @@
+import { HomeostasisLoopArt } from './homeostasisLoop'
+import { HYP_PIT_REGIONS, HypothalamusPituitaryArt } from './hypothalamusPituitary'
+import { HeatBalanceArt } from './heatBalance'
+import { FeverVsHeatstrokeArt } from './feverVsHeatstroke'
+import { BreathingControlArt } from './breathingControl'
+import { BladderControlArt } from './bladderControl'
+import { SleepNightArt } from './sleepNight'
+import { SleepClockArt } from './sleepClock'
 import type { FC } from 'react'
 import { ActionPotentialArt } from './actionPotential'
 import { ArteriesArt } from './arteries'
@@ -127,6 +135,14 @@ export const ILLUSTRATIONS: Record<string, FC> = {
   'stretch-reflex': StretchReflexArt,
   'gamma-loop': GammaLoopArt,
   'walking-rhythm': WalkingRhythmArt,
+  'homeostasis-loop': () => <HomeostasisLoopArt labels />,
+  'hypothalamus-pituitary': () => <HypothalamusPituitaryArt labels />,
+  'heat-balance': () => <HeatBalanceArt labels />,
+  'fever-vs-heatstroke': () => <FeverVsHeatstrokeArt labels />,
+  'breathing-control': () => <BreathingControlArt labels />,
+  'bladder-control': () => <BladderControlArt labels />,
+  'sleep-night': () => <SleepNightArt labels />,
+  'sleep-clock': () => <SleepClockArt labels />,
 }
 
 /** Tappable figures by id, with the region ids a learner can tap. */
@@ -150,4 +166,5 @@ export const FIGURES: Record<string, { Component: FC<FigureProps>; regions: stri
   'motor-path': { Component: (p) => <MotorPathArt onTap={p.onTap} picked={p.picked} />, regions: MOTOR_PATH_REGIONS },
   'cerebellum-back': { Component: (p) => <CerebellumBackArt onTap={p.onTap} picked={p.picked} />, regions: CEREBELLUM_BACK_REGIONS },
   'bg-circuit': { Component: (p) => <BgCircuitArt onTap={p.onTap} picked={p.picked} />, regions: BG_CIRCUIT_REGIONS },
+  'hypothalamus-pituitary': { Component: (p) => <HypothalamusPituitaryArt onTap={p.onTap} picked={p.picked} />, regions: HYP_PIT_REGIONS },
 }
