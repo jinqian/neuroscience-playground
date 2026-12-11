@@ -1,0 +1,78 @@
+id: u09-b06
+type: bite
+title: { en: "Too hot: heatstroke, fever and hot flashes", fr: "Trop chaud : coup de chaleur, fièvre et bouffées", zh: "太热了：中暑、发烧和潮热" }
+sources: ["Hyperthermia", "Fever and Hot Flashes"]
+cards:
+  - id: c1
+    body:
+      en: >-
+        On a hot, humid day, or during hard work, heat can come in faster than sweating can remove it. The target is
+        still 37 °C and the body is trying its hardest, but the core climbs: [[hyperthermia]]. Above about 40 °C the
+        brain starts to fail, with confusion and collapse. This is [[heat-stroke|heatstroke]], a medical emergency.
+      fr: "Par une journée chaude et humide, ou pendant un effort intense, la chaleur peut entrer plus vite que la transpiration ne l'évacue. La consigne est toujours à 37 °C et le corps fait tout ce qu'il peut, mais la température centrale monte : c'est l'[[hyperthermia|hyperthermie]]. Au-delà d'environ 40 °C, le cerveau commence à défaillir, avec confusion et malaise. C'est le [[heat-stroke|coup de chaleur]], une urgence médicale."
+      zh: "在又热又潮湿的日子里，或剧烈运动时，热量进来的速度可能超过出汗散热的速度。目标温度仍是37 °C，身体也在拼尽全力，但核心体温还是不断上升：这就是[[hyperthermia|体温过高]]。超过约40 °C，大脑开始失常，出现意识混乱甚至倒下。这就是[[heat-stroke|热射病（中暑）]]，属于医疗急症。"
+    verify: true
+  - id: c2
+    illustration: fever-vs-heatstroke
+    body:
+      en: >-
+        A [[fever]] is different. During an infection, the body makes substances that reach the hypothalamus and raise
+        the target itself, say to 39 °C. Now 37 °C feels too cold: you shiver and pile on blankets while your
+        temperature climbs. When the fever breaks, the target drops back and you sweat. Fever medicines work by
+        lowering the target.
+      fr: "La [[fever|fièvre]], c'est autre chose. Pendant une infection, le corps fabrique des substances qui atteignent l'hypothalamus et montent la consigne elle-même, par exemple à 39 °C. Alors 37 °C semble trop froid : on frissonne et on s'emmitoufle pendant que la température monte. Quand la fièvre tombe, la consigne redescend et on transpire. Les médicaments contre la fièvre agissent en baissant la consigne."
+      zh: "[[fever|发烧]]则不同。感染时，身体会产生一些物质，它们到达下丘脑，把目标温度本身调高，比如调到39 °C。这时37 °C就显得太冷了：你会发抖、裹紧被子，而体温在上升。退烧时，目标温度回落，你就会出汗。退烧药的作用就是把目标温度调低。"
+  - id: c3
+    body:
+      en: >-
+        [[hot-flash|Hot flashes]] are common around the menopause. The target stays near 37 °C, but the comfortable
+        band around it narrows, so a tiny rise in core temperature sets off flushing and sweating, often followed by a
+        chill.
+      fr: "Les [[hot-flash|bouffées de chaleur]] sont fréquentes autour de la ménopause. La consigne reste vers 37 °C, mais la zone de confort autour d'elle se rétrécit : une infime hausse de la température centrale déclenche rougeur et transpiration, souvent suivies d'un frisson."
+      zh: "[[hot-flash|潮热]]在更年期前后很常见。目标温度仍在37 °C左右，但它周围的舒适区变窄了，所以核心体温稍微升高一点，就会引起脸红和出汗，之后常常还会发冷。"
+    verify: true
+questions:
+  - id: q1
+    kind: mc
+    prompt: { en: "In a fever, what happens to the hypothalamus's target?", fr: "Dans la fièvre, qu'arrive-t-il à la consigne de l'hypothalamus ?", zh: "发烧时，下丘脑的目标温度会怎样？" }
+    options:
+      - { id: a, text: { en: "It rises", fr: "Elle monte", zh: "升高" } }
+      - { id: b, text: { en: "It stays at 37 °C", fr: "Elle reste à 37 °C", zh: "保持在37 °C" } }
+      - { id: c, text: { en: "It falls", fr: "Elle baisse", zh: "降低" } }
+    answer: a
+    explain: { en: "The body then works to heat up until it reaches the new target.", fr: "Le corps se réchauffe alors jusqu'à atteindre la nouvelle consigne.", zh: "于是身体努力升温，直到达到新的目标。" }
+  - id: q2
+    kind: tfwhy
+    statement: { en: "In heatstroke, the target has been raised, as in a fever.", fr: "Dans le coup de chaleur, la consigne a été montée, comme dans la fièvre.", zh: "中暑时，目标温度被调高了，就像发烧一样。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "The target is still about 37 °C; heat comes in faster than the body can lose it.", fr: "La consigne est toujours vers 37 °C ; la chaleur entre plus vite que le corps ne peut la perdre.", zh: "目标仍在37 °C左右；只是热量进来的速度比身体散热还快。" } }
+      - { id: r2, text: { en: "Heatstroke only happens in cold weather.", fr: "Le coup de chaleur n'arrive que par temps froid.", zh: "中暑只在寒冷天气发生。" } }
+    answerReason: r1
+    explain: { en: "The body is overwhelmed, not reset.", fr: "Le corps est débordé, pas réglé autrement.", zh: "身体是被压垮了，而不是被重新设定。" }
+  - id: q3
+    kind: mc
+    prompt: { en: "Why does someone shiver at the start of a fever?", fr: "Pourquoi frissonne-t-on au début d'une fièvre ?", zh: "为什么发烧刚开始时人会发抖？" }
+    options:
+      - { id: a, text: { en: "The target is now higher, so their temperature counts as too low", fr: "La consigne est maintenant plus haute : leur température compte comme trop basse", zh: "目标温度变高了，所以现在的体温算是太低" } }
+      - { id: b, text: { en: "The room is always cold", fr: "La pièce est toujours froide", zh: "房间总是很冷" } }
+      - { id: c, text: { en: "Shivering cools the body", fr: "Les frissons refroidissent le corps", zh: "发抖能让身体降温" } }
+    answer: a
+    explain: { en: "Just as in the thermostat Lab.", fr: "Exactement comme dans le Lab du thermostat.", zh: "就像恒温器 Lab 里那样。" }
+  - id: q4
+    kind: match
+    prompt: { en: "Match each to what has changed.", fr: "Associez chaque situation à ce qui a changé.", zh: "把每种情况和发生的变化配对。" }
+    pairs:
+      - { id: p1, left: { en: "Fever", fr: "Fièvre", zh: "发烧" }, right: { en: "The target rises", fr: "La consigne monte", zh: "目标温度升高" } }
+      - { id: p2, left: { en: "Heatstroke", fr: "Coup de chaleur", zh: "中暑" }, right: { en: "The body is overwhelmed by heat", fr: "Le corps est débordé par la chaleur", zh: "身体被热量压垮" } }
+      - { id: p3, left: { en: "Hot flash", fr: "Bouffée de chaleur", zh: "潮热" }, right: { en: "The comfortable band narrows", fr: "La zone de confort se rétrécit", zh: "舒适区变窄" } }
+    explain: { en: "Three ways to feel too hot, three different causes.", fr: "Trois façons d'avoir trop chaud, trois causes différentes.", zh: "三种太热的感觉，三种不同的原因。" }
+  - id: q5
+    kind: gap
+    prompt: { en: "Fever medicines work by ___ the target.", fr: "Les médicaments contre la fièvre agissent en ___ la consigne.", zh: "退烧药的作用是___目标温度。" }
+    options:
+      - { id: a, text: { en: "lowering", fr: "baissant", zh: "降低" } }
+      - { id: b, text: { en: "raising", fr: "montant", zh: "升高" } }
+      - { id: c, text: { en: "hiding", fr: "cachant", zh: "隐藏" } }
+    answer: a
+    explain: { en: "With a lower target, the body sweats to cool down.", fr: "Avec une consigne plus basse, le corps transpire pour se rafraîchir.", zh: "目标温度降低后，身体就会出汗降温。" }

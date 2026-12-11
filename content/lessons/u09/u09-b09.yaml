@@ -1,0 +1,76 @@
+id: u09-b09
+type: bite
+title: { en: "What sleep looks like", fr: "À quoi ressemble le sommeil", zh: "睡眠是什么样的" }
+sources: ["Sleep Phenomenology"]
+cards:
+  - id: c1
+    body:
+      en: >-
+        Sleep is not one state. [[nrem-sleep|Non-REM sleep]] runs from light to deep: in the deepest stage,
+        [[slow-wave-sleep|slow-wave sleep]], the brain's electrical waves are large and slow, and waking is hard. In
+        [[rem-sleep|REM sleep]] the eyes dart, the brain is about as active as when awake, most vivid dreams happen, and
+        nearly all the body's muscles go slack.
+      fr: "Le sommeil n'est pas un seul état. Le [[nrem-sleep|sommeil lent]] va du léger au profond : dans le stade le plus profond, le [[slow-wave-sleep|sommeil lent profond]], les ondes électriques du cerveau sont amples et lentes, et on se réveille difficilement. Dans le [[rem-sleep|sommeil paradoxal]], les yeux bougent vite, le cerveau est presque aussi actif qu'éveillé, la plupart des rêves vifs ont lieu, et presque tous les muscles du corps se relâchent."
+      zh: "睡眠不是单一的状态。[[nrem-sleep|非快速眼动睡眠]]由浅到深：在最深的阶段，也就是[[slow-wave-sleep|慢波睡眠]]，大脑的电波又大又慢，很难被叫醒。在[[rem-sleep|快速眼动睡眠]]中，眼球快速转动，大脑几乎和清醒时一样活跃，大多数生动的梦都在这时出现，而身体几乎所有肌肉都松弛下来。"
+  - id: c2
+    illustration: sleep-night
+    body:
+      en: >-
+        A night is a series of cycles of about 90 minutes, four to six in all. Early cycles hold the most deep sleep;
+        later ones hold longer spells of REM sleep, which is one reason dreams are often remembered in the morning.
+      fr: "Une nuit est une suite de cycles d'environ 90 minutes, quatre à six en tout. Les premiers cycles contiennent le plus de sommeil profond ; les derniers, des périodes plus longues de sommeil paradoxal : c'est une raison pour laquelle on se souvient souvent de ses rêves le matin."
+      zh: "一夜由若干个约90分钟的周期组成，总共四到六个。前面的周期深睡最多；后面的周期快速眼动睡眠时间更长，这也是人们常在早上记得梦的原因之一。"
+  - id: c3
+    body:
+      en: >-
+        Sometimes the states mix. In [[sleepwalking]], the body moves during deep sleep. In
+        [[rem-sleep-behaviour-disorder|REM sleep behaviour disorder]], the slackness of REM sleep fails, and people act
+        out their dreams.
+      fr: "Parfois, les états se mélangent. Dans le [[sleepwalking|somnambulisme]], le corps bouge pendant le sommeil profond. Dans le [[rem-sleep-behaviour-disorder|trouble du comportement en sommeil paradoxal]], le relâchement musculaire du sommeil paradoxal fait défaut, et la personne vit ses rêves en bougeant."
+      zh: "有时这些状态会混在一起。[[sleepwalking|梦游]]时，身体在深睡中活动。[[rem-sleep-behaviour-disorder|快速眼动睡眠行为障碍]]时，快速眼动睡眠中的肌肉松弛失灵，人会把梦里的动作做出来。"
+    verify: true
+questions:
+  - id: q1
+    kind: mc
+    prompt: { en: "In REM sleep, what happens to most of the body's muscles?", fr: "Dans le sommeil paradoxal, qu'arrive-t-il à la plupart des muscles du corps ?", zh: "快速眼动睡眠时，身体大多数肌肉会怎样？" }
+    options:
+      - { id: a, text: { en: "They go slack", fr: "Ils se relâchent", zh: "松弛下来" } }
+      - { id: b, text: { en: "They tense up", fr: "Ils se contractent", zh: "绷紧" } }
+      - { id: c, text: { en: "They shiver", fr: "Ils frissonnent", zh: "发抖" } }
+    answer: a
+    explain: { en: "So we don't act out our dreams.", fr: "Ainsi, on ne vit pas ses rêves en bougeant.", zh: "这样我们就不会把梦里的动作做出来。" }
+  - id: q2
+    kind: mc
+    prompt: { en: "When in the night is there the most deep sleep?", fr: "À quel moment de la nuit y a-t-il le plus de sommeil profond ?", zh: "一夜中什么时候深睡最多？" }
+    options:
+      - { id: a, text: { en: "Early in the night", fr: "En début de nuit", zh: "前半夜" } }
+      - { id: b, text: { en: "Towards morning", fr: "Vers le matin", zh: "接近早晨" } }
+      - { id: c, text: { en: "Spread evenly through the night", fr: "Réparti également sur la nuit", zh: "整夜平均分布" } }
+    answer: a
+    explain: { en: "REM sleep grows towards morning instead.", fr: "C'est le sommeil paradoxal qui augmente vers le matin.", zh: "接近早晨增多的是快速眼动睡眠。" }
+  - id: q3
+    kind: match
+    prompt: { en: "Match each to what happens.", fr: "Associez chaque état à ce qui se passe.", zh: "把每种状态和表现配对。" }
+    pairs:
+      - { id: p1, left: { en: "Slow-wave sleep", fr: "Sommeil lent profond", zh: "慢波睡眠" }, right: { en: "Large, slow brain waves; hard to wake", fr: "Ondes amples et lentes ; réveil difficile", zh: "脑电波又大又慢；很难叫醒" } }
+      - { id: p2, left: { en: "REM sleep", fr: "Sommeil paradoxal", zh: "快速眼动睡眠" }, right: { en: "Darting eyes and vivid dreams", fr: "Yeux qui bougent vite et rêves vifs", zh: "眼球快速转动，梦境生动" } }
+      - { id: p3, left: { en: "Sleepwalking", fr: "Somnambulisme", zh: "梦游" }, right: { en: "Moving during deep sleep", fr: "Bouger pendant le sommeil profond", zh: "在深睡中活动" } }
+    explain: { en: "Different states, different brains.", fr: "Des états différents, un cerveau différent.", zh: "不同的状态，大脑也不同。" }
+  - id: q4
+    kind: tfwhy
+    statement: { en: "The brain switches off during sleep.", fr: "Le cerveau s'éteint pendant le sommeil.", zh: "大脑在睡眠时关闭了。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "In REM sleep it is about as active as when awake, and non-REM sleep has its own activity.", fr: "Dans le sommeil paradoxal, il est presque aussi actif qu'éveillé, et le sommeil lent a sa propre activité.", zh: "快速眼动睡眠时，大脑几乎和清醒时一样活跃；非快速眼动睡眠也有它自己的活动。" } }
+      - { id: r2, text: { en: "The brain only works at night.", fr: "Le cerveau ne fonctionne que la nuit.", zh: "大脑只在夜里工作。" } }
+    answerReason: r1
+    explain: { en: "Sleep is active work for the brain.", fr: "Le sommeil est un travail actif pour le cerveau.", zh: "睡眠对大脑来说是积极的工作。" }
+  - id: q5
+    kind: gap
+    prompt: { en: "One sleep cycle lasts about ___.", fr: "Un cycle de sommeil dure environ ___.", zh: "一个睡眠周期大约持续___。" }
+    options:
+      - { id: a, text: { en: "90 minutes", fr: "90 minutes", zh: "90分钟" } }
+      - { id: b, text: { en: "10 minutes", fr: "10 minutes", zh: "10分钟" } }
+      - { id: c, text: { en: "4 hours", fr: "4 heures", zh: "4小时" } }
+    answer: a
+    explain: { en: "Four to six of them in a night.", fr: "Quatre à six par nuit.", zh: "一夜有四到六个。" }

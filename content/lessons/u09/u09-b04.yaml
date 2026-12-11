@@ -1,0 +1,60 @@
+id: u09-b04
+type: bite
+title: { en: "After childbirth", fr: "Après l'accouchement", zh: "分娩之后" }
+sources: ["Post-Partum Mood Disorders"]
+cards:
+  - id: c1
+    body:
+      en: >-
+        During pregnancy, hormones such as oestrogen and progesterone rise to very high levels. Within days of the
+        birth they fall sharply, while sleep is short and life changes all at once. Many new mothers feel tearful and
+        up and down for a few days: the [[maternity-blues|baby blues]]. It is common and passes within about two weeks.
+      fr: "Pendant la grossesse, des hormones comme les œstrogènes et la progestérone montent très haut. Dans les jours qui suivent la naissance, elles chutent brutalement, alors que le sommeil est court et que la vie change d'un coup. Beaucoup de jeunes mères se sentent au bord des larmes, en montagnes russes, pendant quelques jours : c'est le [[maternity-blues|baby blues]]. Il est fréquent et passe en deux semaines environ."
+      zh: "怀孕期间，雌激素和孕酮等激素会升到很高的水平。分娩后几天内，它们急剧下降，同时睡眠很少，生活一下子全变了。许多新妈妈在几天里容易流泪、情绪起伏：这就是[[maternity-blues|产后情绪低落]]。它很常见，大约两周内就会过去。"
+    verify: true
+  - id: c2
+    body:
+      en: >-
+        [[postpartum-depression|Postnatal depression]] lasts longer and runs deeper: low mood, loss of interest, and
+        trouble sleeping even when the baby sleeps. It is common, can also affect fathers and partners, and is treatable.
+        [[postpartum-psychosis|Postnatal psychosis]] is rare, starts suddenly, often in the first weeks, and is a medical
+        emergency. None of these is anyone's fault.
+      fr: "La [[postpartum-depression|dépression post-partum]] dure plus longtemps et va plus loin : humeur basse, perte d'intérêt, et mal à dormir même quand le bébé dort. Elle est fréquente, peut aussi toucher les pères et les partenaires, et se soigne. La [[postpartum-psychosis|psychose post-partum]] est rare, commence brutalement, souvent dans les premières semaines, et c'est une urgence médicale. Rien de tout cela n'est la faute de personne."
+      zh: "[[postpartum-depression|产后抑郁症]]持续更久、程度更深：情绪低落、失去兴趣，即使宝宝睡着了也睡不好。它很常见，父亲和伴侣也可能患上，而且可以治疗。[[postpartum-psychosis|产后精神病]]很少见，起病突然，常在产后头几周，属于医疗急症。这些都不是任何人的错。"
+    verify: true
+questions:
+  - id: q1
+    kind: mc
+    prompt: { en: "What changes sharply in the days after a birth?", fr: "Qu'est-ce qui change brutalement dans les jours qui suivent une naissance ?", zh: "分娩后几天里，什么会急剧变化？" }
+    options:
+      - { id: a, text: { en: "Pregnancy hormones fall", fr: "Les hormones de la grossesse chutent", zh: "孕期激素下降" } }
+      - { id: b, text: { en: "Body temperature doubles", fr: "La température du corps double", zh: "体温翻倍" } }
+      - { id: c, text: { en: "The pituitary stops working", fr: "L'hypophyse s'arrête", zh: "垂体停止工作" } }
+    answer: a
+    explain: { en: "Along with short sleep and a sudden change of life.", fr: "En même temps qu'un sommeil court et un brusque changement de vie.", zh: "同时睡眠很少，生活也骤然改变。" }
+  - id: q2
+    kind: match
+    prompt: { en: "Match each condition to how it shows.", fr: "Associez chaque trouble à sa manifestation.", zh: "把每种情况和它的表现配对。" }
+    pairs:
+      - { id: p1, left: { en: "Baby blues", fr: "Baby blues", zh: "产后情绪低落" }, right: { en: "Common, and passes within about two weeks", fr: "Fréquent, passe en deux semaines environ", zh: "常见，大约两周内过去" } }
+      - { id: p2, left: { en: "Postnatal depression", fr: "Dépression post-partum", zh: "产后抑郁症" }, right: { en: "Longer, deeper low mood; treatable", fr: "Humeur basse plus longue et plus profonde ; se soigne", zh: "更持久、更深的低落情绪；可以治疗" } }
+      - { id: p3, left: { en: "Postnatal psychosis", fr: "Psychose post-partum", zh: "产后精神病" }, right: { en: "Rare, sudden, a medical emergency", fr: "Rare, brutale, une urgence médicale", zh: "少见、突然，属于医疗急症" } }
+    explain: { en: "Three different conditions, not three stages of one.", fr: "Trois troubles différents, pas trois étapes d'un seul.", zh: "这是三种不同的情况，而不是同一种的三个阶段。" }
+  - id: q3
+    kind: tfwhy
+    statement: { en: "Postnatal depression only affects mothers.", fr: "La dépression post-partum ne touche que les mères.", zh: "产后抑郁症只会影响母亲。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "Fathers and partners can have it too.", fr: "Les pères et les partenaires peuvent aussi en souffrir.", zh: "父亲和伴侣也可能患上。" } }
+      - { id: r2, text: { en: "It only affects the baby.", fr: "Elle ne touche que le bébé.", zh: "它只影响宝宝。" } }
+    answerReason: r1
+    explain: { en: "Sleep loss and a huge change of life affect the whole household.", fr: "Le manque de sommeil et l'énorme changement de vie touchent tout le foyer.", zh: "缺觉和生活的巨大变化会影响整个家庭。" }
+  - id: q4
+    kind: tfwhy
+    statement: { en: "Mood problems after a birth are a sign of weakness.", fr: "Les troubles de l'humeur après une naissance sont un signe de faiblesse.", zh: "分娩后的情绪问题是软弱的表现。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "They come with huge changes in hormones, sleep and life, and are nobody's fault.", fr: "Ils accompagnent d'énormes changements d'hormones, de sommeil et de vie, et ne sont la faute de personne.", zh: "它们伴随着激素、睡眠和生活的巨大变化，不是任何人的错。" } }
+      - { id: r2, text: { en: "They only happen to people who are unprepared.", fr: "Ils n'arrivent qu'aux personnes mal préparées.", zh: "只有没准备好的人才会这样。" } }
+    answerReason: r1
+    explain: { en: "They are common, and they are treatable.", fr: "Ils sont fréquents, et ils se soignent.", zh: "它们很常见，也可以治疗。" }

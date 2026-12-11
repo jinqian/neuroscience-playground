@@ -1,0 +1,77 @@
+id: u09-b05
+type: bite
+title: { en: "Holding 37 °C", fr: "Garder 37 °C", zh: "保持37 °C" }
+sources: ["Thermoregulation"]
+cards:
+  - id: c1
+    body:
+      en: >-
+        Your core, the inside of the trunk and head, is kept near 37 °C, even when the skin is much colder or hotter.
+        This is [[thermoregulation]]. A region at the front of the hypothalamus, the [[preoptic-area|preoptic area]],
+        holds the target and compares it with signals from sensors in the skin and in the core.
+      fr: "Le centre du corps, l'intérieur du tronc et de la tête, est maintenu vers 37 °C, même quand la peau est bien plus froide ou plus chaude. C'est la [[thermoregulation|thermorégulation]]. Une région à l'avant de l'hypothalamus, l'[[preoptic-area|aire préoptique]], tient la consigne et la compare aux signaux de capteurs situés dans la peau et au centre du corps."
+      zh: "身体核心，也就是躯干和头部的内部，即使皮肤冷得多或热得多，也保持在37 °C左右。这就是[[thermoregulation|体温调节]]。下丘脑前部的一个区域，[[preoptic-area|视前区]]，掌管着目标温度，并把它和皮肤及身体核心里感受器传来的信号比较。"
+    verify: true
+  - id: c2
+    illustration: heat-balance
+    body:
+      en: >-
+        Too warm? The skin's vessels widen, so warm blood gives its heat to the air, and you sweat:
+        [[perspiration|sweat]] takes heat away as it dries. Too cold? The vessels narrow to keep heat inside, hairs stand
+        up (goosebumps), and if that is not enough, the muscles start [[shivering]] to make heat. Babies also burn
+        [[brown-adipose-tissue|brown fat]].
+      fr: "Trop chaud ? Les vaisseaux de la peau s'élargissent : le sang chaud cède sa chaleur à l'air, et vous transpirez : la [[perspiration|sueur]] emporte la chaleur en séchant. Trop froid ? Les vaisseaux se resserrent pour garder la chaleur, les poils se dressent (la chair de poule), et si cela ne suffit pas, les muscles se mettent à [[shivering|frissonner]] pour produire de la chaleur. Les bébés brûlent aussi de la [[brown-adipose-tissue|graisse brune]]."
+      zh: "太热了？皮肤血管扩张，温暖的血液把热量散到空气中，同时你会出汗：[[perspiration|汗水]]蒸发时带走热量。太冷了？血管收缩把热量留在体内，汗毛竖起（鸡皮疙瘩），如果还不够，肌肉就开始[[shivering|发抖]]来产热。婴儿还会燃烧[[brown-adipose-tissue|棕色脂肪]]。"
+    verify: true
+  - id: c3
+    body:
+      en: >-
+        Behaviour helps most of all: we find shade, take off a jumper, curl up, or drink something cool. The
+        hypothalamus makes us want to do these things.
+      fr: "Le comportement aide plus que tout : on cherche l'ombre, on enlève un pull, on se pelotonne, on boit quelque chose de frais. C'est l'hypothalamus qui nous en donne l'envie."
+      zh: "行为的作用最大：我们会找阴凉处、脱掉毛衣、蜷起身子，或者喝点凉的。是下丘脑让我们想去做这些事。"
+questions:
+  - id: q1
+    kind: mc
+    prompt: { en: "Where is the temperature target held?", fr: "Où la consigne de température est-elle tenue ?", zh: "目标温度掌管在哪里？" }
+    options:
+      - { id: a, text: { en: "In the preoptic area of the hypothalamus", fr: "Dans l'aire préoptique de l'hypothalamus", zh: "在下丘脑的视前区" } }
+      - { id: b, text: { en: "In the skin", fr: "Dans la peau", zh: "在皮肤里" } }
+      - { id: c, text: { en: "In the cerebellum", fr: "Dans le cervelet", zh: "在小脑里" } }
+    answer: a
+    explain: { en: "The skin has sensors, but the comparison happens in the hypothalamus.", fr: "La peau a des capteurs, mais la comparaison se fait dans l'hypothalamus.", zh: "皮肤有感受器，但比较是在下丘脑里进行的。" }
+  - id: q2
+    kind: match
+    prompt: { en: "Match each response to what it does.", fr: "Associez chaque réponse à son effet.", zh: "把每种反应和它的作用配对。" }
+    pairs:
+      - { id: p1, left: { en: "Sweating", fr: "Transpirer", zh: "出汗" }, right: { en: "Takes heat away as it dries", fr: "Emporte la chaleur en séchant", zh: "蒸发时带走热量" } }
+      - { id: p2, left: { en: "Narrowing skin vessels", fr: "Resserrer les vaisseaux de la peau", zh: "皮肤血管收缩" }, right: { en: "Keeps heat inside", fr: "Garde la chaleur dedans", zh: "把热量留在体内" } }
+      - { id: p3, left: { en: "Shivering", fr: "Frissonner", zh: "发抖" }, right: { en: "Makes heat", fr: "Produit de la chaleur", zh: "产生热量" } }
+    explain: { en: "Lose heat, keep heat, make heat.", fr: "Perdre, garder, produire de la chaleur.", zh: "散热、保温、产热。" }
+  - id: q3
+    kind: tfwhy
+    statement: { en: "When you are cold, the skin's vessels widen to warm the skin.", fr: "Quand on a froid, les vaisseaux de la peau s'élargissent pour la réchauffer.", zh: "冷的时候，皮肤血管会扩张来温暖皮肤。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "They narrow, keeping warm blood in the core.", fr: "Ils se resserrent, pour garder le sang chaud au centre du corps.", zh: "它们会收缩，把温暖的血液留在身体核心。" } }
+      - { id: r2, text: { en: "The skin's vessels never change.", fr: "Les vaisseaux de la peau ne changent jamais.", zh: "皮肤血管从不变化。" } }
+    answerReason: r1
+    explain: { en: "That's why cold fingers turn pale.", fr: "C'est pour cela que les doigts froids pâlissent.", zh: "这就是手指冷了会发白的原因。" }
+  - id: q4
+    kind: gap
+    prompt: { en: "When the skin's vessels narrow and it is still too cold, the muscles make heat by ___.", fr: "Quand les vaisseaux sont resserrés et qu'il fait encore trop froid, les muscles produisent de la chaleur en ___.", zh: "血管收缩后还是太冷，肌肉就会通过___来产热。" }
+    options:
+      - { id: a, text: { en: "shivering", fr: "frissonnant", zh: "发抖" } }
+      - { id: b, text: { en: "sweating", fr: "transpirant", zh: "出汗" } }
+      - { id: c, text: { en: "relaxing", fr: "se relâchant", zh: "放松" } }
+    answer: a
+    explain: { en: "Small, fast contractions that do no work except make heat.", fr: "De petites contractions rapides qui ne servent qu'à produire de la chaleur.", zh: "快速的小收缩，除了产热不做别的功。" }
+  - id: q5
+    kind: tfwhy
+    statement: { en: "Behaviour plays little part in keeping our temperature.", fr: "Le comportement compte peu pour garder notre température.", zh: "行为对保持体温作用不大。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "Finding shade, changing clothes and drinking are among the strongest corrections, and the hypothalamus drives them.", fr: "Chercher l'ombre, changer de vêtements et boire sont parmi les corrections les plus fortes, et c'est l'hypothalamus qui les déclenche.", zh: "找阴凉、换衣服和喝水是最有力的纠正方式之一，而且是下丘脑在驱动它们。" } }
+      - { id: r2, text: { en: "Only sweat can change body temperature.", fr: "Seule la sueur peut changer la température du corps.", zh: "只有汗水才能改变体温。" } }
+    answerReason: r1
+    explain: { en: "Feeling cold is the hypothalamus asking you to act.", fr: "Avoir froid, c'est l'hypothalamus qui vous demande d'agir.", zh: "觉得冷，就是下丘脑在叫你行动。" }

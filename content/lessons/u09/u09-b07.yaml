@@ -1,0 +1,78 @@
+id: u09-b07
+type: bite
+title: { en: "Breathing", fr: "La respiration", zh: "呼吸" }
+sources: ["Breathing"]
+cards:
+  - id: c1
+    illustration: breathing-control
+    body:
+      en: >-
+        You breathe about 12 to 20 times a minute without thinking about it. The rhythm comes from groups of cells in
+        the brainstem, in the [[medulla-oblongata|medulla]] and the [[pons]], together called the
+        [[respiratory-centre|respiratory centre]]. They send bursts down nerves to the diaphragm and the muscles between
+        the ribs.
+      fr: "On respire environ 12 à 20 fois par minute sans y penser. Le rythme vient de groupes de cellules du tronc cérébral, dans le [[medulla-oblongata|bulbe rachidien]] et le [[pons|pont]], qu'on appelle ensemble le [[respiratory-centre|centre respiratoire]]. Ils envoient des salves le long des nerfs vers le diaphragme et les muscles entre les côtes."
+      zh: "你每分钟大约呼吸12到20次，完全不用去想。节律来自脑干里的细胞群，位于[[medulla-oblongata|延髓]]和[[pons|脑桥]]，合称[[respiratory-centre|呼吸中枢]]。它们沿着神经向膈肌和肋间肌发出一阵阵信号。"
+  - id: c2
+    body:
+      en: >-
+        How much you breathe is set mainly by carbon dioxide. [[central-chemoreceptor|Sensors near the brainstem]]
+        notice when carbon dioxide makes the fluid around them more acidic, and breathing speeds up.
+        [[peripheral-chemoreceptor|Sensors in the neck arteries]] watch oxygen, which matters most at high altitude or in
+        lung disease.
+      fr: "Le volume de respiration est réglé surtout par le dioxyde de carbone. Des [[central-chemoreceptor|capteurs près du tronc cérébral]] remarquent quand le dioxyde de carbone rend le liquide qui les entoure plus acide, et la respiration accélère. Des [[peripheral-chemoreceptor|capteurs dans les artères du cou]] surveillent l'oxygène, ce qui compte surtout en altitude ou dans les maladies des poumons."
+      zh: "呼吸量主要由二氧化碳决定。[[central-chemoreceptor|脑干附近的感受器]]会察觉二氧化碳让周围的液体变得更酸，于是呼吸加快。[[peripheral-chemoreceptor|颈部动脉里的感受器]]监测氧气，这在高海拔或肺病时最为重要。"
+    verify: true
+  - id: c3
+    body:
+      en: >-
+        You can take over for a while: hold your breath, speak, sing. But carbon dioxide builds up, and the urge to
+        breathe always wins. Breathing fast does the opposite: it blows off carbon dioxide, which can bring dizziness
+        and tingling fingers.
+      fr: "On peut prendre la main un moment : retenir son souffle, parler, chanter. Mais le dioxyde de carbone s'accumule, et l'envie de respirer finit toujours par gagner. Respirer vite fait l'inverse : cela chasse le dioxyde de carbone, ce qui peut donner des vertiges et des fourmillements dans les doigts."
+      zh: "你可以暂时接管：屏住呼吸、说话、唱歌。但二氧化碳会积累，想呼吸的冲动最终总会获胜。呼吸太快则相反：会把二氧化碳呼出太多，可能引起头晕和手指发麻。"
+questions:
+  - id: q1
+    kind: mc
+    prompt: { en: "Where does the rhythm of breathing come from?", fr: "D'où vient le rythme de la respiration ?", zh: "呼吸的节律来自哪里？" }
+    options:
+      - { id: a, text: { en: "The brainstem: the medulla and the pons", fr: "Le tronc cérébral : le bulbe et le pont", zh: "脑干：延髓和脑桥" } }
+      - { id: b, text: { en: "The lungs themselves", fr: "Les poumons eux-mêmes", zh: "肺本身" } }
+      - { id: c, text: { en: "The cerebellum", fr: "Le cervelet", zh: "小脑" } }
+    answer: a
+    explain: { en: "The lungs have no rhythm of their own; they follow the diaphragm.", fr: "Les poumons n'ont pas de rythme propre ; ils suivent le diaphragme.", zh: "肺本身没有节律；它们跟着膈肌动。" }
+  - id: q2
+    kind: mc
+    prompt: { en: "What mainly drives breathing in a healthy person at rest?", fr: "Qu'est-ce qui commande surtout la respiration d'une personne en bonne santé au repos ?", zh: "健康人静息时，主要是什么在驱动呼吸？" }
+    options:
+      - { id: a, text: { en: "Carbon dioxide", fr: "Le dioxyde de carbone", zh: "二氧化碳" } }
+      - { id: b, text: { en: "Oxygen", fr: "L'oxygène", zh: "氧气" } }
+      - { id: c, text: { en: "Body temperature", fr: "La température du corps", zh: "体温" } }
+    answer: a
+    explain: { en: "Oxygen takes over mainly at altitude or in lung disease.", fr: "L'oxygène prend le relais surtout en altitude ou dans les maladies des poumons.", zh: "主要在高海拔或肺病时，氧气才起主导作用。" }
+  - id: q3
+    kind: tfwhy
+    statement: { en: "You can hold your breath for as long as you decide.", fr: "On peut retenir son souffle aussi longtemps qu'on le décide.", zh: "你想屏气多久就能屏多久。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "Carbon dioxide builds up until the urge to breathe overrides you.", fr: "Le dioxyde de carbone s'accumule jusqu'à ce que l'envie de respirer l'emporte.", zh: "二氧化碳不断积累，直到想呼吸的冲动压过你的意志。" } }
+      - { id: r2, text: { en: "Breathing is controlled only by the will.", fr: "La respiration n'est commandée que par la volonté.", zh: "呼吸只受意志控制。" } }
+    answerReason: r1
+    explain: { en: "The brainstem has the last word.", fr: "Le tronc cérébral a le dernier mot.", zh: "最后说了算的是脑干。" }
+  - id: q4
+    kind: match
+    prompt: { en: "Match each part to its job.", fr: "Associez chaque partie à son rôle.", zh: "把每个部分和它的作用配对。" }
+    pairs:
+      - { id: p1, left: { en: "Medulla and pons", fr: "Bulbe et pont", zh: "延髓和脑桥" }, right: { en: "Set the rhythm", fr: "Donnent le rythme", zh: "设定节律" } }
+      - { id: p2, left: { en: "Sensors near the brainstem", fr: "Capteurs près du tronc cérébral", zh: "脑干附近的感受器" }, right: { en: "Respond to carbon dioxide", fr: "Réagissent au dioxyde de carbone", zh: "对二氧化碳起反应" } }
+      - { id: p3, left: { en: "Sensors in the neck arteries", fr: "Capteurs dans les artères du cou", zh: "颈部动脉里的感受器" }, right: { en: "Respond to low oxygen", fr: "Réagissent au manque d'oxygène", zh: "对低氧起反应" } }
+    explain: { en: "A rhythm maker and two kinds of sensor.", fr: "Un générateur de rythme et deux sortes de capteurs.", zh: "一个节律发生器，两类感受器。" }
+  - id: q5
+    kind: gap
+    prompt: { en: "Breathing very fast blows off ___, which can make you dizzy.", fr: "Respirer très vite chasse trop de ___, ce qui peut donner des vertiges.", zh: "呼吸太快会呼出过多的___，可能让人头晕。" }
+    options:
+      - { id: a, text: { en: "carbon dioxide", fr: "dioxyde de carbone", zh: "二氧化碳" } }
+      - { id: b, text: { en: "oxygen", fr: "oxygène", zh: "氧气" } }
+      - { id: c, text: { en: "water", fr: "eau", zh: "水分" } }
+    answer: a
+    explain: { en: "Too little carbon dioxide changes the blood's acidity.", fr: "Trop peu de dioxyde de carbone change l'acidité du sang.", zh: "二氧化碳太少会改变血液的酸碱度。" }

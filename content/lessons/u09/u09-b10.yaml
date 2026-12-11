@@ -1,0 +1,78 @@
+id: u09-b10
+type: bite
+title: { en: "How the brain makes sleep", fr: "Comment le cerveau fabrique le sommeil", zh: "大脑怎样产生睡眠" }
+sources: ["Sleep Mechanisms"]
+cards:
+  - id: c1
+    illustration: sleep-clock
+    body:
+      en: >-
+        Two forces decide when you sleep. The first is a body clock, the
+        [[suprachiasmatic-nucleus|suprachiasmatic nucleus]] in the hypothalamus, just above the optic chiasm. It runs a
+        [[circadian-rhythm|rhythm]] of about 24 hours, kept in time by light: special retina cells report daylight to it.
+        In the dark it signals the [[pineal-gland|pineal gland]] to release [[melatonin]].
+      fr: "Deux forces décident du moment où l'on dort. La première est une horloge interne, le [[suprachiasmatic-nucleus|noyau suprachiasmatique]] de l'hypothalamus, juste au-dessus du chiasma optique. Elle suit un [[circadian-rhythm|rythme]] d'environ 24 heures, remis à l'heure par la lumière : des cellules spéciales de la rétine lui signalent le jour. Dans le noir, elle fait libérer de la [[melatonin|mélatonine]] par la [[pineal-gland|glande pinéale]]."
+      zh: "有两种力量决定你什么时候睡。第一种是生物钟，也就是下丘脑里的[[suprachiasmatic-nucleus|视交叉上核]]，就在视交叉的正上方。它按大约24小时的[[circadian-rhythm|节律]]运行，靠光来校准：视网膜上一些特殊的细胞把日光告诉它。在黑暗中，它让[[pineal-gland|松果体]]释放[[melatonin|褪黑素]]。"
+  - id: c2
+    body:
+      en: >-
+        The second is sleep pressure. The longer you are awake, the more [[adenosine]] builds up in the brain, making
+        you sleepy; sleep clears it. [[caffeine|Caffeine]] blocks adenosine's receptors, which is why coffee keeps you
+        awake. Groups of cells in the brainstem and hypothalamus then flip the brain between waking and sleep.
+      fr: "La seconde est la pression de sommeil. Plus on reste éveillé, plus l'[[adenosine|adénosine]] s'accumule dans le cerveau et rend somnolent ; le sommeil l'élimine. La [[caffeine|caféine]] bloque les récepteurs de l'adénosine : c'est pour cela que le café tient éveillé. Des groupes de cellules du tronc cérébral et de l'hypothalamus font ensuite basculer le cerveau entre veille et sommeil."
+      zh: "第二种是睡眠压力。醒着的时间越长，大脑里积累的[[adenosine|腺苷]]越多，人就越困；睡眠会把它清除掉。[[caffeine|咖啡因]]会阻断腺苷的受体，所以咖啡能让人保持清醒。脑干和下丘脑里的细胞群再让大脑在清醒和睡眠之间切换。"
+    verify: true
+  - id: c3
+    body:
+      en: >-
+        [[orexin|Orexin]] cells in the hypothalamus keep waking steady. Losing them causes [[narcolepsy]]: sudden sleep
+        during the day, and sometimes muscles going slack with laughter, as pieces of REM sleep break into waking.
+        [[jet-lag|Jet lag]] is a milder mismatch: the clock is still set to home time.
+      fr: "Les cellules à [[orexin|orexine]] de l'hypothalamus stabilisent l'éveil. Les perdre cause la [[narcolepsy|narcolepsie]] : des endormissements soudains dans la journée, et parfois des muscles qui lâchent sous le rire, quand des morceaux de sommeil paradoxal font irruption dans l'éveil. Le [[jet-lag|décalage horaire]] est un désaccord plus léger : l'horloge est encore réglée sur l'heure de chez soi."
+      zh: "下丘脑里的[[orexin|食欲素]]细胞让清醒状态保持稳定。失去它们会导致[[narcolepsy|发作性睡病]]：白天突然睡着，有时一笑肌肉就发软，因为快速眼动睡眠的片段闯入了清醒状态。[[jet-lag|时差反应]]是一种较轻的错位：生物钟仍然按家乡的时间走。"
+    verify: true
+questions:
+  - id: q1
+    kind: mc
+    prompt: { en: "Where is the body clock?", fr: "Où se trouve l'horloge interne ?", zh: "生物钟在哪里？" }
+    options:
+      - { id: a, text: { en: "In the hypothalamus, just above the optic chiasm", fr: "Dans l'hypothalamus, juste au-dessus du chiasma optique", zh: "在下丘脑里，就在视交叉上方" } }
+      - { id: b, text: { en: "In the pineal gland", fr: "Dans la glande pinéale", zh: "在松果体里" } }
+      - { id: c, text: { en: "In the cerebellum", fr: "Dans le cervelet", zh: "在小脑里" } }
+    answer: a
+    explain: { en: "Close to the optic nerves, which bring it news of light.", fr: "Près des nerfs optiques, qui lui apportent des nouvelles de la lumière.", zh: "靠近视神经，视神经给它带来光的信息。" }
+  - id: q2
+    kind: mc
+    prompt: { en: "How does caffeine keep you awake?", fr: "Comment la caféine tient-elle éveillé ?", zh: "咖啡因怎样让人保持清醒？" }
+    options:
+      - { id: a, text: { en: "It blocks the receptors for adenosine, the sleep-pressure signal", fr: "Elle bloque les récepteurs de l'adénosine, le signal de pression de sommeil", zh: "它阻断腺苷（睡眠压力信号）的受体" } }
+      - { id: b, text: { en: "It raises body temperature", fr: "Elle fait monter la température du corps", zh: "它让体温升高" } }
+      - { id: c, text: { en: "It resets the body clock", fr: "Elle remet l'horloge interne à l'heure", zh: "它重新设定生物钟" } }
+    answer: a
+    explain: { en: "The pressure is still there, just not felt, until the caffeine wears off.", fr: "La pression est toujours là, mais on ne la sent pas, jusqu'à ce que la caféine s'estompe.", zh: "压力其实还在，只是感觉不到，等咖啡因失效后就回来了。" }
+  - id: q3
+    kind: match
+    prompt: { en: "Match each to what it does.", fr: "Associez chaque élément à son rôle.", zh: "把每一项和它的作用配对。" }
+    pairs:
+      - { id: p1, left: { en: "Body clock", fr: "Horloge interne", zh: "生物钟" }, right: { en: "Runs a rhythm of about 24 hours", fr: "Suit un rythme d'environ 24 heures", zh: "按约24小时的节律运行" } }
+      - { id: p2, left: { en: "Melatonin", fr: "Mélatonine", zh: "褪黑素" }, right: { en: "Released in the dark", fr: "Libérée dans le noir", zh: "在黑暗中释放" } }
+      - { id: p3, left: { en: "Adenosine", fr: "Adénosine", zh: "腺苷" }, right: { en: "Builds up while you are awake", fr: "S'accumule pendant l'éveil", zh: "在清醒时积累" } }
+    explain: { en: "A clock and a pressure gauge, working together.", fr: "Une horloge et une jauge de pression, qui travaillent ensemble.", zh: "一个时钟加一个压力表，共同起作用。" }
+  - id: q4
+    kind: tfwhy
+    statement: { en: "Jet lag happens because sleep pressure stops building.", fr: "Le décalage horaire vient de ce que la pression de sommeil cesse de monter.", zh: "时差反应是因为睡眠压力不再积累。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "The body clock is still set to the old time zone until light resets it.", fr: "L'horloge interne reste réglée sur l'ancien fuseau horaire jusqu'à ce que la lumière la remette à l'heure.", zh: "生物钟仍按原来的时区运行，直到光把它重新校准。" } }
+      - { id: r2, text: { en: "Flying damages the pineal gland.", fr: "L'avion abîme la glande pinéale.", zh: "坐飞机会损伤松果体。" } }
+    answerReason: r1
+    explain: { en: "Daylight at the new place slowly moves the clock.", fr: "La lumière du jour sur place déplace peu à peu l'horloge.", zh: "当地的日光会慢慢调整生物钟。" }
+  - id: q5
+    kind: gap
+    prompt: { en: "Losing the hypothalamus's orexin cells causes ___.", fr: "Perdre les cellules à orexine de l'hypothalamus cause la ___.", zh: "失去下丘脑的食欲素细胞会导致___。" }
+    options:
+      - { id: a, text: { en: "narcolepsy", fr: "narcolepsie", zh: "发作性睡病" } }
+      - { id: b, text: { en: "fever", fr: "fièvre", zh: "发烧" } }
+      - { id: c, text: { en: "acromegaly", fr: "acromégalie", zh: "肢端肥大症" } }
+    answer: a
+    explain: { en: "Without them, waking can't hold steady.", fr: "Sans elles, l'éveil ne tient pas.", zh: "没有它们，清醒就维持不住。" }

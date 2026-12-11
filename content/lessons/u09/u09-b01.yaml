@@ -1,0 +1,68 @@
+id: u09-b01
+type: bite
+title: { en: "Inner balance", fr: "L'équilibre intérieur", zh: "内在平衡" }
+sources: ["Intro"]
+cards:
+  - id: c1
+    illustration: homeostasis-loop
+    body:
+      en: >-
+        Your body keeps many things steady: its temperature, its water and salt, its blood sugar and the gases in its
+        blood. This is [[homeostasis]]. Each value has a target, or set point. Sensors report the real value, the brain
+        compares it with the target, and a correction pushes against the difference. Because the correction always
+        opposes the change, this is called [[negative-feedback|negative feedback]].
+      fr: "Le corps garde beaucoup de choses stables : sa température, son eau et son sel, son sucre dans le sang et les gaz de son sang. C'est l'[[homeostasis|homéostasie]]. Chaque valeur a une cible, ou consigne. Des capteurs mesurent la valeur réelle, le cerveau la compare à la consigne, et une correction pousse contre l'écart. Comme la correction s'oppose toujours au changement, on parle de [[negative-feedback|rétroaction négative]]."
+      zh: "身体让很多东西保持稳定：体温、水分和盐分、血糖，以及血液中的气体。这就是[[homeostasis|稳态]]。每个数值都有一个目标，也叫设定点。感受器报告实际数值，大脑把它和目标比较，再用纠正来抵消偏差。因为纠正总是和变化方向相反，所以叫作[[negative-feedback|负反馈]]。"
+  - id: c2
+    body:
+      en: >-
+        The main control centre is the [[hypothalamus]], a small region at the base of the brain. It corrects in three
+        ways: through the two branches of the [[autonomic-nervous-system|autonomic nervous system]] you met in Unit 2,
+        through hormones, and through behaviour, like reaching for a jumper or a glass of water.
+      fr: "Le principal centre de contrôle est l'[[hypothalamus]], une petite région à la base du cerveau. Il corrige de trois façons : par les deux branches du [[autonomic-nervous-system|système nerveux autonome]] vues dans l'unité 2, par les hormones, et par le comportement, comme prendre un pull ou un verre d'eau."
+      zh: "主要的控制中心是[[hypothalamus|下丘脑]]，大脑底部的一个小区域。它用三种方式来纠正：通过第2单元学过的[[autonomic-nervous-system|自主神经系统]]的两个分支，通过激素，以及通过行为，比如去拿一件毛衣或一杯水。"
+questions:
+  - id: q1
+    kind: mc
+    prompt: { en: "What does negative feedback do?", fr: "Que fait la rétroaction négative ?", zh: "负反馈起什么作用？" }
+    options:
+      - { id: a, text: { en: "Pushes a value back towards its target", fr: "Elle ramène une valeur vers sa consigne", zh: "把数值推回目标" } }
+      - { id: b, text: { en: "Makes a change bigger", fr: "Elle amplifie un changement", zh: "让变化变得更大" } }
+      - { id: c, text: { en: "Switches a system off for good", fr: "Elle éteint un système pour de bon", zh: "把系统永久关闭" } }
+    answer: a
+    explain: { en: "The correction always opposes the change.", fr: "La correction s'oppose toujours au changement.", zh: "纠正总是与变化方向相反。" }
+  - id: q2
+    kind: order
+    prompt: { en: "Put the loop in order.", fr: "Remettez la boucle dans l'ordre.", zh: "把这个回路按顺序排列。" }
+    steps:
+      - { id: s1, text: { en: "The value drifts away from its target", fr: "La valeur s'éloigne de sa consigne", zh: "数值偏离了目标" } }
+      - { id: s2, text: { en: "Sensors report it", fr: "Des capteurs la mesurent", zh: "感受器报告它" } }
+      - { id: s3, text: { en: "The brain compares it with the target", fr: "Le cerveau la compare à la consigne", zh: "大脑把它和目标比较" } }
+      - { id: s4, text: { en: "A correction pushes it back", fr: "Une correction la ramène", zh: "纠正把它推回去" } }
+    explain: { en: "Sense, compare, correct, and round again.", fr: "Mesurer, comparer, corriger, et recommencer.", zh: "感知、比较、纠正，然后再来一轮。" }
+  - id: q3
+    kind: match
+    prompt: { en: "Match each route to an example.", fr: "Associez chaque voie à un exemple.", zh: "把每种途径和例子配对。" }
+    pairs:
+      - { id: p1, left: { en: "Autonomic nervous system", fr: "Système nerveux autonome", zh: "自主神经系统" }, right: { en: "Widening or narrowing skin vessels", fr: "Élargir ou resserrer les vaisseaux de la peau", zh: "扩张或收缩皮肤血管" } }
+      - { id: p2, left: { en: "Hormones", fr: "Hormones", zh: "激素" }, right: { en: "Signals carried in the blood", fr: "Des signaux portés par le sang", zh: "由血液携带的信号" } }
+      - { id: p3, left: { en: "Behaviour", fr: "Comportement", zh: "行为" }, right: { en: "Putting on a jumper", fr: "Mettre un pull", zh: "穿上毛衣" } }
+    explain: { en: "Three routes, one goal: back to the target.", fr: "Trois voies, un seul but : revenir à la consigne.", zh: "三条途径，一个目标：回到设定点。" }
+  - id: q4
+    kind: tfwhy
+    statement: { en: "Negative feedback means something has gone wrong.", fr: "Une rétroaction négative signifie que quelque chose ne va pas.", zh: "负反馈意味着出了问题。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "It is the normal way a value is held steady: the correction opposes the change.", fr: "C'est la façon normale de garder une valeur stable : la correction s'oppose au changement.", zh: "这是保持数值稳定的正常方式：纠正与变化方向相反。" } }
+      - { id: r2, text: { en: "Negative feedback only happens in illness.", fr: "La rétroaction négative n'existe que dans la maladie.", zh: "负反馈只在生病时出现。" } }
+    answerReason: r1
+    explain: { en: "\"Negative\" describes the direction of the correction, not a problem.", fr: "« Négative » décrit le sens de la correction, pas un problème.", zh: "“负”说的是纠正的方向，而不是有问题。" }
+  - id: q5
+    kind: gap
+    prompt: { en: "The value a homeostatic loop aims for is called its ___.", fr: "La valeur visée par une boucle d'homéostasie s'appelle sa ___.", zh: "稳态回路所追求的数值叫作它的___。" }
+    options:
+      - { id: a, text: { en: "set point", fr: "consigne", zh: "设定点" } }
+      - { id: b, text: { en: "threshold", fr: "seuil", zh: "阈值" } }
+      - { id: c, text: { en: "reflex", fr: "réflexe", zh: "反射" } }
+    answer: a
+    explain: { en: "The target the corrections steer towards.", fr: "La cible vers laquelle les corrections ramènent.", zh: "也就是各种纠正所指向的目标。" }

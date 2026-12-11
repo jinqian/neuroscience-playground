@@ -1,0 +1,66 @@
+id: u09-b02
+type: bite
+title: { en: "The hypothalamus", fr: "L'hypothalamus", zh: "下丘脑" }
+sources: ["Hypothalamic Anatomy"]
+cards:
+  - id: c1
+    illustration: hypothalamus-pituitary
+    body:
+      en: >-
+        The [[hypothalamus]] is about the size of an almond. It sits below the thalamus, on both sides of the third
+        ventricle. Just in front and below lie the [[optic-chiasm|optic chiasm]] and the stalk of the
+        [[pituitary-gland|pituitary gland]]. Inside, it is made of small groups of cells, called nuclei, each with its
+        own jobs.
+      fr: "L'[[hypothalamus]] a à peu près la taille d'une amande. Il se trouve sous le thalamus, de part et d'autre du troisième ventricule. Juste devant et en dessous se trouvent le [[optic-chiasm|chiasma optique]] et la tige de l'[[pituitary-gland|hypophyse]]. Il est fait de petits groupes de cellules, appelés noyaux, chacun avec ses propres tâches."
+      zh: "[[hypothalamus|下丘脑]]大约有一颗杏仁那么大。它位于丘脑下方、第三脑室的两侧。紧挨着它的前下方是[[optic-chiasm|视交叉]]和[[pituitary-gland|垂体]]的柄。它内部由一个个小细胞群组成，叫作核团，各有各的任务。"
+    verify: true
+  - id: c2
+    body:
+      en: >-
+        It has three kinds of output. It drives the [[autonomic-nervous-system|autonomic nervous system]], speeding the
+        heart or opening the skin's vessels. It controls hormones through the pituitary. And it creates drives, such as
+        hunger, thirst and the urge to warm up or cool down, that make us act.
+      fr: "Il a trois sortes de sorties. Il commande le [[autonomic-nervous-system|système nerveux autonome]], qui accélère le cœur ou ouvre les vaisseaux de la peau. Il contrôle les hormones par l'hypophyse. Et il crée des besoins, comme la faim, la soif ou l'envie de se réchauffer ou de se rafraîchir, qui nous font agir."
+      zh: "它有三种输出。它驱动[[autonomic-nervous-system|自主神经系统]]，让心跳加快或让皮肤血管张开。它通过垂体控制激素。它还产生各种驱力，比如饥饿、口渴、想暖和一点或凉快一点，促使我们行动。"
+questions:
+  - id: q1
+    kind: tap2d
+    prompt: { en: "Tap the hypothalamus.", fr: "Touchez l'hypothalamus.", zh: "点击下丘脑。" }
+    figure: hypothalamus-pituitary
+    answer: hypothalamus
+    explain: { en: "Below the thalamus, just above the stalk of the pituitary.", fr: "Sous le thalamus, juste au-dessus de la tige de l'hypophyse.", zh: "在丘脑下方，就在垂体柄的上方。" }
+  - id: q2
+    kind: mc
+    prompt: { en: "Where is the hypothalamus?", fr: "Où se trouve l'hypothalamus ?", zh: "下丘脑在哪里？" }
+    options:
+      - { id: a, text: { en: "Below the thalamus, at the base of the brain", fr: "Sous le thalamus, à la base du cerveau", zh: "在丘脑下方，大脑底部" } }
+      - { id: b, text: { en: "At the back of the cerebellum", fr: "À l'arrière du cervelet", zh: "在小脑后部" } }
+      - { id: c, text: { en: "On the surface of the frontal lobe", fr: "À la surface du lobe frontal", zh: "在额叶表面" } }
+    answer: a
+    explain: { en: "Its name says it: below the thalamus.", fr: "Son nom le dit : sous le thalamus.", zh: "名字就说明了：在丘脑下面。" }
+  - id: q3
+    kind: match
+    prompt: { en: "Match each output to an example.", fr: "Associez chaque sortie à un exemple.", zh: "把每种输出和例子配对。" }
+    pairs:
+      - { id: p1, left: { en: "Autonomic nervous system", fr: "Système nerveux autonome", zh: "自主神经系统" }, right: { en: "A faster heartbeat", fr: "Un cœur qui bat plus vite", zh: "心跳加快" } }
+      - { id: p2, left: { en: "Hormones", fr: "Hormones", zh: "激素" }, right: { en: "Orders sent through the pituitary", fr: "Des ordres passés par l'hypophyse", zh: "通过垂体发出的指令" } }
+      - { id: p3, left: { en: "Drives", fr: "Besoins", zh: "驱力" }, right: { en: "Feeling thirsty", fr: "Avoir soif", zh: "觉得口渴" } }
+    explain: { en: "Nerves, hormones and behaviour.", fr: "Nerfs, hormones et comportement.", zh: "神经、激素和行为。" }
+  - id: q4
+    kind: tfwhy
+    statement: { en: "The hypothalamus only controls hormones.", fr: "L'hypothalamus ne contrôle que les hormones.", zh: "下丘脑只控制激素。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "It also drives the autonomic nervous system and behaviours like eating and drinking.", fr: "Il commande aussi le système nerveux autonome et des comportements comme manger et boire.", zh: "它还驱动自主神经系统，以及吃喝等行为。" } }
+      - { id: r2, text: { en: "It only controls movement.", fr: "Il ne contrôle que le mouvement.", zh: "它只控制运动。" } }
+    answerReason: r1
+    explain: { en: "Three outputs, one small region.", fr: "Trois sorties, une petite région.", zh: "一个小区域，三种输出。" }
+  - id: q5
+    kind: gap
+    prompt: { en: "Inside, the hypothalamus is made of small groups of cells called ___.", fr: "L'hypothalamus est fait de petits groupes de cellules appelés ___.", zh: "下丘脑内部由叫作___的小细胞群组成。" }
+    options:
+      - { id: a, text: { en: "nuclei", fr: "noyaux", zh: "核团" } }
+      - { id: b, text: { en: "lobes", fr: "lobes", zh: "脑叶" } }
+      - { id: c, text: { en: "vertebrae", fr: "vertèbres", zh: "椎骨" } }
+    answer: a
+    explain: { en: "Each nucleus has its own jobs.", fr: "Chaque noyau a ses propres tâches.", zh: "每个核团各有各的任务。" }

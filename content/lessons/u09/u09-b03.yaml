@@ -1,0 +1,74 @@
+id: u09-b03
+type: bite
+title: { en: "The pituitary gland", fr: "L'hypophyse", zh: "垂体" }
+sources: ["Pituitary Gland & Gigantism"]
+cards:
+  - id: c1
+    illustration: hypothalamus-pituitary
+    body:
+      en: >-
+        The [[pituitary-gland|pituitary gland]] hangs from the hypothalamus on a short stalk. Its back part is really
+        brain: hypothalamic cells send their axons down the stalk and release two hormones straight into the blood.
+        [[oxytocin|Oxytocin]] helps with birth, milk let-down and bonding. [[vasopressin|Vasopressin]] makes the kidneys
+        hold on to water.
+      fr: "L'[[pituitary-gland|hypophyse]] pend sous l'hypothalamus au bout d'une courte tige. Sa partie arrière est en fait du cerveau : des cellules de l'hypothalamus envoient leurs axones le long de la tige et libèrent deux hormones directement dans le sang. L'[[oxytocin|ocytocine]] aide à l'accouchement, à l'éjection du lait et à l'attachement. La [[vasopressin|vasopressine]] fait garder l'eau aux reins."
+      zh: "[[pituitary-gland|垂体]]通过一根短柄悬挂在下丘脑下方。它的后部其实就是脑组织：下丘脑的细胞把轴突沿着柄伸下来，直接把两种激素释放进血液。[[oxytocin|催产素]]帮助分娩、排乳和亲子依恋。[[vasopressin|血管加压素]]让肾脏留住水分。"
+  - id: c2
+    body:
+      en: >-
+        The front part is a true gland that makes its own hormones: [[growth-hormone|growth hormone]],
+        [[prolactin]], and hormones that drive the thyroid, the adrenal glands and the sex glands. It waits for orders:
+        the hypothalamus releases signalling hormones into a tiny set of blood vessels, the
+        [[hypophyseal-portal-system|portal system]], that runs straight to it.
+      fr: "La partie avant est une vraie glande qui fabrique ses propres hormones : l'[[growth-hormone|hormone de croissance]], la [[prolactin|prolactine]], et des hormones qui commandent la thyroïde, les glandes surrénales et les glandes sexuelles. Elle attend des ordres : l'hypothalamus libère des hormones de signal dans un minuscule réseau de vaisseaux, le [[hypophyseal-portal-system|système porte]], qui va droit jusqu'à elle."
+      zh: "前部是真正的腺体，自己制造激素：[[growth-hormone|生长激素]]、[[prolactin|催乳素]]，以及驱动甲状腺、肾上腺和性腺的激素。它要等待指令：下丘脑把信号激素释放进一组很小的血管，也就是[[hypophyseal-portal-system|门脉系统]]，这些血管直通前叶。"
+  - id: c3
+    body:
+      en: >-
+        Too much growth hormone, usually from a benign growth in the gland (a [[pituitary-adenoma|pituitary adenoma]]),
+        makes the body overgrow. In a child, whose long bones can still lengthen, it causes [[gigantism]]. In an adult it
+        causes [[acromegaly]]: the hands, feet, jaw and face slowly grow.
+      fr: "Trop d'hormone de croissance, le plus souvent à cause d'une masse bénigne dans la glande (un [[pituitary-adenoma|adénome hypophysaire]]), fait trop grandir le corps. Chez un enfant, dont les os longs peuvent encore s'allonger, cela donne le [[gigantism|gigantisme]]. Chez un adulte, cela donne l'[[acromegaly|acromégalie]] : les mains, les pieds, la mâchoire et le visage grossissent lentement."
+      zh: "生长激素太多，通常是因为腺体里长了良性肿块（[[pituitary-adenoma|垂体腺瘤]]），会让身体过度生长。儿童的长骨还能变长，于是出现[[gigantism|巨人症]]。成人则出现[[acromegaly|肢端肥大症]]：手、脚、下巴和面部慢慢变大。"
+    verify: true
+questions:
+  - id: q1
+    kind: tap3d
+    prompt: { en: "Find the pituitary gland.", fr: "Trouvez l'hypophyse.", zh: "找到垂体。" }
+    structure: pituitary
+    explain: { en: "It hangs below the hypothalamus, just under the optic chiasm.", fr: "Elle pend sous l'hypothalamus, juste sous le chiasma optique.", zh: "它悬挂在下丘脑下方，就在视交叉的下面。" }
+  - id: q2
+    kind: match
+    prompt: { en: "Match each hormone to its job.", fr: "Associez chaque hormone à son rôle.", zh: "把每种激素和它的作用配对。" }
+    pairs:
+      - { id: p1, left: { en: "Oxytocin", fr: "Ocytocine", zh: "催产素" }, right: { en: "Birth, milk and bonding", fr: "Accouchement, lait et attachement", zh: "分娩、乳汁和依恋" } }
+      - { id: p2, left: { en: "Vasopressin", fr: "Vasopressine", zh: "血管加压素" }, right: { en: "Holding water in the kidneys", fr: "Garder l'eau dans les reins", zh: "让肾脏留住水分" } }
+      - { id: p3, left: { en: "Growth hormone", fr: "Hormone de croissance", zh: "生长激素" }, right: { en: "Growth of bones and tissues", fr: "Croissance des os et des tissus", zh: "骨骼和组织的生长" } }
+    explain: { en: "The first two come from the back part, growth hormone from the front.", fr: "Les deux premières viennent de la partie arrière, l'hormone de croissance de l'avant.", zh: "前两种来自后叶，生长激素来自前叶。" }
+  - id: q3
+    kind: mc
+    prompt: { en: "How does the hypothalamus give orders to the front part of the pituitary?", fr: "Comment l'hypothalamus donne-t-il ses ordres à la partie avant de l'hypophyse ?", zh: "下丘脑怎样向垂体前叶下达指令？" }
+    options:
+      - { id: a, text: { en: "With hormones sent through tiny portal blood vessels", fr: "Par des hormones envoyées dans de minuscules vaisseaux portes", zh: "通过微小门脉血管送去的激素" } }
+      - { id: b, text: { en: "With axons that end in the front part", fr: "Par des axones qui se terminent dans la partie avant", zh: "通过终止于前叶的轴突" } }
+      - { id: c, text: { en: "Through the spinal cord", fr: "Par la moelle épinière", zh: "通过脊髓" } }
+    answer: a
+    explain: { en: "Axons reach only the back part; the front gets its orders by blood.", fr: "Les axones n'atteignent que la partie arrière ; l'avant reçoit ses ordres par le sang.", zh: "轴突只到达后叶；前叶是通过血液接收指令的。" }
+  - id: q4
+    kind: tfwhy
+    statement: { en: "Too much growth hormone makes an adult grow taller.", fr: "Trop d'hormone de croissance fait grandir un adulte en taille.", zh: "生长激素过多会让成人长高。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "Adult long bones have stopped lengthening, so the hands, feet and face grow instead.", fr: "Les os longs de l'adulte ne s'allongent plus : ce sont les mains, les pieds et le visage qui grossissent.", zh: "成人的长骨已经不再变长，所以变大的是手、脚和面部。" } }
+      - { id: r2, text: { en: "Growth hormone has no effect on adults.", fr: "L'hormone de croissance n'a aucun effet chez l'adulte.", zh: "生长激素对成人没有作用。" } }
+    answerReason: r1
+    explain: { en: "That is acromegaly.", fr: "C'est l'acromégalie.", zh: "这就是肢端肥大症。" }
+  - id: q5
+    kind: gap
+    prompt: { en: "Too much growth hormone in a child causes ___.", fr: "Trop d'hormone de croissance chez un enfant cause le ___.", zh: "儿童生长激素过多会导致___。" }
+    options:
+      - { id: a, text: { en: "gigantism", fr: "gigantisme", zh: "巨人症" } }
+      - { id: b, text: { en: "narcolepsy", fr: "narcolepsie", zh: "发作性睡病" } }
+      - { id: c, text: { en: "fever", fr: "fièvre", zh: "发烧" } }
+    answer: a
+    explain: { en: "The long bones can still lengthen, so the child grows very tall.", fr: "Les os longs peuvent encore s'allonger : l'enfant devient très grand.", zh: "长骨还能变长，所以孩子会长得很高。" }

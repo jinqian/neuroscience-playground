@@ -1,0 +1,78 @@
+id: u09-b08
+type: bite
+title: { en: "The bladder", fr: "La vessie", zh: "膀胱" }
+sources: ["Urination", "Problems with the Urination System"]
+cards:
+  - id: c1
+    illustration: bladder-control
+    body:
+      en: >-
+        The [[urinary-bladder|bladder]] is a bag of muscle. As it fills, its wall relaxes, so the pressure stays low,
+        while stretch sensors report how full it is. Emptying, [[urination]], needs two things at once: the bladder
+        muscle squeezes and the sphincter around the outlet relaxes. A centre in the pons, the
+        [[pontine-micturition-centre|pontine micturition centre]], times them together.
+      fr: "La [[urinary-bladder|vessie]] est un sac de muscle. En se remplissant, sa paroi se détend, si bien que la pression reste basse, tandis que des capteurs d'étirement indiquent à quel point elle est pleine. La vidange, la [[urination|miction]], demande deux choses à la fois : le muscle de la vessie se contracte et le sphincter autour de la sortie se relâche. Un centre du pont, le [[pontine-micturition-centre|centre pontique de la miction]], les coordonne."
+      zh: "[[urinary-bladder|膀胱]]是一个肌肉袋。充盈时，它的壁会放松，所以压力保持很低，同时牵张感受器报告它有多满。排空，也就是[[urination|排尿]]，需要两件事同时发生：膀胱肌收缩，出口周围的括约肌放松。脑桥里的一个中枢，[[pontine-micturition-centre|脑桥排尿中枢]]，负责让两者协调一致。"
+  - id: c2
+    body:
+      en: >-
+        The cortex decides when. In a baby, emptying is a reflex; control comes with age as the links from the cortex
+        mature. A spinal cord injury above the lower back cuts the bladder off from the pons: it may squeeze on reflex
+        while the sphincter stays tight, or not empty properly at all, depending on the level.
+      fr: "C'est le cortex qui décide quand. Chez le bébé, la vidange est un réflexe ; le contrôle vient avec l'âge, à mesure que les liens venus du cortex mûrissent. Une lésion de la moelle épinière au-dessus du bas du dos coupe la vessie du pont : elle peut se contracter par réflexe alors que le sphincter reste serré, ou ne plus se vider correctement, selon le niveau."
+      zh: "什么时候排尿，由皮层决定。婴儿排尿是一种反射；随着年龄增长，来自皮层的联系逐渐成熟，才有了控制。下背部以上的脊髓损伤会切断膀胱和脑桥的联系：根据损伤平面的不同，膀胱可能会反射性收缩而括约肌却依然紧闭，或者根本无法正常排空。"
+    verify: true
+  - id: c3
+    body:
+      en: >-
+        Other problems are common. An [[overactive-bladder|overactive bladder]] squeezes too early, giving a sudden
+        urge. Weak pelvic muscles can let urine leak with a cough or a laugh: [[urinary-incontinence|incontinence]]. In
+        older men, an [[benign-prostatic-hyperplasia|enlarged prostate]] can squeeze the outlet and slow the flow.
+      fr: "D'autres problèmes sont fréquents. Une [[overactive-bladder|vessie hyperactive]] se contracte trop tôt, avec une envie soudaine. Des muscles du bassin affaiblis peuvent laisser fuir l'urine quand on tousse ou qu'on rit : c'est l'[[urinary-incontinence|incontinence]]. Chez les hommes âgés, une [[benign-prostatic-hyperplasia|prostate grossie]] peut serrer la sortie et ralentir le jet."
+      zh: "其他问题也很常见。[[overactive-bladder|膀胱过度活动]]时膀胱收缩得太早，带来突然的尿意。盆底肌肉无力，可能在咳嗽或大笑时漏尿：这就是[[urinary-incontinence|尿失禁]]。在年长男性中，[[benign-prostatic-hyperplasia|增大的前列腺]]可能压迫出口，让尿流变慢。"
+    verify: true
+questions:
+  - id: q1
+    kind: order
+    prompt: { en: "Put emptying the bladder in order.", fr: "Remettez la vidange de la vessie dans l'ordre.", zh: "把排尿过程按顺序排列。" }
+    steps:
+      - { id: s1, text: { en: "The bladder fills and stretches", fr: "La vessie se remplit et s'étire", zh: "膀胱充盈并被拉伸" } }
+      - { id: s2, text: { en: "Stretch signals reach the brain", fr: "Les signaux d'étirement atteignent le cerveau", zh: "牵张信号到达大脑" } }
+      - { id: s3, text: { en: "The cortex decides it is a good time", fr: "Le cortex décide que c'est le bon moment", zh: "皮层判断现在是合适的时机" } }
+      - { id: s4, text: { en: "The pons centre makes the bladder squeeze and the sphincter relax", fr: "Le centre du pont fait contracter la vessie et relâcher le sphincter", zh: "脑桥中枢让膀胱收缩、括约肌放松" } }
+    explain: { en: "Fill, report, decide, empty.", fr: "Se remplir, prévenir, décider, vider.", zh: "充盈、报告、决定、排空。" }
+  - id: q2
+    kind: mc
+    prompt: { en: "What does the pontine micturition centre do?", fr: "Que fait le centre pontique de la miction ?", zh: "脑桥排尿中枢做什么？" }
+    options:
+      - { id: a, text: { en: "Times the bladder squeezing with the sphincter relaxing", fr: "Il fait coïncider la contraction de la vessie et le relâchement du sphincter", zh: "让膀胱收缩和括约肌放松同时发生" } }
+      - { id: b, text: { en: "Makes urine", fr: "Il fabrique l'urine", zh: "制造尿液" } }
+      - { id: c, text: { en: "Holds the temperature target", fr: "Il tient la consigne de température", zh: "掌管目标温度" } }
+    answer: a
+    explain: { en: "Squeezing against a closed outlet would not work.", fr: "Se contracter contre une sortie fermée ne marcherait pas.", zh: "对着关闭的出口收缩是排不出来的。" }
+  - id: q3
+    kind: tfwhy
+    statement: { en: "Babies can choose when to empty their bladder from birth.", fr: "Les bébés peuvent choisir quand vider leur vessie dès la naissance.", zh: "婴儿一出生就能选择什么时候排尿。" }
+    isTrue: false
+    reasons:
+      - { id: r1, text: { en: "At first emptying is a reflex; control from the cortex comes with age.", fr: "Au début, la vidange est un réflexe ; le contrôle par le cortex vient avec l'âge.", zh: "起初排尿是反射；来自皮层的控制要随年龄增长才出现。" } }
+      - { id: r2, text: { en: "Babies have no bladder muscle.", fr: "Les bébés n'ont pas de muscle de la vessie.", zh: "婴儿没有膀胱肌。" } }
+    answerReason: r1
+    explain: { en: "The links from the cortex take years to mature.", fr: "Les liens venus du cortex mettent des années à mûrir.", zh: "来自皮层的联系需要数年才能成熟。" }
+  - id: q4
+    kind: match
+    prompt: { en: "Match each problem to what happens.", fr: "Associez chaque problème à ce qui se passe.", zh: "把每个问题和表现配对。" }
+    pairs:
+      - { id: p1, left: { en: "Overactive bladder", fr: "Vessie hyperactive", zh: "膀胱过度活动" }, right: { en: "Squeezes too early: a sudden urge", fr: "Se contracte trop tôt : une envie soudaine", zh: "收缩太早：突然的尿意" } }
+      - { id: p2, left: { en: "Incontinence", fr: "Incontinence", zh: "尿失禁" }, right: { en: "Leaks with a cough or a laugh", fr: "Des fuites quand on tousse ou qu'on rit", zh: "咳嗽或大笑时漏尿" } }
+      - { id: p3, left: { en: "Enlarged prostate", fr: "Prostate grossie", zh: "前列腺增大" }, right: { en: "Squeezes the outlet and slows the flow", fr: "Serre la sortie et ralentit le jet", zh: "压迫出口，尿流变慢" } }
+    explain: { en: "Too early, too weak, too narrow.", fr: "Trop tôt, trop faible, trop étroit.", zh: "太早、太弱、太窄。" }
+  - id: q5
+    kind: mc
+    prompt: { en: "After a spinal cord injury in the neck, why may the bladder not empty properly?", fr: "Après une lésion de la moelle au niveau du cou, pourquoi la vessie peut-elle mal se vider ?", zh: "颈部脊髓损伤后，为什么膀胱可能无法正常排空？" }
+    options:
+      - { id: a, text: { en: "The link to the pons is cut, so squeezing and relaxing are no longer timed together", fr: "Le lien avec le pont est coupé : contraction et relâchement ne sont plus coordonnés", zh: "与脑桥的联系被切断，收缩和放松不再协调" } }
+      - { id: b, text: { en: "The kidneys stop making urine", fr: "Les reins ne fabriquent plus d'urine", zh: "肾脏不再产生尿液" } }
+      - { id: c, text: { en: "The bladder muscle disappears", fr: "Le muscle de la vessie disparaît", zh: "膀胱肌消失了" } }
+    answer: a
+    explain: { en: "The spinal cord's own reflex is still there, but without the pons it fights the sphincter.", fr: "Le réflexe propre de la moelle est toujours là, mais sans le pont il lutte contre le sphincter.", zh: "脊髓本身的反射还在，但没有脑桥的协调，它就会和括约肌对着干。" }
