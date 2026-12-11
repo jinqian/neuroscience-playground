@@ -1,0 +1,82 @@
+id: u09-case-growing
+type: case
+title: { en: "Growing again", fr: "Il grandit encore", zh: "又长大了" }
+sources: ["Pituitary Gland & Gigantism", "Hypothalamic Anatomy"]
+story:
+  en: >-
+    Marc, 46, says his wedding ring no longer fits and his shoes have gone up a size in the past few years. His dentist
+    mentioned that gaps have opened between his teeth. He sweats a lot, snores, and has had headaches. Looking at an old
+    photo, his family can see that his face has changed: his jaw and nose look bigger.
+  fr: "Marc, 46 ans, raconte que son alliance ne lui va plus et qu'il a pris une pointure ces dernières années. Son dentiste a remarqué que des espaces s'ouvrent entre ses dents. Il transpire beaucoup, ronfle, et a des maux de tête. En regardant une vieille photo, sa famille voit que son visage a changé : sa mâchoire et son nez semblent plus grands."
+  zh: "46岁的马克说，这几年他的婚戒戴不上了，鞋子也大了一码。牙医提到他的牙齿之间出现了缝隙。他出汗很多、打鼾，还常常头痛。看着一张旧照片，家人发现他的脸变了：下巴和鼻子看起来更大了。"
+clues:
+  - id: k1
+    text: { en: "His hands, feet and jaw have grown over several years.", fr: "Ses mains, ses pieds et sa mâchoire ont grossi en quelques années.", zh: "这几年他的手、脚和下巴都变大了。" }
+    unlock:
+      id: q1
+      kind: mc
+      prompt: { en: "Which hormone makes bones and tissues grow?", fr: "Quelle hormone fait grandir les os et les tissus ?", zh: "哪种激素让骨骼和组织生长？" }
+      options:
+        - { id: a, text: { en: "Growth hormone", fr: "L'hormone de croissance", zh: "生长激素" } }
+        - { id: b, text: { en: "Melatonin", fr: "La mélatonine", zh: "褪黑素" } }
+        - { id: c, text: { en: "Oxytocin", fr: "L'ocytocine", zh: "催产素" } }
+      answer: a
+      explain: { en: "Too much of it makes the body overgrow.", fr: "Quand il y en a trop, le corps grandit trop.", zh: "它太多时，身体就会过度生长。" }
+  - id: k2
+    text: { en: "He stopped getting taller in his late teens.", fr: "Il a cessé de grandir en taille à la fin de son adolescence.", zh: "他在青春期末就不再长个子了。" }
+    unlock:
+      id: q2
+      kind: tfwhy
+      statement: { en: "With too much growth hormone, Marc will grow much taller.", fr: "Avec trop d'hormone de croissance, Marc va beaucoup grandir en taille.", zh: "生长激素过多，马克会长高很多。" }
+      isTrue: false
+      reasons:
+        - { id: r1, text: { en: "His long bones can no longer lengthen, so his hands, feet, face and soft tissues grow instead.", fr: "Ses os longs ne peuvent plus s'allonger : ce sont ses mains, ses pieds, son visage et ses tissus mous qui grossissent.", zh: "他的长骨已经不能再变长，所以变大的是手、脚、面部和软组织。" } }
+        - { id: r2, text: { en: "Growth hormone only works in babies.", fr: "L'hormone de croissance n'agit que chez les bébés.", zh: "生长激素只对婴儿起作用。" } }
+      answerReason: r1
+      explain: { en: "In an adult this is acromegaly; in a child it would be gigantism.", fr: "Chez l'adulte, c'est l'acromégalie ; chez l'enfant, ce serait le gigantisme.", zh: "成人是肢端肥大症；如果是儿童，就是巨人症。" }
+  - id: k3
+    text: { en: "His blood shows high growth hormone that does not fall after a sugary drink, as it normally would.", fr: "Sa prise de sang montre une hormone de croissance élevée, qui ne baisse pas après une boisson sucrée comme elle le devrait.", zh: "血液检查显示他的生长激素很高，而且喝了含糖饮料后也没有像正常那样下降。" }
+    verify: true
+    unlock:
+      id: q3
+      kind: mc
+      prompt: { en: "Where is growth hormone made, and what normally controls it?", fr: "Où l'hormone de croissance est-elle fabriquée, et qu'est-ce qui la contrôle normalement ?", zh: "生长激素在哪里产生？正常情况下由什么控制？" }
+      options:
+        - { id: a, text: { en: "The front of the pituitary, signalled by the hypothalamus", fr: "L'avant de l'hypophyse, sur signal de l'hypothalamus", zh: "垂体前叶，由下丘脑发信号" } }
+        - { id: b, text: { en: "The back of the pituitary, by axons from the hypothalamus", fr: "L'arrière de l'hypophyse, par des axones de l'hypothalamus", zh: "垂体后叶，通过来自下丘脑的轴突" } }
+        - { id: c, text: { en: "The thyroid, signalled by the kidneys", fr: "La thyroïde, sur signal des reins", zh: "甲状腺，由肾脏发信号" } }
+      answer: a
+      explain: { en: "This growth hormone isn't following its orders any more.", fr: "Cette hormone de croissance n'obéit plus aux ordres.", zh: "这些生长激素已经不听指挥了。" }
+  - id: k4
+    text: { en: "An eye test shows the outer edges of his vision starting to narrow, on both sides.", fr: "Un examen des yeux montre que les bords extérieurs de sa vision commencent à se rétrécir, des deux côtés.", zh: "视力检查显示，他两侧视野的外缘开始变窄。" }
+    unlock:
+      id: q4
+      kind: mc
+      prompt: { en: "Remember Nadia in Unit 4. A growth pushing up from below the optic chiasm presses first on which fibres?", fr: "Rappelez-vous Nadia, dans l'unité 4. Une masse qui pousse sous le chiasma optique appuie d'abord sur quelles fibres ?", zh: "回想第4单元的纳迪娅。从视交叉下方向上顶的肿块，首先压迫哪些纤维？" }
+      options:
+        - { id: a, text: { en: "The crossing fibres in the middle, which carry each eye's outer half of view", fr: "Les fibres qui se croisent au milieu, qui portent la moitié externe de la vue de chaque œil", zh: "中间的交叉纤维，它们承载每只眼外侧一半的视野" } }
+        - { id: b, text: { en: "The fibres to one eye only", fr: "Les fibres d'un seul œil", zh: "只有通往一只眼的纤维" } }
+        - { id: c, text: { en: "The fibres in the visual cortex", fr: "Les fibres du cortex visuel", zh: "视觉皮层里的纤维" } }
+      answer: a
+      explain: { en: "The same pattern as Nadia's: both outer halves of view.", fr: "Le même tableau que chez Nadia : les deux moitiés externes du champ.", zh: "和纳迪娅一样：两侧外半视野。" }
+  - id: k5
+    text: { en: "A scan shows a benign growth, pushing upwards.", fr: "Une imagerie montre une masse bénigne, qui pousse vers le haut.", zh: "扫描显示有一个良性肿块，正在向上生长。" }
+    verify: true
+final:
+  prompt: { en: "Where is the growth? Tap it.", fr: "Où se trouve la masse ? Touchez-la.", zh: "肿块在哪里？点击它。" }
+  kind: tap3d
+  candidates: [pituitary, hypothalamus, optic-chiasm, thalamus]
+  answer: pituitary
+  explanations:
+    pituitary: { en: "Yes. A benign growth in the front of the pituitary is making too much growth hormone. Marc's long bones have stopped growing, so his hands, feet, jaw and face grow instead, and as the growth pushes upwards it has begun to press on the optic chiasm.", fr: "Oui. Une masse bénigne à l'avant de l'hypophyse fabrique trop d'hormone de croissance. Les os longs de Marc ne grandissent plus : ce sont ses mains, ses pieds, sa mâchoire et son visage qui grossissent, et en poussant vers le haut, la masse commence à appuyer sur le chiasma optique.", zh: "对。垂体前叶的一个良性肿块正在制造过多的生长激素。马克的长骨已经停止生长，所以变大的是手、脚、下巴和面部；肿块向上生长时，又开始压迫视交叉。" }
+    hypothalamus: { en: "The hypothalamus sends the pituitary its orders, but the growth is in the gland itself, which is making growth hormone on its own.", fr: "L'hypothalamus donne ses ordres à l'hypophyse, mais la masse se trouve dans la glande elle-même, qui fabrique de l'hormone de croissance de son propre chef.", zh: "下丘脑给垂体下达指令，但肿块长在垂体本身，是它自己在制造生长激素。" }
+    optic-chiasm: { en: "The chiasm is being pressed on, which explains his narrowing vision, but the growth is below it, and the chiasm makes no hormones.", fr: "Le chiasma est comprimé, ce qui explique le rétrécissement de sa vision, mais la masse est en dessous, et le chiasma ne fabrique aucune hormone.", zh: "视交叉受到压迫，这解释了他视野变窄，但肿块在它下方，而且视交叉不产生任何激素。" }
+    thalamus: { en: "The thalamus relays the senses to the cortex. It makes no growth hormone and sits well above the pituitary.", fr: "Le thalamus relaie les sens vers le cortex. Il ne fabrique pas d'hormone de croissance et se trouve bien au-dessus de l'hypophyse.", zh: "丘脑把感觉信息中转到皮层。它不产生生长激素，而且位置比垂体高得多。" }
+solved:
+  en: >-
+    Marc has [[acromegaly]], caused by a benign growth in the pituitary gland (a
+    [[pituitary-adenoma|pituitary adenoma]]) that makes too much [[growth-hormone|growth hormone]]. In a child, the
+    same growth would cause [[gigantism]]. As it grows upwards it can press on the [[optic-chiasm|optic chiasm]].
+    Treatments include surgery, often through the nose, medicines, and radiation.
+  fr: "Marc a une [[acromegaly|acromégalie]], causée par une masse bénigne de l'hypophyse (un [[pituitary-adenoma|adénome hypophysaire]]) qui fabrique trop d'[[growth-hormone|hormone de croissance]]. Chez un enfant, la même masse causerait un [[gigantism|gigantisme]]. En grandissant vers le haut, elle peut appuyer sur le [[optic-chiasm|chiasma optique]]. Parmi les traitements : la chirurgie, souvent par le nez, des médicaments et la radiothérapie."
+  zh: "马克患的是[[acromegaly|肢端肥大症]]，原因是垂体里的一个良性肿块（[[pituitary-adenoma|垂体腺瘤]]）分泌了过多的[[growth-hormone|生长激素]]。如果是儿童，同样的肿块会导致[[gigantism|巨人症]]。肿块向上生长时，可能压迫[[optic-chiasm|视交叉]]。治疗方法包括手术（常经鼻进行）、药物和放射治疗。"
