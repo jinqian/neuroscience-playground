@@ -18,12 +18,12 @@ const structures: Structure[] = [
   { id: 'insula', name: t('Insula'), note: t('n'), units: [], meshNodes: ['insula_L'] },
 ]
 
-function pickerProps(answer: string, onPick: (id: string) => void = () => {}) {
+function pickerProps(answer: string, onPick: (id: string) => void = () => {}, candidates?: string[]) {
   seen.length = 0
   render(
     <ContentProvider bundle={{ ...fixtureBundle(), structures }}>
       <LanguageProvider lang="en" onLangChange={() => {}}>
-        <StructurePicker answer={answer} seed="q1" onPick={onPick} disabled={false} />
+        <StructurePicker answer={answer} seed="q1" onPick={onPick} disabled={false} candidates={candidates} />
       </LanguageProvider>
     </ContentProvider>,
   )
@@ -54,6 +54,13 @@ describe('3D structure picker', () => {
   test('tapping a part of the target lobe counts as tapping the lobe', () => {
     const got: string[] = []
     const p = pickerProps('frontal-lobe', (id) => got.push(id))
+    ;(p.onPick as (id: string) => void)('motor-strip')
+    expect(got).toEqual(['frontal-lobe'])
+  })
+  test('in a Case, tapping a part of another candidate counts as tapping that candidate', () => {
+    // The thalamus shows with its parts (the geniculate nuclei); a tap on one must give the thalamus's explanation.
+    const got: string[] = []
+    const p = pickerProps('insula', (id) => got.push(id), ['insula', 'frontal-lobe'])
     ;(p.onPick as (id: string) => void)('motor-strip')
     expect(got).toEqual(['frontal-lobe'])
   })

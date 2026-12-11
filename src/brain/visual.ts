@@ -83,9 +83,12 @@ export const CORTEX = ['frontal-lobe', 'parietal-lobe', 'temporal-lobe', 'occipi
  * What a tap on `tapped` counts as when the learner is looking for `target`:
  * a part of the target (e.g. the motor strip, part of the frontal lobe) counts as the target.
  */
-export function resolvePick(structures: Structure[], tapped: string, target: string): string {
+export function resolvePick(structures: Structure[], tapped: string, target: string, candidates?: string[]): string {
   if (tapped === target) return target
-  return structures.find((s) => s.id === tapped)?.partOf === target ? target : tapped
+  const parent = structures.find((s) => s.id === tapped)?.partOf
+  if (parent === target) return target
+  // In a Case, a candidate is shown with its parts: a tap on a part answers for the candidate.
+  return parent && candidates?.includes(parent) && !candidates.includes(tapped) ? parent : tapped
 }
 
 const partOf = (id: string, structures: Structure[]) => structures.find((s) => s.id === id)?.partOf

@@ -28,7 +28,7 @@ export function StructurePicker(props: Props) {
         hemisphere="both"
         only={props.candidates}
         highlight={props.picked ? [props.picked] : []}
-        onPick={(id) => { if (!props.disabled) props.onPick(resolvePick(structures, id, props.answer)) }}
+        onPick={(id) => { if (!props.disabled) props.onPick(resolvePick(structures, id, props.answer, props.candidates)) }}
         fallback={list}
       />
       {pickedName && <p className="picker__picked">{t('youPicked', lang, { name: pick(pickedName, lang) })}</p>}
