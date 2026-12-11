@@ -86,7 +86,7 @@
     en: "A small region under the thalamus that keeps the body in balance: temperature, hunger, thirst, hormones (via the pituitary) and the autonomic nervous system."
     fr: "Une petite région sous le thalamus qui maintient l'équilibre du corps : température, faim, soif, hormones (via l'hypophyse) et système nerveux autonome."
     zh: "丘脑下方的一个小区域，负责维持身体的平衡：体温、饥饿、口渴、激素（通过垂体）以及自主神经系统。"
-  units: [u02]
+  units: [u02, u09]
   meshNodes: [hypothalamus]
 - id: thalamus
   name:
@@ -97,7 +97,7 @@
     en: "A pair of egg-shaped hubs deep in the forebrain, one per hemisphere. Almost every sense (except smell) passes through it on the way to the cortex. It grows from the diencephalon."
     fr: "Une paire de relais en forme d'œuf au fond du cerveau antérieur, un par hémisphère. Presque tous les sens (sauf l'odorat) y passent avant d'atteindre le cortex. Il provient du diencéphale."
     zh: "前脑深处一对蛋形的中继站，每个半球一个。几乎所有感觉（嗅觉除外）都要经过它才能到达皮层。它由间脑发育而来。"
-  units: [u03]
+  units: [u03, u09]
   meshNodes: [thalamus_L, thalamus_R]
 - id: corpus-callosum
   name:
@@ -213,7 +213,7 @@
     en: "The X where the two optic nerves meet, under the brain and just above the pituitary gland. Fibres from the inner half of each retina cross here."
     fr: "Le X où se rejoignent les deux nerfs optiques, sous le cerveau et juste au-dessus de l'hypophyse. Les fibres de la moitié interne de chaque rétine s'y croisent."
     zh: "两条视神经相会处形成的X形结构，位于大脑下方、垂体正上方。来自每只眼视网膜内侧一半的纤维在这里交叉。"
-  units: [u04]
+  units: [u04, u09]
   meshNodes: [optic-chiasm]
 - id: optic-tract
   name:
@@ -247,7 +247,7 @@
     en: "A pea-sized gland hanging below the hypothalamus that releases many of the body's hormones. It sits right under the optic chiasm."
     fr: "Une glande de la taille d'un petit pois, suspendue sous l'hypothalamus, qui libère de nombreuses hormones du corps. Elle se trouve juste sous le chiasma optique."
     zh: "一个豌豆大小的腺体，悬挂在下丘脑下方，分泌身体的许多激素。它就在视交叉的正下方。"
-  units: [u04]
+  units: [u04, u09]
   meshNodes: [pituitary]
 - id: inferior-colliculus
   name:
