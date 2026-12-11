@@ -14,6 +14,8 @@ export type ThermoRun = {
 }
 
 export const START = 37.2
+/** The hottest room the Lab offers: hotter rooms would drive the core to temperatures nobody survives within the hour. */
+export const ROOM_MAX = 42
 export const RUN_MINUTES = 60
 export const DT = 0.5
 /** Half-width of the comfortable band, normally and during a hot flash (when it narrows sharply). */
@@ -44,7 +46,7 @@ export function responses(core: number, s: ThermoSettings): Responses {
   }
   if (core < lo) {
     const d = lo - core
-    return { shiver: clamp((d - 0.1) / 0.5), sweat: 0, skinFlow: 0.5 - 0.5 * clamp(d / 0.1) }
+    return { shiver: clamp((d - 0.05) / 0.5), sweat: 0, skinFlow: 0.5 - 0.5 * clamp(d / 0.1) }
   }
   return { shiver: 0, sweat: 0, skinFlow: 0.5 }
 }

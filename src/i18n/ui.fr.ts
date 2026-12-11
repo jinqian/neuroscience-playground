@@ -644,7 +644,7 @@ export const uiFr: Record<keyof typeof uiEn, string> = {
   swNigra: "dopamine de la substance noire",
   swMark: "sous cette ligne, le mouvement passe",
   thView: "Un corps dans une pièce, avec sa température centrale et la consigne de l'hypothalamus",
-  thStep1: "Avec la consigne à 37 °C et le corps au repos, lancez une fois dans une pièce froide (10 °C ou moins) et une fois dans une pièce chaude (32 °C ou plus). Regardez comment le corps garde sa température.",
+  thStep1: "Avec la consigne à 37 °C et le corps au repos, lancez une fois dans une pièce froide (10 °C ou moins) et une fois dans une pièce chaude (32 à 38 °C). Regardez comment le corps garde sa température.",
   thStep2: "Maintenant une fièvre : montez la consigne à 38,5 °C ou plus, gardez le corps au repos dans une pièce tempérée (15–30 °C), et lancez.",
   thStep2Ask: "Le corps a frissonné et avait froid même à 38 °C. Pourquoi ?",
   thStep3: "Remettez maintenant la consigne à 37 °C, choisissez une pièce très chaude (38 °C ou plus) et un effort intense, et lancez.",
@@ -653,7 +653,7 @@ export const uiFr: Record<keyof typeof uiEn, string> = {
   thHoldHot: "Tenu à la chaleur : les vaisseaux de la peau se sont élargis et le corps a transpiré. Essayez maintenant une pièce froide.",
   thDone1: "Maintenu vers 37 °C au froid comme à la chaleur. L'hypothalamus a corrigé l'écart dans les deux sens.",
   thNeedNormal: "Pour cette étape, gardez la consigne à 37 °C, le corps au repos, et pas de bouffée de chaleur.",
-  thNeedRoom: "Pour cette étape, essayez une pièce froide (10 °C ou moins) et une pièce chaude (32 °C ou plus).",
+  thNeedRoom: "Pour cette étape, essayez une pièce froide (10 °C ou moins) et une pièce chaude (32 à 38 °C).",
   thNeedFever: "Pour cette étape, montez la consigne à 38,5 °C ou plus, avec le corps au repos dans une pièce tempérée (15–30 °C).",
   thNeedHeat: "Pour cette étape, remettez la consigne à 37 °C, avec une pièce à 38 °C ou plus et un effort intense.",
   thAnsTarget: "La consigne est plus haute, donc 38 °C reste trop froid",
@@ -688,4 +688,5 @@ export const uiFr: Record<keyof typeof uiEn, string> = {
   thReadNone: "Appuyez sur Lancer pour voir passer une heure.",
   thResult: "Après une heure : température centrale {n} °C, {feel}.",
   thDoing: "Le corps : {list}.",
+  thTooHot: "Cette pièce est trop chaude pour tenir 37 °C, même au repos. Pour cette étape, essayez une pièce chaude entre 32 et 38 °C.",
 }

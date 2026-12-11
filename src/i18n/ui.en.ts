@@ -642,7 +642,7 @@ export const uiEn = {
   swNigra: "dopamine from the substantia nigra",
   swMark: "below this line, the movement gets through",
   thView: "A body in a room, with its core temperature and the hypothalamus's target",
-  thStep1: "With the target at 37 °C and the body at rest, run once in a cold room (10 °C or below) and once in a hot room (32 °C or above). Watch how the body holds its temperature.",
+  thStep1: "With the target at 37 °C and the body at rest, run once in a cold room (10 °C or below) and once in a hot room (32 to 38 °C). Watch how the body holds its temperature.",
   thStep2: "Now a fever: raise the target to 38.5 °C or more, keep the body at rest in a mild room (15–30 °C), and run.",
   thStep2Ask: "The body shivered and felt cold even at 38 °C. Why?",
   thStep3: "Now set the target back to 37 °C, choose a very hot room (38 °C or more) and hard work, and run.",
@@ -651,7 +651,7 @@ export const uiEn = {
   thHoldHot: "Held in the heat: the skin's vessels widened and the body sweated. Now try a cold room.",
   thDone1: "Held at about 37 °C in the cold and in the heat. The hypothalamus corrected the difference both ways.",
   thNeedNormal: "For this step, keep the target at 37 °C, the body at rest, and no hot flash.",
-  thNeedRoom: "For this step, try a cold room (10 °C or below) and a hot room (32 °C or above).",
+  thNeedRoom: "For this step, try a cold room (10 °C or below) and a hot room (32 to 38 °C).",
   thNeedFever: "For this step, raise the target to 38.5 °C or more, with the body at rest in a mild room (15–30 °C).",
   thNeedHeat: "For this step, set the target back to 37 °C, with a room of 38 °C or more and hard work.",
   thAnsTarget: "The target is higher, so 38 °C is still too cold",
@@ -686,4 +686,5 @@ export const uiEn = {
   thReadNone: "Press Run to see an hour pass.",
   thResult: "After an hour: core {n} °C, {feel}.",
   thDoing: "The body: {list}.",
+  thTooHot: "That room is too hot to hold 37 °C even at rest. For this step, try a hot room between 32 and 38 °C.",
 } as const

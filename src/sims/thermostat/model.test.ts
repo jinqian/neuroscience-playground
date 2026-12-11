@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { RUN_MINUTES, responses, run, START, type ThermoSettings } from './model'
+import { ROOM_MAX, RUN_MINUTES, responses, run, START, type ThermoSettings } from './model'
 
 const base: ThermoSettings = { room: 22, effort: 'rest', target: 37, flash: false }
 const within = (trace: number[], c: number, d: number) => trace.every((x) => Math.abs(x - c) <= d)
@@ -20,6 +20,15 @@ describe('thermostat model', () => {
     expect(hot.sweat).toBeGreaterThan(0)
     expect(hot.skinFlow).toBeGreaterThan(0.5)
     expect(hot.shiver).toBe(0)
+  })
+
+  it('at the step-1 cold threshold of 10 °C the body shivers', () => {
+    expect(run(START, { ...base, room: 10 }, RUN_MINUTES).last.shiver).toBeGreaterThan(0)
+  })
+
+  it('the hottest room the Lab offers, with hard work, stays below 44 °C after an hour', () => {
+    expect(run(START, { ...base, room: ROOM_MAX, effort: 'hard' }, RUN_MINUTES).final).toBeLessThan(44)
+    expect(run(START, { ...base, room: ROOM_MAX, effort: 'hard' }, RUN_MINUTES).final).toBeGreaterThan(40)
   })
 
   it('a raised target makes the body shiver and feel cold above 37 °C', () => {

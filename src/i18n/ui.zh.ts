@@ -644,7 +644,7 @@ export const uiZh: Record<keyof typeof uiEn, string> = {
   swNigra: "来自黑质的多巴胺",
   swMark: "低于这条线，动作就能通过",
   thView: "房间里的一个人，显示核心体温和下丘脑设定的目标温度",
-  thStep1: "目标温度设为37 °C、身体静息，分别在冷房间（10 °C或以下）和热房间（32 °C或以上）里各运行一次。看看身体怎样保持体温。",
+  thStep1: "目标温度设为37 °C、身体静息，分别在冷房间（10 °C或以下）和热房间（32到38 °C）里各运行一次。看看身体怎样保持体温。",
   thStep2: "现在模拟发烧：把目标温度调到38.5 °C或更高，身体静息、房间温和（15–30 °C），然后运行。",
   thStep2Ask: "身体在38 °C时还在发抖、觉得冷。为什么？",
   thStep3: "现在把目标温度调回37 °C，选择很热的房间（38 °C或以上）和剧烈运动，然后运行。",
@@ -653,7 +653,7 @@ export const uiZh: Record<keyof typeof uiEn, string> = {
   thHoldHot: "在热环境中保住了：皮肤血管扩张，身体出汗。现在试试冷房间。",
   thDone1: "无论冷热都保持在37 °C左右。下丘脑从两个方向纠正了偏差。",
   thNeedNormal: "这一步请保持目标温度37 °C、身体静息，不要潮热。",
-  thNeedRoom: "这一步请试试冷房间（10 °C或以下）和热房间（32 °C或以上）。",
+  thNeedRoom: "这一步请试试冷房间（10 °C或以下）和热房间（32到38 °C）。",
   thNeedFever: "这一步请把目标温度调到38.5 °C或更高，身体静息，房间温和（15–30 °C）。",
   thNeedHeat: "这一步请把目标温度调回37 °C，房间38 °C或以上，并且剧烈运动。",
   thAnsTarget: "目标温度更高了，所以38 °C仍然太冷",
@@ -688,4 +688,5 @@ export const uiZh: Record<keyof typeof uiEn, string> = {
   thReadNone: "点击运行，看一小时内的变化。",
   thResult: "一小时后：核心体温 {n} °C，{feel}。",
   thDoing: "身体：{list}。",
+  thTooHot: "这个房间太热了，即使静息也保持不住37 °C。这一步请试试32到38 °C之间的热房间。",
 }

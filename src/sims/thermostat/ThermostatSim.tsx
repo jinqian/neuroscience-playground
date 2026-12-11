@@ -4,7 +4,7 @@ import { useLang } from '../../i18n/LanguageProvider'
 import { t, type UiKey } from '../../i18n/t'
 import type { SimProps } from '../../lab/types'
 import { CalmSwitch, useCalmView } from '../calm'
-import { feels, FLASH_MINUTES, responses, run, RUN_MINUTES, START, THERMO_STEPS, type Effort, type ThermoRun, type ThermoSettings } from './model'
+import { feels, FLASH_MINUTES, responses, ROOM_MAX, run, RUN_MINUTES, START, THERMO_STEPS, type Effort, type ThermoRun, type ThermoSettings } from './model'
 
 const STEP_TEXT: Record<(typeof THERMO_STEPS)[number], UiKey> = { hold: 'thStep1', fever: 'thStep2', heatstroke: 'thStep3' }
 const FEEL_TEXT = { cold: 'thFeelsCold', comfortable: 'thFeelsOk', hot: 'thFeelsHot' } as const
@@ -33,6 +33,7 @@ function judgeRun(g: Game, s: ThermoSettings, r: ThermoRun): Game {
     if (cold && hot) return { ...g, stage: 1, cold, hot, feedback: { ok: true, key: 'thDone1' } }
     if (cold !== g.cold) return { ...g, cold, feedback: { ok: true, key: 'thHoldCold' } }
     if (hot !== g.hot) return { ...g, hot, feedback: { ok: true, key: 'thHoldHot' } }
+    if (s.room >= 32 && !held(r)) return { ...g, feedback: { ok: false, key: 'thTooHot' } }
     return { ...g, feedback: { ok: false, key: 'thNeedRoom' } }
   }
   if (step === 'fever') {
@@ -148,7 +149,7 @@ export function ThermostatSim({ onGoalMet, goalMet: reached }: SimProps) {
   let readout = t('thReadNone', lang)
   if (current && current.t >= 1) {
     const r = current.result
-    readout = t('thResult', lang, { n: fmt(r.final, lang), feel: t(FEEL_TEXT[feels(r.final, current.s)], lang) })
+    readout = t('thResult', lang, { n: fmt(r.final, lang), feel: t(FEEL_TEXT[feels(r.final, { ...current.s, flash: false })], lang) })
     const doing: UiKey[] = []
     if (r.last.shiver > 0) doing.push('thShiver')
     if (r.last.sweat > 0) doing.push('thSweat')
@@ -185,7 +186,7 @@ export function ThermostatSim({ onGoalMet, goalMet: reached }: SimProps) {
       <div className="tickle__sliders">
         <label className="recruit__slider">
           <span>{t('thRoom', lang, { n: settings.room })}</span>
-          <input type="range" min={0} max={45} step={1} value={settings.room} aria-label={t('thRoomLabel', lang)}
+          <input type="range" min={0} max={ROOM_MAX} step={1} value={settings.room} aria-label={t('thRoomLabel', lang)}
             onChange={(e) => change({ room: Number(e.target.value) })} />
         </label>
         <label className="recruit__slider">

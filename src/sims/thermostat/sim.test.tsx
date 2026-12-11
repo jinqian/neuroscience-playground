@@ -3,7 +3,7 @@ import { afterEach, beforeEach, describe, expect, test, vi } from 'vitest'
 import { LanguageProvider } from '../../i18n/LanguageProvider'
 import { t } from '../../i18n/t'
 import { progressStore } from '../../progress/store'
-import { run, RUN_MINUTES, START } from './model'
+import { ROOM_MAX, run, RUN_MINUTES, START } from './model'
 import { ThermostatSim } from './ThermostatSim'
 
 const realMatchMedia = window.matchMedia
@@ -87,6 +87,23 @@ describe('the thermostat', () => {
     act(() => { vi.advanceTimersByTime(5000) })
     const cold = run(START, { room: 5, effort: 'rest', target: 37, flash: false }, RUN_MINUTES).final
     expect(readout()).toContain(cold.toFixed(1))
+  })
+
+  test('a hot room too hot to hold at rest says so, instead of asking for a hot room', () => {
+    const u = setup()
+    u.room(ROOM_MAX); u.click('thRun')
+    expect(u.status()).toContain(t('thTooHot', 'en'))
+  })
+
+  test('after a hot flash ends, the readout says the body feels comfortable', () => {
+    const u = setup()
+    u.click('thFlash')
+    expect(u.readout()).toContain(t('thFeelsOk', 'en'))
+  })
+
+  test('the room slider stops at the hottest room the model allows', () => {
+    setup()
+    expect(screen.getByRole('slider', { name: t('thRoomLabel', 'en') })).toHaveAttribute('max', String(ROOM_MAX))
   })
 
   test('goalMet mounts finished', () => {
